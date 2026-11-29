@@ -61,11 +61,1190 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to No Avatar.
         /// </summary>
         public static string _000000 {
             get {
                 return ResourceManager.GetString("000000", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to No Weapon Skin.
+        /// </summary>
+        public static string _000001 {
+            get {
+                return ResourceManager.GetString("-000001", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Bow.
+        /// </summary>
+        public static string _000300 {
+            get {
+                return ResourceManager.GetString("000300", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Caution.
+        /// </summary>
+        public static string _000301 {
+            get {
+                return ResourceManager.GetString("000301", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Clap.
+        /// </summary>
+        public static string _000302 {
+            get {
+                return ResourceManager.GetString("000302", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Crane.
+        /// </summary>
+        public static string _000303 {
+            get {
+                return ResourceManager.GetString("000303", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Salute.
+        /// </summary>
+        public static string _000304 {
+            get {
+                return ResourceManager.GetString("000304", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Robot Dance.
+        /// </summary>
+        public static string _000305 {
+            get {
+                return ResourceManager.GetString("000305", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to TeaBag.
+        /// </summary>
+        public static string _000306 {
+            get {
+                return ResourceManager.GetString("000306", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Roar.
+        /// </summary>
+        public static string _000307 {
+            get {
+                return ResourceManager.GetString("000307", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Flex.
+        /// </summary>
+        public static string _000308 {
+            get {
+                return ResourceManager.GetString("000308", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to The Kneebow.
+        /// </summary>
+        public static string _000309 {
+            get {
+                return ResourceManager.GetString("000309", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Fancy Bow.
+        /// </summary>
+        public static string _000310 {
+            get {
+                return ResourceManager.GetString("000310", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Bring It.
+        /// </summary>
+        public static string _000311 {
+            get {
+                return ResourceManager.GetString("000311", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Gun Wave.
+        /// </summary>
+        public static string _000312 {
+            get {
+                return ResourceManager.GetString("000312", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Muahaha.
+        /// </summary>
+        public static string _000313 {
+            get {
+                return ResourceManager.GetString("000313", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Posed Point.
+        /// </summary>
+        public static string _000314 {
+            get {
+                return ResourceManager.GetString("000314", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Kiss.
+        /// </summary>
+        public static string _000315 {
+            get {
+                return ResourceManager.GetString("000315", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Ground Pound.
+        /// </summary>
+        public static string _000316 {
+            get {
+                return ResourceManager.GetString("000316", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Rock.
+        /// </summary>
+        public static string _000317 {
+            get {
+                return ResourceManager.GetString("000317", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Paper.
+        /// </summary>
+        public static string _000318 {
+            get {
+                return ResourceManager.GetString("000318", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Flash Point.
+        /// </summary>
+        public static string _000319 {
+            get {
+                return ResourceManager.GetString("000319", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Suck it.
+        /// </summary>
+        public static string _000320 {
+            get {
+                return ResourceManager.GetString("000320", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Rocket Fist.
+        /// </summary>
+        public static string _000321 {
+            get {
+                return ResourceManager.GetString("000321", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Step Off.
+        /// </summary>
+        public static string _000322 {
+            get {
+                return ResourceManager.GetString("000322", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Flight.
+        /// </summary>
+        public static string _000323 {
+            get {
+                return ResourceManager.GetString("000323", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to .
+        /// </summary>
+        public static string _000324 {
+            get {
+                return ResourceManager.GetString("000324", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Bow Digital.
+        /// </summary>
+        public static string _000325 {
+            get {
+                return ResourceManager.GetString("000325", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Caution Digital.
+        /// </summary>
+        public static string _000326 {
+            get {
+                return ResourceManager.GetString("000326", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Clap Digital.
+        /// </summary>
+        public static string _000327 {
+            get {
+                return ResourceManager.GetString("000327", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Crane Digital.
+        /// </summary>
+        public static string _000328 {
+            get {
+                return ResourceManager.GetString("000328", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Salute Digital.
+        /// </summary>
+        public static string _000329 {
+            get {
+                return ResourceManager.GetString("000329", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to TeaBag Digital.
+        /// </summary>
+        public static string _000330 {
+            get {
+                return ResourceManager.GetString("000330", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Roar Digital.
+        /// </summary>
+        public static string _000331 {
+            get {
+                return ResourceManager.GetString("000331", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Robot Dance Digital.
+        /// </summary>
+        public static string _000332 {
+            get {
+                return ResourceManager.GetString("000332", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Flex Digital.
+        /// </summary>
+        public static string _000333 {
+            get {
+                return ResourceManager.GetString("000333", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to The Kneebow Digital.
+        /// </summary>
+        public static string _000334 {
+            get {
+                return ResourceManager.GetString("000334", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Fancy Bow Digital.
+        /// </summary>
+        public static string _000335 {
+            get {
+                return ResourceManager.GetString("000335", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Bring it Digital.
+        /// </summary>
+        public static string _000336 {
+            get {
+                return ResourceManager.GetString("000336", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Gun Wave Digital.
+        /// </summary>
+        public static string _000337 {
+            get {
+                return ResourceManager.GetString("000337", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Muahaha Digital.
+        /// </summary>
+        public static string _000338 {
+            get {
+                return ResourceManager.GetString("000338", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Posed Point Digital.
+        /// </summary>
+        public static string _000339 {
+            get {
+                return ResourceManager.GetString("000339", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Kiss Digital.
+        /// </summary>
+        public static string _000340 {
+            get {
+                return ResourceManager.GetString("000340", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Ground Pound Digital.
+        /// </summary>
+        public static string _000341 {
+            get {
+                return ResourceManager.GetString("000341", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Rock Digital.
+        /// </summary>
+        public static string _000342 {
+            get {
+                return ResourceManager.GetString("000342", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Paper Digital.
+        /// </summary>
+        public static string _000343 {
+            get {
+                return ResourceManager.GetString("000343", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Scissors Digital.
+        /// </summary>
+        public static string _000344 {
+            get {
+                return ResourceManager.GetString("000344", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Suck it Digital.
+        /// </summary>
+        public static string _000345 {
+            get {
+                return ResourceManager.GetString("000345", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Rocket Fist Digital.
+        /// </summary>
+        public static string _000346 {
+            get {
+                return ResourceManager.GetString("000346", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Step Off Digital.
+        /// </summary>
+        public static string _000347 {
+            get {
+                return ResourceManager.GetString("000347", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Flight Digital.
+        /// </summary>
+        public static string _000348 {
+            get {
+                return ResourceManager.GetString("000348", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to .
+        /// </summary>
+        public static string _000349 {
+            get {
+                return ResourceManager.GetString("000349", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Go.
+        /// </summary>
+        public static string _000350 {
+            get {
+                return ResourceManager.GetString("000350", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Pump.
+        /// </summary>
+        public static string _000351 {
+            get {
+                return ResourceManager.GetString("000351", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Cut It.
+        /// </summary>
+        public static string _000352 {
+            get {
+                return ResourceManager.GetString("000352", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Throat Slit.
+        /// </summary>
+        public static string _000353 {
+            get {
+                return ResourceManager.GetString("000353", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Thumbs Down.
+        /// </summary>
+        public static string _000354 {
+            get {
+                return ResourceManager.GetString("000354", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Thumbs Up.
+        /// </summary>
+        public static string _000355 {
+            get {
+                return ResourceManager.GetString("000355", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to A-OK.
+        /// </summary>
+        public static string _000356 {
+            get {
+                return ResourceManager.GetString("000356", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Metal.
+        /// </summary>
+        public static string _000357 {
+            get {
+                return ResourceManager.GetString("000357", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Point.
+        /// </summary>
+        public static string _000358 {
+            get {
+                return ResourceManager.GetString("000358", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Rainbow.
+        /// </summary>
+        public static string _000359 {
+            get {
+                return ResourceManager.GetString("000359", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Wag.
+        /// </summary>
+        public static string _000360 {
+            get {
+                return ResourceManager.GetString("000360", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Hush.
+        /// </summary>
+        public static string _000361 {
+            get {
+                return ResourceManager.GetString("000361", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to .
+        /// </summary>
+        public static string _000362 {
+            get {
+                return ResourceManager.GetString("000362", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to .
+        /// </summary>
+        public static string _000363 {
+            get {
+                return ResourceManager.GetString("000363", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Airplane.
+        /// </summary>
+        public static string _000364 {
+            get {
+                return ResourceManager.GetString("000364", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Gun Pump.
+        /// </summary>
+        public static string _000365 {
+            get {
+                return ResourceManager.GetString("000365", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Up Yours.
+        /// </summary>
+        public static string _000366 {
+            get {
+                return ResourceManager.GetString("000366", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Shhh.
+        /// </summary>
+        public static string _000367 {
+            get {
+                return ResourceManager.GetString("000367", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Veteran War Mask.
+        /// </summary>
+        public static string _000368 {
+            get {
+                return ResourceManager.GetString("000368", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to .
+        /// </summary>
+        public static string _000369 {
+            get {
+                return ResourceManager.GetString("000369", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to .
+        /// </summary>
+        public static string _000370 {
+            get {
+                return ResourceManager.GetString("000370", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Giddy Up.
+        /// </summary>
+        public static string _000371 {
+            get {
+                return ResourceManager.GetString("000371", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Hip Shimmy.
+        /// </summary>
+        public static string _000372 {
+            get {
+                return ResourceManager.GetString("000372", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to .
+        /// </summary>
+        public static string _000373 {
+            get {
+                return ResourceManager.GetString("000373", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to .
+        /// </summary>
+        public static string _000374 {
+            get {
+                return ResourceManager.GetString("000374", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Go Digital.
+        /// </summary>
+        public static string _000375 {
+            get {
+                return ResourceManager.GetString("000375", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Pump Digital.
+        /// </summary>
+        public static string _000376 {
+            get {
+                return ResourceManager.GetString("000376", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Cut It Digital.
+        /// </summary>
+        public static string _000377 {
+            get {
+                return ResourceManager.GetString("000377", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Throat Slit Digital.
+        /// </summary>
+        public static string _000378 {
+            get {
+                return ResourceManager.GetString("000378", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Thumbs Down Digital.
+        /// </summary>
+        public static string _000379 {
+            get {
+                return ResourceManager.GetString("000379", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Thumbs Up Digital.
+        /// </summary>
+        public static string _000380 {
+            get {
+                return ResourceManager.GetString("000380", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to A-OK Digital.
+        /// </summary>
+        public static string _000381 {
+            get {
+                return ResourceManager.GetString("000381", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Metal Digital.
+        /// </summary>
+        public static string _000382 {
+            get {
+                return ResourceManager.GetString("000382", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Point Digital.
+        /// </summary>
+        public static string _000383 {
+            get {
+                return ResourceManager.GetString("000383", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Rainbow Digital.
+        /// </summary>
+        public static string _000384 {
+            get {
+                return ResourceManager.GetString("000384", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Wag Digital.
+        /// </summary>
+        public static string _000385 {
+            get {
+                return ResourceManager.GetString("000385", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Uppercut Digital.
+        /// </summary>
+        public static string _000386 {
+            get {
+                return ResourceManager.GetString("000386", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Crane Kick Digital.
+        /// </summary>
+        public static string _000387 {
+            get {
+                return ResourceManager.GetString("000387", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Camera Digital.
+        /// </summary>
+        public static string _000388 {
+            get {
+                return ResourceManager.GetString("000388", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Hush Digital.
+        /// </summary>
+        public static string _000389 {
+            get {
+                return ResourceManager.GetString("000389", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Troll Face.
+        /// </summary>
+        public static string _000390 {
+            get {
+                return ResourceManager.GetString("000390", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Airplane Digital.
+        /// </summary>
+        public static string _000391 {
+            get {
+                return ResourceManager.GetString("000391", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Gun Pump Digital.
+        /// </summary>
+        public static string _000392 {
+            get {
+                return ResourceManager.GetString("000392", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Up Yours Digital.
+        /// </summary>
+        public static string _000393 {
+            get {
+                return ResourceManager.GetString("000393", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Shhh Digital.
+        /// </summary>
+        public static string _000394 {
+            get {
+                return ResourceManager.GetString("000394", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to War Dog.
+        /// </summary>
+        public static string _000395 {
+            get {
+                return ResourceManager.GetString("000395", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Lasso.
+        /// </summary>
+        public static string _000396 {
+            get {
+                return ResourceManager.GetString("000396", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Classy Salute.
+        /// </summary>
+        public static string _000397 {
+            get {
+                return ResourceManager.GetString("000397", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Metal Skull.
+        /// </summary>
+        public static string _000398 {
+            get {
+                return ResourceManager.GetString("000398", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Sad Panda.
+        /// </summary>
+        public static string _000399 {
+            get {
+                return ResourceManager.GetString("000399", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Shrug and Laugh.
+        /// </summary>
+        public static string _000400 {
+            get {
+                return ResourceManager.GetString("000400", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Die die die!.
+        /// </summary>
+        public static string _000401 {
+            get {
+                return ResourceManager.GetString("000401", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Loser.
+        /// </summary>
+        public static string _000402 {
+            get {
+                return ResourceManager.GetString("000402", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Broken Heart.
+        /// </summary>
+        public static string _000403 {
+            get {
+                return ResourceManager.GetString("000403", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Hahaha.
+        /// </summary>
+        public static string _000404 {
+            get {
+                return ResourceManager.GetString("000404", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Pelvic Thrust.
+        /// </summary>
+        public static string _000405 {
+            get {
+                return ResourceManager.GetString("000405", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Super Charge.
+        /// </summary>
+        public static string _000406 {
+            get {
+                return ResourceManager.GetString("000406", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Tea-time Digital.
+        /// </summary>
+        public static string _000407 {
+            get {
+                return ResourceManager.GetString("000407", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Exclamation Digital.
+        /// </summary>
+        public static string _000408 {
+            get {
+                return ResourceManager.GetString("000408", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Chicken Dance.
+        /// </summary>
+        public static string _000409 {
+            get {
+                return ResourceManager.GetString("000409", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Captain Digital.
+        /// </summary>
+        public static string _000410 {
+            get {
+                return ResourceManager.GetString("000410", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Backflip.
+        /// </summary>
+        public static string _000411 {
+            get {
+                return ResourceManager.GetString("000411", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Party Thrust.
+        /// </summary>
+        public static string _000412 {
+            get {
+                return ResourceManager.GetString("000412", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Pumpkin Head Digital.
+        /// </summary>
+        public static string _000413 {
+            get {
+                return ResourceManager.GetString("000413", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Pumpking Laugh Digital.
+        /// </summary>
+        public static string _000414 {
+            get {
+                return ResourceManager.GetString("000414", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Skull Mask Digital.
+        /// </summary>
+        public static string _000415 {
+            get {
+                return ResourceManager.GetString("000415", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Devil Laugh Digital.
+        /// </summary>
+        public static string _000416 {
+            get {
+                return ResourceManager.GetString("000416", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Head Bop.
+        /// </summary>
+        public static string _000417 {
+            get {
+                return ResourceManager.GetString("000417", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Dust Off.
+        /// </summary>
+        public static string _000418 {
+            get {
+                return ResourceManager.GetString("000418", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Fireworks.
+        /// </summary>
+        public static string _000420 {
+            get {
+                return ResourceManager.GetString("000420", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Snowball Juggle.
+        /// </summary>
+        public static string _000421 {
+            get {
+                return ResourceManager.GetString("000421", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Unusal Dance.
+        /// </summary>
+        public static string _000422 {
+            get {
+                return ResourceManager.GetString("000422", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Creepy Thrust.
+        /// </summary>
+        public static string _000423 {
+            get {
+                return ResourceManager.GetString("000423", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Bell Kick.
+        /// </summary>
+        public static string _000424 {
+            get {
+                return ResourceManager.GetString("000424", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Irish Jig.
+        /// </summary>
+        public static string _000425 {
+            get {
+                return ResourceManager.GetString("000425", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Punch Wind.
+        /// </summary>
+        public static string _000426 {
+            get {
+                return ResourceManager.GetString("000426", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Punch Earth.
+        /// </summary>
+        public static string _000427 {
+            get {
+                return ResourceManager.GetString("000427", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Punch Fire.
+        /// </summary>
+        public static string _000428 {
+            get {
+                return ResourceManager.GetString("000428", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Punch Water.
+        /// </summary>
+        public static string _000429 {
+            get {
+                return ResourceManager.GetString("000429", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Punch Heart.
+        /// </summary>
+        public static string _000430 {
+            get {
+                return ResourceManager.GetString("000430", resourceCulture);
             }
         }
         
@@ -1299,15 +2478,6 @@ namespace BLREdit.Properties {
         public static string _005143 {
             get {
                 return ResourceManager.GetString("005143", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to No Fancy Pants Weapon Skin.
-        /// </summary>
-        public static string _009999 {
-            get {
-                return ResourceManager.GetString("009999", resourceCulture);
             }
         }
         
@@ -3240,7 +4410,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to HulkClaw / Overgrown Fingernails.
         /// </summary>
         public static string _012096 {
             get {
@@ -3249,7 +4419,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to FlamingClaw / Overgrown Fingernails.
         /// </summary>
         public static string _012097 {
             get {
@@ -3258,7 +4428,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to DogClaw / Overgrown Fingernails.
         /// </summary>
         public static string _012098 {
             get {
@@ -3267,7 +4437,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to CivClaw / Overgrown Fingernails.
         /// </summary>
         public static string _012099 {
             get {
@@ -3415,7 +4585,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to Health Refill.
         /// </summary>
         public static string _020000 {
             get {
@@ -3424,7 +4594,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to Ammo Refill.
         /// </summary>
         public static string _020001 {
             get {
@@ -3433,7 +4603,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to Flamethrower.
         /// </summary>
         public static string _020002 {
             get {
@@ -3442,7 +4612,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to Rocket Stinger.
         /// </summary>
         public static string _020003 {
             get {
@@ -3451,7 +4621,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to Rhino Hardsuit.
         /// </summary>
         public static string _020004 {
             get {
@@ -3460,7 +4630,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to Rocket Swarm.
         /// </summary>
         public static string _020005 {
             get {
@@ -3469,7 +4639,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to Airstrike.
         /// </summary>
         public static string _020006 {
             get {
@@ -3478,7 +4648,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to Railgun.
         /// </summary>
         public static string _020007 {
             get {
@@ -3487,7 +4657,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to Grenade Launcher.
         /// </summary>
         public static string _020008 {
             get {
@@ -3496,7 +4666,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to Minigun.
         /// </summary>
         public static string _020009 {
             get {
@@ -3505,7 +4675,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to Turret.
         /// </summary>
         public static string _020010 {
             get {
@@ -3514,7 +4684,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to Heavy Weapon Refill.
         /// </summary>
         public static string _020011 {
             get {
@@ -3523,7 +4693,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to Katana.
         /// </summary>
         public static string _020012 {
             get {
@@ -3532,7 +4702,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to Hardsuit HRV Decoy.
         /// </summary>
         public static string _020013 {
             get {
@@ -3541,7 +4711,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to MK1 Assault AI.
         /// </summary>
         public static string _020014 {
             get {
@@ -3550,7 +4720,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to Gunman Hardsuit.
         /// </summary>
         public static string _020015 {
             get {
@@ -3559,7 +4729,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to HRV Jammer.
         /// </summary>
         public static string _020016 {
             get {
@@ -3568,11 +4738,11 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to Toxic Antidote.
         /// </summary>
-        public static string _020019 {
+        public static string _020017 {
             get {
-                return ResourceManager.GetString("020019", resourceCulture);
+                return ResourceManager.GetString("020017", resourceCulture);
             }
         }
         
@@ -4669,7 +5839,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to Logitech.
         /// </summary>
         public static string _030388 {
             get {
@@ -8606,7 +9776,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to Urban MARS.
         /// </summary>
         public static string _050015 {
             get {
@@ -8624,7 +9794,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to None.
         /// </summary>
         public static string _061000 {
             get {
@@ -8633,7 +9803,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to Headhunter.
         /// </summary>
         public static string _061001 {
             get {
@@ -8642,7 +9812,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to TheDestroyer.
         /// </summary>
         public static string _061002 {
             get {
@@ -8651,7 +9821,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to BulletVendor.
         /// </summary>
         public static string _061003 {
             get {
@@ -8660,7 +9830,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to OnceBitten.
         /// </summary>
         public static string _061004 {
             get {
@@ -8669,7 +9839,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to BlacklightVeteran.
         /// </summary>
         public static string _061005 {
             get {
@@ -8678,7 +9848,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to TheCleaner.
         /// </summary>
         public static string _061006 {
             get {
@@ -8687,7 +9857,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to TheBearClaw.
         /// </summary>
         public static string _061007 {
             get {
@@ -8696,7 +9866,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to StreetBrawler.
         /// </summary>
         public static string _061008 {
             get {
@@ -8705,7 +9875,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to Vindicator.
         /// </summary>
         public static string _061009 {
             get {
@@ -8714,7 +9884,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to Assassin.
         /// </summary>
         public static string _061010 {
             get {
@@ -8723,7 +9893,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to InternationalMerc.
         /// </summary>
         public static string _061011 {
             get {
@@ -8732,7 +9902,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to GunForHire.
         /// </summary>
         public static string _061012 {
             get {
@@ -8741,7 +9911,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to Exterminator.
         /// </summary>
         public static string _061013 {
             get {
@@ -8750,7 +9920,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to DataScout.
         /// </summary>
         public static string _061014 {
             get {
@@ -8759,7 +9929,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to TangoDown.
         /// </summary>
         public static string _061015 {
             get {
@@ -8768,7 +9938,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to OnFire.
         /// </summary>
         public static string _061016 {
             get {
@@ -8777,7 +9947,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to Loser.
         /// </summary>
         public static string _061017 {
             get {
@@ -8786,7 +9956,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to Zombie.
         /// </summary>
         public static string _061018 {
             get {
@@ -8795,7 +9965,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to TheDoctor.
         /// </summary>
         public static string _061019 {
             get {
@@ -8804,7 +9974,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to ThePhantom.
         /// </summary>
         public static string _061020 {
             get {
@@ -8813,7 +9983,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to BetaTester.
         /// </summary>
         public static string _061021 {
             get {
@@ -8822,7 +9992,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to Pyromaniac.
         /// </summary>
         public static string _061022 {
             get {
@@ -8831,7 +10001,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to Railed.
         /// </summary>
         public static string _061023 {
             get {
@@ -8840,7 +10010,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to SpinToWin.
         /// </summary>
         public static string _061024 {
             get {
@@ -8849,7 +10019,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to AbsentKiller.
         /// </summary>
         public static string _061025 {
             get {
@@ -8858,7 +10028,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to BoobyTrapper.
         /// </summary>
         public static string _061026 {
             get {
@@ -8867,7 +10037,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to Laser.
         /// </summary>
         public static string _061027 {
             get {
@@ -8876,7 +10046,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to MedicalNecessity.
         /// </summary>
         public static string _061028 {
             get {
@@ -8885,7 +10055,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to SoreLoser.
         /// </summary>
         public static string _061029 {
             get {
@@ -8894,7 +10064,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to DataTheif.
         /// </summary>
         public static string _061030 {
             get {
@@ -8903,7 +10073,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to Unavoidable.
         /// </summary>
         public static string _061031 {
             get {
@@ -8912,7 +10082,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to Arsonist.
         /// </summary>
         public static string _061032 {
             get {
@@ -8921,7 +10091,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to SilentSentinel.
         /// </summary>
         public static string _061033 {
             get {
@@ -8930,7 +10100,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to ForwardObserver.
         /// </summary>
         public static string _061034 {
             get {
@@ -8939,7 +10109,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EvilHAL.
         /// </summary>
         public static string _061035 {
             get {
@@ -8948,7 +10118,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to GotCrushed.
         /// </summary>
         public static string _061036 {
             get {
@@ -8957,7 +10127,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to BringsDeathFromAbove.
         /// </summary>
         public static string _061037 {
             get {
@@ -8966,7 +10136,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to RoadKill.
         /// </summary>
         public static string _061038 {
             get {
@@ -8975,7 +10145,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to Lover.
         /// </summary>
         public static string _061039 {
             get {
@@ -8984,7 +10154,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to MrMoneyBags.
         /// </summary>
         public static string _061040 {
             get {
@@ -8993,7 +10163,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to DeepPockets.
         /// </summary>
         public static string _061041 {
             get {
@@ -9002,7 +10172,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to PatientZero.
         /// </summary>
         public static string _061042 {
             get {
@@ -9011,7 +10181,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to AirSupremacy.
         /// </summary>
         public static string _061043 {
             get {
@@ -9020,7 +10190,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to FullThrottle.
         /// </summary>
         public static string _061044 {
             get {
@@ -9029,7 +10199,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to RottenToTheCore.
         /// </summary>
         public static string _061045 {
             get {
@@ -9038,7 +10208,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to DirtyThirty.
         /// </summary>
         public static string _061046 {
             get {
@@ -9047,7 +10217,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to AndAllIGotWasThisHardsuit.
         /// </summary>
         public static string _061047 {
             get {
@@ -9056,7 +10226,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to HarbingerOfDeath.
         /// </summary>
         public static string _061048 {
             get {
@@ -9065,7 +10235,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to LikeABoss.
         /// </summary>
         public static string _061049 {
             get {
@@ -9074,7 +10244,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EggHunter.
         /// </summary>
         public static string _061050 {
             get {
@@ -9083,7 +10253,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to AllIGotWasThisTitle.
         /// </summary>
         public static string _061051 {
             get {
@@ -9092,7 +10262,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to REFERAL_1.
         /// </summary>
         public static string _061052 {
             get {
@@ -9101,7 +10271,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to REFERAL_3.
         /// </summary>
         public static string _061053 {
             get {
@@ -9110,7 +10280,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to REFERAL_5.
         /// </summary>
         public static string _061054 {
             get {
@@ -9119,7 +10289,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to REFERAL_10.
         /// </summary>
         public static string _061055 {
             get {
@@ -9128,7 +10298,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to REFERAL_20.
         /// </summary>
         public static string _061056 {
             get {
@@ -9137,7 +10307,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to REFERAL_50.
         /// </summary>
         public static string _061057 {
             get {
@@ -9146,7 +10316,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to REFERAL_100.
         /// </summary>
         public static string _061058 {
             get {
@@ -9155,7 +10325,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to REFERAL_500.
         /// </summary>
         public static string _061059 {
             get {
@@ -9164,7 +10334,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to REFERAL_1000.
         /// </summary>
         public static string _061060 {
             get {
@@ -9173,7 +10343,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to REFERAL_2000.
         /// </summary>
         public static string _061061 {
             get {
@@ -9182,7 +10352,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to HIGH_ROLLER.
         /// </summary>
         public static string _061062 {
             get {
@@ -9191,7 +10361,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to 30_DAYS_OF_FIGHT_PARTICIPANT.
         /// </summary>
         public static string _061063 {
             get {
@@ -9200,7 +10370,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to 30_DAYS_OF_FIGHT_WINNER.
         /// </summary>
         public static string _061064 {
             get {
@@ -9209,7 +10379,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMPTY.
         /// </summary>
         public static string _061065 {
             get {
@@ -9218,7 +10388,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to AUSSIE.
         /// </summary>
         public static string _061066 {
             get {
@@ -9227,7 +10397,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to KIWI.
         /// </summary>
         public static string _061067 {
             get {
@@ -9236,7 +10406,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to BATTLEHARDENED.
         /// </summary>
         public static string _061068 {
             get {
@@ -9245,7 +10415,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to LOYALIST.
         /// </summary>
         public static string _061069 {
             get {
@@ -9254,7 +10424,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to LEVEL_40.
         /// </summary>
         public static string _061070 {
             get {
@@ -9263,7 +10433,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to LEVEL_45.
         /// </summary>
         public static string _061071 {
             get {
@@ -9272,7 +10442,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to LEVEL_50.
         /// </summary>
         public static string _061072 {
             get {
@@ -9281,7 +10451,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to LEVEL_55.
         /// </summary>
         public static string _061073 {
             get {
@@ -9290,7 +10460,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to LEVEL_60.
         /// </summary>
         public static string _061074 {
             get {
@@ -9299,7 +10469,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to LEVEL_65.
         /// </summary>
         public static string _061075 {
             get {
@@ -9308,7 +10478,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to LEVEL_70.
         /// </summary>
         public static string _061076 {
             get {
@@ -9317,7 +10487,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to DogOfWar.
         /// </summary>
         public static string _061077 {
             get {
@@ -9326,7 +10496,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to HighwayRobber.
         /// </summary>
         public static string _061078 {
             get {
@@ -9335,7 +10505,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to BLRPrime.
         /// </summary>
         public static string _061079 {
             get {
@@ -9344,7 +10514,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to TotalJerkFace.
         /// </summary>
         public static string _061080 {
             get {
@@ -9353,7 +10523,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to Community1.
         /// </summary>
         public static string _061081 {
             get {
@@ -9362,7 +10532,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to Streamer1.
         /// </summary>
         public static string _061082 {
             get {
@@ -9371,7 +10541,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to Supporter1.
         /// </summary>
         public static string _061083 {
             get {
@@ -9380,7 +10550,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to Supporter2.
         /// </summary>
         public static string _061084 {
             get {
@@ -9389,7 +10559,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to Supporter3.
         /// </summary>
         public static string _061085 {
             get {
@@ -9398,7 +10568,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to Supporter4.
         /// </summary>
         public static string _061086 {
             get {
@@ -9407,7 +10577,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to Supporter5.
         /// </summary>
         public static string _061087 {
             get {
@@ -9416,7 +10586,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to Youtuber.
         /// </summary>
         public static string _061088 {
             get {
@@ -9425,7 +10595,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to TheButcher.
         /// </summary>
         public static string _061089 {
             get {
@@ -9434,7 +10604,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to Oathbreaker.
         /// </summary>
         public static string _061090 {
             get {
@@ -9443,7 +10613,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to Oathkeeper.
         /// </summary>
         public static string _061091 {
             get {
@@ -9452,7 +10622,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to Hearteater.
         /// </summary>
         public static string _061092 {
             get {
@@ -9461,7 +10631,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to TheReaper.
         /// </summary>
         public static string _061093 {
             get {
@@ -9470,7 +10640,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to TheCursed.
         /// </summary>
         public static string _061094 {
             get {
@@ -9479,7 +10649,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to ThePunisher.
         /// </summary>
         public static string _061095 {
             get {
@@ -9488,7 +10658,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to TheSlayer.
         /// </summary>
         public static string _061096 {
             get {
@@ -9497,7 +10667,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to TheInsane.
         /// </summary>
         public static string _061097 {
             get {
@@ -9506,7 +10676,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to ofManyTalents.
         /// </summary>
         public static string _061098 {
             get {
@@ -9515,7 +10685,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to BaronVonAwesome.
         /// </summary>
         public static string _061099 {
             get {
@@ -9524,7 +10694,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to Mr.Sir.
         /// </summary>
         public static string _061100 {
             get {
@@ -9533,7 +10703,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to LadyKiller.
         /// </summary>
         public static string _061101 {
             get {
@@ -9542,7 +10712,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to TheCrippler.
         /// </summary>
         public static string _061102 {
             get {
@@ -9551,7 +10721,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to CrazyLegs.
         /// </summary>
         public static string _061103 {
             get {
@@ -9560,7 +10730,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to TheBlackWidow.
         /// </summary>
         public static string _061104 {
             get {
@@ -9569,7 +10739,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to TheHurricane.
         /// </summary>
         public static string _061105 {
             get {
@@ -9578,7 +10748,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to TheTeddyBear.
         /// </summary>
         public static string _061106 {
             get {
@@ -9587,7 +10757,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to ThePeacemaker.
         /// </summary>
         public static string _061107 {
             get {
@@ -9596,7 +10766,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to BoneSnapper.
         /// </summary>
         public static string _061108 {
             get {
@@ -9605,7 +10775,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to ThePolitician.
         /// </summary>
         public static string _061109 {
             get {
@@ -9614,7 +10784,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to TheDude.
         /// </summary>
         public static string _061110 {
             get {
@@ -9623,7 +10793,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to RapidFire.
         /// </summary>
         public static string _061111 {
             get {
@@ -9632,7 +10802,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to Unbreakable.
         /// </summary>
         public static string _061112 {
             get {
@@ -9641,7 +10811,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to TheAnimal.
         /// </summary>
         public static string _061113 {
             get {
@@ -9650,7 +10820,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to Lucky.
         /// </summary>
         public static string _061114 {
             get {
@@ -9659,7 +10829,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to TheShadow.
         /// </summary>
         public static string _061115 {
             get {
@@ -9668,7 +10838,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to Community2.
         /// </summary>
         public static string _061116 {
             get {
@@ -9677,7 +10847,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to Anniversary_2014.
         /// </summary>
         public static string _061117 {
             get {
@@ -9686,7 +10856,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to Season1_First.
         /// </summary>
         public static string _061118 {
             get {
@@ -9695,7 +10865,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to Season1_Second.
         /// </summary>
         public static string _061119 {
             get {
@@ -9704,7 +10874,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to Season1_Third.
         /// </summary>
         public static string _061120 {
             get {
@@ -9713,7 +10883,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to WebLocTitle1.
         /// </summary>
         public static string _061121 {
             get {
@@ -9722,7 +10892,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to WebLocTitle2.
         /// </summary>
         public static string _061122 {
             get {
@@ -9731,7 +10901,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to WebLocTitle3.
         /// </summary>
         public static string _061123 {
             get {
@@ -9740,7 +10910,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to WebLocTitle4.
         /// </summary>
         public static string _061124 {
             get {
@@ -9749,7 +10919,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to WebLocTitle5.
         /// </summary>
         public static string _061125 {
             get {
@@ -9758,7 +10928,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to WebLocTitle6.
         /// </summary>
         public static string _061126 {
             get {
@@ -9767,7 +10937,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to WebLocTitle7.
         /// </summary>
         public static string _061127 {
             get {
@@ -9776,7 +10946,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to WebLocTitle8.
         /// </summary>
         public static string _061128 {
             get {
@@ -9785,7 +10955,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to WebLocTitle9.
         /// </summary>
         public static string _061129 {
             get {
@@ -9794,7 +10964,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to WebLocTitle10.
         /// </summary>
         public static string _061130 {
             get {
@@ -9803,7 +10973,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to WebLocTitle11.
         /// </summary>
         public static string _061131 {
             get {
@@ -9812,7 +10982,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to WebLocTitle12.
         /// </summary>
         public static string _061132 {
             get {
@@ -9821,7 +10991,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to WebLocTitle13.
         /// </summary>
         public static string _061133 {
             get {
@@ -9830,7 +11000,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to WebLocTitle14.
         /// </summary>
         public static string _061134 {
             get {
@@ -9839,7 +11009,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to WebLocTitle15.
         /// </summary>
         public static string _061135 {
             get {
@@ -9848,7 +11018,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to WebLocTitle16.
         /// </summary>
         public static string _061136 {
             get {
@@ -9857,7 +11027,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to WebLocTitle17.
         /// </summary>
         public static string _061137 {
             get {
@@ -9866,7 +11036,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to WebLocTitle18.
         /// </summary>
         public static string _061138 {
             get {
@@ -9875,7 +11045,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to WebLocTitle19.
         /// </summary>
         public static string _061139 {
             get {
@@ -9884,7 +11054,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to ArchonRedemption.
         /// </summary>
         public static string _061140 {
             get {
@@ -9893,7 +11063,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to TheBurningSensation.
         /// </summary>
         public static string _061141 {
             get {
@@ -9902,7 +11072,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to TheRegulator.
         /// </summary>
         public static string _061142 {
             get {
@@ -9911,7 +11081,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to SourceCode.
         /// </summary>
         public static string _061143 {
             get {
@@ -9920,7 +11090,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to HVK 44 Thumper.
         /// </summary>
         public static string _061144 {
             get {
@@ -9929,7 +11099,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to TacticalTryhard.
         /// </summary>
         public static string _061145 {
             get {
@@ -9938,7 +11108,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to FT-90Fortune.
         /// </summary>
         public static string _061146 {
             get {
@@ -9947,7 +11117,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to DesertGrave.
         /// </summary>
         public static string _061147 {
             get {
@@ -9956,7 +11126,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to Sub-Shock.
         /// </summary>
         public static string _061148 {
             get {
@@ -9965,7 +11135,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to DesertFox.
         /// </summary>
         public static string _061149 {
             get {
@@ -9974,7 +11144,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to Marmotton.
         /// </summary>
         public static string _061151 {
             get {
@@ -9983,7 +11153,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to Ruffzmc01.
         /// </summary>
         public static string _061152 {
             get {
@@ -9992,7 +11162,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to BugBasher.
         /// </summary>
         public static string _061153 {
             get {
@@ -10001,7 +11171,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to ParityPatchVeteran.
         /// </summary>
         public static string _061154 {
             get {
@@ -10010,7 +11180,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to CommunityAppreciation01.
         /// </summary>
         public static string _061155 {
             get {
@@ -10019,7 +11189,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to CommunityAppreciation02.
         /// </summary>
         public static string _061156 {
             get {
@@ -10028,7 +11198,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to CommunityAppreciation03.
         /// </summary>
         public static string _061157 {
             get {
@@ -10037,7 +11207,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to CommunityAppreciation04.
         /// </summary>
         public static string _061158 {
             get {
@@ -10046,7 +11216,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to CommunityAppreciation05.
         /// </summary>
         public static string _061159 {
             get {
@@ -10055,7 +11225,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to CommunityAppreciation06.
         /// </summary>
         public static string _061160 {
             get {
@@ -10064,7 +11234,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to Roughneck.
         /// </summary>
         public static string _061161 {
             get {
@@ -10073,7 +11243,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to Translator_F.
         /// </summary>
         public static string _061162 {
             get {
@@ -10082,7 +11252,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to Translator_I.
         /// </summary>
         public static string _061163 {
             get {
@@ -10091,7 +11261,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to Translator_G.
         /// </summary>
         public static string _061164 {
             get {
@@ -10100,7 +11270,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to Translator_S.
         /// </summary>
         public static string _061165 {
             get {
@@ -10109,7 +11279,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to Translator_R.
         /// </summary>
         public static string _061166 {
             get {
@@ -10118,7 +11288,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to Translator_Gen.
         /// </summary>
         public static string _061167 {
             get {
@@ -10127,7 +11297,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to ArtContestWinners.
         /// </summary>
         public static string _061168 {
             get {
@@ -10136,7 +11306,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to BloodVengeance.
         /// </summary>
         public static string _061169 {
             get {
@@ -10145,7 +11315,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to Duplicity.
         /// </summary>
         public static string _061170 {
             get {
@@ -10154,7 +11324,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to lovekills.
         /// </summary>
         public static string _061171 {
             get {
@@ -10163,7 +11333,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to CommunityAppreciation07.
         /// </summary>
         public static string _061172 {
             get {
@@ -10172,7 +11342,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to CommunityAppreciation08.
         /// </summary>
         public static string _061173 {
             get {
@@ -10201,7 +11371,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to ANNOUNCER00.
         /// </summary>
         public static string _063000 {
             get {
@@ -10210,7 +11380,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to ANNOUNCER01.
         /// </summary>
         public static string _063001 {
             get {
@@ -10219,7 +11389,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to ANNOUNCER02.
         /// </summary>
         public static string _063002 {
             get {
@@ -10228,7 +11398,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to PLAYER00.
         /// </summary>
         public static string _063050 {
             get {
@@ -10237,7 +11407,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to PLAYER01.
         /// </summary>
         public static string _063051 {
             get {
@@ -10246,7 +11416,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to PLAYER_SEANANNERS.
         /// </summary>
         public static string _063052 {
             get {
@@ -10255,7 +11425,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to PLAYER_ROBOT.
         /// </summary>
         public static string _063053 {
             get {
@@ -10264,7 +11434,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to PLAYER_SARK.
         /// </summary>
         public static string _063054 {
             get {
@@ -10273,7 +11443,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_NONE.
         /// </summary>
         public static string _064000 {
             get {
@@ -10282,7 +11452,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_SKULLNUCKLES.
         /// </summary>
         public static string _064001 {
             get {
@@ -10291,7 +11461,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_BRIAR.
         /// </summary>
         public static string _064002 {
             get {
@@ -10300,7 +11470,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_BOMBS.
         /// </summary>
         public static string _064003 {
             get {
@@ -10309,7 +11479,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_MMRS.
         /// </summary>
         public static string _064004 {
             get {
@@ -10318,7 +11488,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_BEE.
         /// </summary>
         public static string _064005 {
             get {
@@ -10327,7 +11497,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_HEXES.
         /// </summary>
         public static string _064006 {
             get {
@@ -10336,7 +11506,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_SOVEREIGN.
         /// </summary>
         public static string _064007 {
             get {
@@ -10345,7 +11515,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_SMILECENTER.
         /// </summary>
         public static string _064008 {
             get {
@@ -10354,7 +11524,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_SMILEHIGH.
         /// </summary>
         public static string _064009 {
             get {
@@ -10363,7 +11533,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_BULLETS.
         /// </summary>
         public static string _064010 {
             get {
@@ -10372,7 +11542,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_LOVEBULLETS.
         /// </summary>
         public static string _064011 {
             get {
@@ -10381,7 +11551,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_RETICULE.
         /// </summary>
         public static string _064012 {
             get {
@@ -10390,7 +11560,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_RETRIBUTIONFACE.
         /// </summary>
         public static string _064013 {
             get {
@@ -10399,7 +11569,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_RETRIBUTIONSKULL.
         /// </summary>
         public static string _064014 {
             get {
@@ -10408,7 +11578,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_CAUTION.
         /// </summary>
         public static string _064015 {
             get {
@@ -10417,7 +11587,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_RETRIBUTIONINVERSE.
         /// </summary>
         public static string _064016 {
             get {
@@ -10426,7 +11596,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_RETRIBUTIONLOGO.
         /// </summary>
         public static string _064017 {
             get {
@@ -10435,7 +11605,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_KRANE.
         /// </summary>
         public static string _064018 {
             get {
@@ -10444,7 +11614,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_BRASSKNUCKLES.
         /// </summary>
         public static string _064019 {
             get {
@@ -10453,7 +11623,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_HEARTBREAKER.
         /// </summary>
         public static string _064020 {
             get {
@@ -10462,7 +11632,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_MONSTERFACE.
         /// </summary>
         public static string _064021 {
             get {
@@ -10471,7 +11641,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_MONSTERTEETH.
         /// </summary>
         public static string _064022 {
             get {
@@ -10480,7 +11650,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_EVILFACE.
         /// </summary>
         public static string _064023 {
             get {
@@ -10489,7 +11659,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_SKULLFACEHIGH.
         /// </summary>
         public static string _064024 {
             get {
@@ -10498,7 +11668,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_SKULLFACECENTER.
         /// </summary>
         public static string _064025 {
             get {
@@ -10507,7 +11677,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_MUSTACHEFACE.
         /// </summary>
         public static string _064026 {
             get {
@@ -10516,7 +11686,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_STOICFACE.
         /// </summary>
         public static string _064027 {
             get {
@@ -10525,7 +11695,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_FIRE.
         /// </summary>
         public static string _064028 {
             get {
@@ -10534,7 +11704,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_BIOHAZARD.
         /// </summary>
         public static string _064029 {
             get {
@@ -10543,7 +11713,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_PIGGY.
         /// </summary>
         public static string _064030 {
             get {
@@ -10552,7 +11722,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_BETATESTER.
         /// </summary>
         public static string _064031 {
             get {
@@ -10561,7 +11731,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_ALPHA.
         /// </summary>
         public static string _064032 {
             get {
@@ -10570,7 +11740,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_BETA.
         /// </summary>
         public static string _064033 {
             get {
@@ -10579,7 +11749,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_OMEGA.
         /// </summary>
         public static string _064034 {
             get {
@@ -10588,7 +11758,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_DELTA.
         /// </summary>
         public static string _064035 {
             get {
@@ -10597,7 +11767,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_ARMCOM.
         /// </summary>
         public static string _064036 {
             get {
@@ -10606,7 +11776,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_HRV.
         /// </summary>
         public static string _064037 {
             get {
@@ -10615,7 +11785,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_FOXCAT.
         /// </summary>
         public static string _064038 {
             get {
@@ -10624,7 +11794,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_4K.
         /// </summary>
         public static string _064039 {
             get {
@@ -10633,7 +11803,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_FLEUR.
         /// </summary>
         public static string _064040 {
             get {
@@ -10642,7 +11812,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_LIGHTSKY.
         /// </summary>
         public static string _064041 {
             get {
@@ -10651,7 +11821,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_FRONTIER.
         /// </summary>
         public static string _064042 {
             get {
@@ -10660,7 +11830,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_REDSAND.
         /// </summary>
         public static string _064043 {
             get {
@@ -10669,7 +11839,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_SURSCOR.
         /// </summary>
         public static string _064044 {
             get {
@@ -10678,7 +11848,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_PROST.
         /// </summary>
         public static string _064045 {
             get {
@@ -10687,7 +11857,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_LLAME.
         /// </summary>
         public static string _064046 {
             get {
@@ -10696,7 +11866,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_EON.
         /// </summary>
         public static string _064047 {
             get {
@@ -10705,7 +11875,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_GDR.
         /// </summary>
         public static string _064048 {
             get {
@@ -10714,7 +11884,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_GDR2.
         /// </summary>
         public static string _064049 {
             get {
@@ -10723,7 +11893,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_FOICHE.
         /// </summary>
         public static string _064050 {
             get {
@@ -10732,7 +11902,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_FOXCAT2.
         /// </summary>
         public static string _064051 {
             get {
@@ -10741,7 +11911,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_AV.
         /// </summary>
         public static string _064052 {
             get {
@@ -10750,7 +11920,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_HULLBREACH.
         /// </summary>
         public static string _064053 {
             get {
@@ -10759,7 +11929,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_EMI.
         /// </summary>
         public static string _064054 {
             get {
@@ -10768,7 +11938,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_EMI2.
         /// </summary>
         public static string _064055 {
             get {
@@ -10777,7 +11947,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_HT.
         /// </summary>
         public static string _064056 {
             get {
@@ -10786,7 +11956,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_C4.
         /// </summary>
         public static string _064057 {
             get {
@@ -10795,7 +11965,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_OPRL.
         /// </summary>
         public static string _064058 {
             get {
@@ -10804,7 +11974,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_OPRL2.
         /// </summary>
         public static string _064059 {
             get {
@@ -10813,7 +11983,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_JJJ.
         /// </summary>
         public static string _064060 {
             get {
@@ -10822,7 +11992,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_LUCID.
         /// </summary>
         public static string _064061 {
             get {
@@ -10831,7 +12001,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_OVERMATCH.
         /// </summary>
         public static string _064062 {
             get {
@@ -10840,7 +12010,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_ARK.
         /// </summary>
         public static string _064063 {
             get {
@@ -10849,7 +12019,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_DATALUXE.
         /// </summary>
         public static string _064064 {
             get {
@@ -10858,7 +12028,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_SASAKI.
         /// </summary>
         public static string _064065 {
             get {
@@ -10867,7 +12037,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_AR.
         /// </summary>
         public static string _064066 {
             get {
@@ -10876,7 +12046,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_SMG.
         /// </summary>
         public static string _064067 {
             get {
@@ -10885,7 +12055,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_BR.
         /// </summary>
         public static string _064068 {
             get {
@@ -10894,7 +12064,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_CR.
         /// </summary>
         public static string _064069 {
             get {
@@ -10903,7 +12073,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_LMG.
         /// </summary>
         public static string _064070 {
             get {
@@ -10912,7 +12082,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_SNIPER.
         /// </summary>
         public static string _064071 {
             get {
@@ -10921,7 +12091,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_SHOTGUN.
         /// </summary>
         public static string _064072 {
             get {
@@ -10930,7 +12100,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_9MM.
         /// </summary>
         public static string _064073 {
             get {
@@ -10939,7 +12109,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_45.
         /// </summary>
         public static string _064074 {
             get {
@@ -10948,7 +12118,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_REVOLVER.
         /// </summary>
         public static string _064075 {
             get {
@@ -10957,7 +12127,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_MACHINEPISTOL.
         /// </summary>
         public static string _064076 {
             get {
@@ -10966,7 +12136,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_BURSTPISTOL.
         /// </summary>
         public static string _064077 {
             get {
@@ -10975,7 +12145,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_HAMMER.
         /// </summary>
         public static string _064078 {
             get {
@@ -10984,7 +12154,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_MACHETE.
         /// </summary>
         public static string _064079 {
             get {
@@ -10993,7 +12163,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_SONICKNIFE.
         /// </summary>
         public static string _064080 {
             get {
@@ -11002,7 +12172,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_KNIFE.
         /// </summary>
         public static string _064081 {
             get {
@@ -11011,7 +12181,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_RAILGUN.
         /// </summary>
         public static string _064082 {
             get {
@@ -11020,7 +12190,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_MINIGUN.
         /// </summary>
         public static string _064083 {
             get {
@@ -11029,7 +12199,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_STINGER.
         /// </summary>
         public static string _064084 {
             get {
@@ -11038,7 +12208,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_SWARM.
         /// </summary>
         public static string _064085 {
             get {
@@ -11047,7 +12217,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_GRENADELAUNCHER.
         /// </summary>
         public static string _064086 {
             get {
@@ -11056,7 +12226,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_FLAMETHROWER.
         /// </summary>
         public static string _064087 {
             get {
@@ -11065,7 +12235,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_TURRET.
         /// </summary>
         public static string _064088 {
             get {
@@ -11074,7 +12244,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_AIRSTRIKE.
         /// </summary>
         public static string _064089 {
             get {
@@ -11083,7 +12253,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_HARDSUIT.
         /// </summary>
         public static string _064090 {
             get {
@@ -11092,7 +12262,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_HEAL.
         /// </summary>
         public static string _064091 {
             get {
@@ -11101,7 +12271,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_AMMO.
         /// </summary>
         public static string _064092 {
             get {
@@ -11110,7 +12280,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_HEAVYAMMO.
         /// </summary>
         public static string _064093 {
             get {
@@ -11119,7 +12289,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_SHOCKMINE.
         /// </summary>
         public static string _064094 {
             get {
@@ -11128,7 +12298,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_FRAG.
         /// </summary>
         public static string _064095 {
             get {
@@ -11137,7 +12307,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_DECOY.
         /// </summary>
         public static string _064096 {
             get {
@@ -11146,7 +12316,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_DIGI.
         /// </summary>
         public static string _064097 {
             get {
@@ -11155,7 +12325,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_EMP.
         /// </summary>
         public static string _064098 {
             get {
@@ -11164,7 +12334,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_ELECTROGRENADE.
         /// </summary>
         public static string _064099 {
             get {
@@ -11173,7 +12343,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_JAMMER.
         /// </summary>
         public static string _064100 {
             get {
@@ -11182,7 +12352,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_HE.
         /// </summary>
         public static string _064101 {
             get {
@@ -11191,7 +12361,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_HEALPACK.
         /// </summary>
         public static string _064102 {
             get {
@@ -11200,7 +12370,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_AMMOPACK.
         /// </summary>
         public static string _064103 {
             get {
@@ -11209,7 +12379,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_REVIVEPACK.
         /// </summary>
         public static string _064104 {
             get {
@@ -11218,7 +12388,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_TOXICGRENADE.
         /// </summary>
         public static string _064105 {
             get {
@@ -11227,7 +12397,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_BARRIER.
         /// </summary>
         public static string _064106 {
             get {
@@ -11236,7 +12406,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_REPAIR.
         /// </summary>
         public static string _064107 {
             get {
@@ -11245,7 +12415,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_HRVRESET.
         /// </summary>
         public static string _064108 {
             get {
@@ -11254,7 +12424,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_PROXMINE.
         /// </summary>
         public static string _064109 {
             get {
@@ -11263,7 +12433,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_HRVPING.
         /// </summary>
         public static string _064110 {
             get {
@@ -11272,7 +12442,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_CLOAK.
         /// </summary>
         public static string _064111 {
             get {
@@ -11281,7 +12451,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_EXPLOSIVEAMMO.
         /// </summary>
         public static string _064112 {
             get {
@@ -11290,7 +12460,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_TOXICAMMO.
         /// </summary>
         public static string _064113 {
             get {
@@ -11299,7 +12469,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_INCINDIARYAMMO.
         /// </summary>
         public static string _064114 {
             get {
@@ -11308,7 +12478,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_SHOCKAMMO.
         /// </summary>
         public static string _064115 {
             get {
@@ -11317,7 +12487,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_30DAYSFIGHT.
         /// </summary>
         public static string _064116 {
             get {
@@ -11326,7 +12496,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_LEVEL_40.
         /// </summary>
         public static string _064117 {
             get {
@@ -11335,7 +12505,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_LEVEL_45.
         /// </summary>
         public static string _064118 {
             get {
@@ -11344,7 +12514,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_LEVEL_50.
         /// </summary>
         public static string _064119 {
             get {
@@ -11353,7 +12523,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_HEROGRENDEL.
         /// </summary>
         public static string _064120 {
             get {
@@ -11362,7 +12532,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_HEROVIPER.
         /// </summary>
         public static string _064121 {
             get {
@@ -11371,7 +12541,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_HERODUCHESS.
         /// </summary>
         public static string _064122 {
             get {
@@ -11380,7 +12550,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_HERODEACON.
         /// </summary>
         public static string _064123 {
             get {
@@ -11389,7 +12559,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_HEROMARS.
         /// </summary>
         public static string _064124 {
             get {
@@ -11398,7 +12568,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_HEROCHRONOS.
         /// </summary>
         public static string _064125 {
             get {
@@ -11407,7 +12577,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_HEROLAZARUS.
         /// </summary>
         public static string _064126 {
             get {
@@ -11416,7 +12586,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_HEROARTEMIS.
         /// </summary>
         public static string _064127 {
             get {
@@ -11425,7 +12595,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_HEROCRUSHER.
         /// </summary>
         public static string _064128 {
             get {
@@ -11434,7 +12604,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_HEROLILITH.
         /// </summary>
         public static string _064129 {
             get {
@@ -11443,7 +12613,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_HEROWHITEKNIGHT.
         /// </summary>
         public static string _064130 {
             get {
@@ -11452,7 +12622,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_KATANA.
         /// </summary>
         public static string _064131 {
             get {
@@ -11461,7 +12631,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_HSDECOY.
         /// </summary>
         public static string _064132 {
             get {
@@ -11470,7 +12640,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_THROWINGAXE.
         /// </summary>
         public static string _064133 {
             get {
@@ -11479,7 +12649,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_THROWINGKNIFE.
         /// </summary>
         public static string _064134 {
             get {
@@ -11488,7 +12658,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_CROWBAR.
         /// </summary>
         public static string _064135 {
             get {
@@ -11497,7 +12667,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_RESPAWN.
         /// </summary>
         public static string _064136 {
             get {
@@ -11506,7 +12676,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_EXPLOSIVEGEAR.
         /// </summary>
         public static string _064137 {
             get {
@@ -11515,7 +12685,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_TOXICGEAR.
         /// </summary>
         public static string _064138 {
             get {
@@ -11524,7 +12694,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_INCENDIARYGEAR.
         /// </summary>
         public static string _064139 {
             get {
@@ -11533,7 +12703,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_SHOCKGEAR.
         /// </summary>
         public static string _064140 {
             get {
@@ -11542,7 +12712,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_MELEEGEAR.
         /// </summary>
         public static string _064141 {
             get {
@@ -11551,7 +12721,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_HOLODECOY.
         /// </summary>
         public static string _064142 {
             get {
@@ -11560,7 +12730,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_SCORPION.
         /// </summary>
         public static string _064143 {
             get {
@@ -11569,7 +12739,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_ROBOTPOD.
         /// </summary>
         public static string _064144 {
             get {
@@ -11578,7 +12748,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_NINJASTARS.
         /// </summary>
         public static string _064146 {
             get {
@@ -11587,7 +12757,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_FLAREGUN.
         /// </summary>
         public static string _064147 {
             get {
@@ -11596,7 +12766,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_HMG.
         /// </summary>
         public static string _064148 {
             get {
@@ -11605,7 +12775,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_SARK.
         /// </summary>
         public static string _064149 {
             get {
@@ -11614,7 +12784,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_SMG2.
         /// </summary>
         public static string _064150 {
             get {
@@ -11623,7 +12793,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_HAR.
         /// </summary>
         public static string _064151 {
             get {
@@ -11632,7 +12802,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_AMR.
         /// </summary>
         public static string _064152 {
             get {
@@ -11641,7 +12811,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_SMGi.
         /// </summary>
         public static string _064153 {
             get {
@@ -11650,7 +12820,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_BPFA.
         /// </summary>
         public static string _064154 {
             get {
@@ -11659,7 +12829,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_SOON.
         /// </summary>
         public static string _064155 {
             get {
@@ -11668,7 +12838,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_HSLBOT.
         /// </summary>
         public static string _064156 {
             get {
@@ -11677,7 +12847,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_HSLWHITE.
         /// </summary>
         public static string _064157 {
             get {
@@ -11686,7 +12856,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_HSLBOTISOLATED.
         /// </summary>
         public static string _064158 {
             get {
@@ -11695,7 +12865,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_PARITY_PATCH.
         /// </summary>
         public static string _064159 {
             get {
@@ -11704,7 +12874,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_ANIM_LAUGHPUMPKIN.
         /// </summary>
         public static string _064200 {
             get {
@@ -11713,7 +12883,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_ANIM_GRAYZOMBIELOGO.
         /// </summary>
         public static string _064201 {
             get {
@@ -11722,7 +12892,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_ANIM_BLRLOGO_SPIN.
         /// </summary>
         public static string _064202 {
             get {
@@ -11731,7 +12901,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_ANIM_MLG_FallLOGO_SPIN.
         /// </summary>
         public static string _064203 {
             get {
@@ -11740,7 +12910,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_ANIM_HSLBOT_HSL.
         /// </summary>
         public static string _064204 {
             get {
@@ -11749,7 +12919,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_STENCIL_A.
         /// </summary>
         public static string _064280 {
             get {
@@ -11758,7 +12928,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_STENCIL_B.
         /// </summary>
         public static string _064281 {
             get {
@@ -11767,7 +12937,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_STENCIL_C.
         /// </summary>
         public static string _064282 {
             get {
@@ -11776,7 +12946,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_STENCIL_D.
         /// </summary>
         public static string _064283 {
             get {
@@ -11785,7 +12955,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_STENCIL_E.
         /// </summary>
         public static string _064284 {
             get {
@@ -11794,7 +12964,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_STENCIL_F.
         /// </summary>
         public static string _064285 {
             get {
@@ -11803,7 +12973,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_STENCIL_G.
         /// </summary>
         public static string _064286 {
             get {
@@ -11812,7 +12982,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_STENCIL_H.
         /// </summary>
         public static string _064287 {
             get {
@@ -11821,7 +12991,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_STENCIL_I.
         /// </summary>
         public static string _064288 {
             get {
@@ -11830,7 +13000,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_STENCIL_J.
         /// </summary>
         public static string _064289 {
             get {
@@ -11839,7 +13009,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_STENCIL_K.
         /// </summary>
         public static string _064290 {
             get {
@@ -11848,7 +13018,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_STENCIL_L.
         /// </summary>
         public static string _064291 {
             get {
@@ -11857,7 +13027,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_STENCIL_M.
         /// </summary>
         public static string _064292 {
             get {
@@ -11866,7 +13036,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_STENCIL_N.
         /// </summary>
         public static string _064293 {
             get {
@@ -11875,7 +13045,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_STENCIL_O.
         /// </summary>
         public static string _064294 {
             get {
@@ -11884,7 +13054,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_STENCIL_P.
         /// </summary>
         public static string _064295 {
             get {
@@ -11893,7 +13063,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_STENCIL_Q.
         /// </summary>
         public static string _064296 {
             get {
@@ -11902,7 +13072,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_STENCIL_R.
         /// </summary>
         public static string _064297 {
             get {
@@ -11911,7 +13081,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_STENCIL_S.
         /// </summary>
         public static string _064298 {
             get {
@@ -11920,7 +13090,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_STENCIL_T.
         /// </summary>
         public static string _064299 {
             get {
@@ -11929,7 +13099,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_STENCIL_U.
         /// </summary>
         public static string _064300 {
             get {
@@ -11938,7 +13108,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_STENCIL_V.
         /// </summary>
         public static string _064301 {
             get {
@@ -11947,7 +13117,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_STENCIL_W.
         /// </summary>
         public static string _064302 {
             get {
@@ -11956,7 +13126,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_STENCIL_X.
         /// </summary>
         public static string _064303 {
             get {
@@ -11965,7 +13135,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_STENCIL_Y.
         /// </summary>
         public static string _064304 {
             get {
@@ -11974,7 +13144,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_STENCIL_Z.
         /// </summary>
         public static string _064305 {
             get {
@@ -11983,7 +13153,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_STENCIL_0.
         /// </summary>
         public static string _064306 {
             get {
@@ -11992,7 +13162,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_STENCIL_1.
         /// </summary>
         public static string _064307 {
             get {
@@ -12001,7 +13171,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_STENCIL_2.
         /// </summary>
         public static string _064308 {
             get {
@@ -12010,7 +13180,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_STENCIL_3.
         /// </summary>
         public static string _064309 {
             get {
@@ -12019,7 +13189,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_STENCIL_4.
         /// </summary>
         public static string _064310 {
             get {
@@ -12028,7 +13198,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_STENCIL_5.
         /// </summary>
         public static string _064311 {
             get {
@@ -12037,7 +13207,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_STENCIL_6.
         /// </summary>
         public static string _064312 {
             get {
@@ -12046,7 +13216,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_STENCIL_7.
         /// </summary>
         public static string _064313 {
             get {
@@ -12055,7 +13225,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_STENCIL_8.
         /// </summary>
         public static string _064314 {
             get {
@@ -12064,7 +13234,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_STENCIL_9.
         /// </summary>
         public static string _064315 {
             get {
@@ -12073,7 +13243,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_HAND_A.
         /// </summary>
         public static string _064316 {
             get {
@@ -12082,7 +13252,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_HAND_B.
         /// </summary>
         public static string _064317 {
             get {
@@ -12091,7 +13261,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_HAND_C.
         /// </summary>
         public static string _064318 {
             get {
@@ -12100,7 +13270,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_HAND_D.
         /// </summary>
         public static string _064319 {
             get {
@@ -12109,7 +13279,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_HAND_E.
         /// </summary>
         public static string _064320 {
             get {
@@ -12118,7 +13288,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_HAND_F.
         /// </summary>
         public static string _064321 {
             get {
@@ -12127,7 +13297,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_HAND_G.
         /// </summary>
         public static string _064322 {
             get {
@@ -12136,7 +13306,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_HAND_H.
         /// </summary>
         public static string _064323 {
             get {
@@ -12145,7 +13315,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_HAND_I.
         /// </summary>
         public static string _064324 {
             get {
@@ -12154,7 +13324,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_HAND_J.
         /// </summary>
         public static string _064325 {
             get {
@@ -12163,7 +13333,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_HAND_K.
         /// </summary>
         public static string _064326 {
             get {
@@ -12172,7 +13342,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_HAND_L.
         /// </summary>
         public static string _064327 {
             get {
@@ -12181,7 +13351,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_HAND_M.
         /// </summary>
         public static string _064328 {
             get {
@@ -12190,7 +13360,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_HAND_N.
         /// </summary>
         public static string _064329 {
             get {
@@ -12199,7 +13369,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_HAND_O.
         /// </summary>
         public static string _064330 {
             get {
@@ -12208,7 +13378,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_HAND_P.
         /// </summary>
         public static string _064331 {
             get {
@@ -12217,7 +13387,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_HAND_Q.
         /// </summary>
         public static string _064332 {
             get {
@@ -12226,7 +13396,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_HAND_R.
         /// </summary>
         public static string _064333 {
             get {
@@ -12235,7 +13405,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_HAND_S.
         /// </summary>
         public static string _064334 {
             get {
@@ -12244,7 +13414,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_HAND_T.
         /// </summary>
         public static string _064335 {
             get {
@@ -12253,7 +13423,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_HAND_U.
         /// </summary>
         public static string _064336 {
             get {
@@ -12262,7 +13432,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_HAND_V.
         /// </summary>
         public static string _064337 {
             get {
@@ -12271,7 +13441,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_HAND_W.
         /// </summary>
         public static string _064338 {
             get {
@@ -12280,7 +13450,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_HAND_X.
         /// </summary>
         public static string _064339 {
             get {
@@ -12289,7 +13459,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_HAND_Y.
         /// </summary>
         public static string _064340 {
             get {
@@ -12298,7 +13468,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_HAND_Z.
         /// </summary>
         public static string _064341 {
             get {
@@ -12307,7 +13477,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_HAND_0.
         /// </summary>
         public static string _064342 {
             get {
@@ -12316,7 +13486,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_HAND_1.
         /// </summary>
         public static string _064343 {
             get {
@@ -12325,7 +13495,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_HAND_2.
         /// </summary>
         public static string _064344 {
             get {
@@ -12334,7 +13504,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_HAND_3.
         /// </summary>
         public static string _064345 {
             get {
@@ -12343,7 +13513,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_HAND_4.
         /// </summary>
         public static string _064346 {
             get {
@@ -12352,7 +13522,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_HAND_5.
         /// </summary>
         public static string _064347 {
             get {
@@ -12361,7 +13531,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_HAND_6.
         /// </summary>
         public static string _064348 {
             get {
@@ -12370,7 +13540,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_HAND_7.
         /// </summary>
         public static string _064349 {
             get {
@@ -12379,7 +13549,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_HAND_8.
         /// </summary>
         public static string _064350 {
             get {
@@ -12388,7 +13558,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_HAND_9.
         /// </summary>
         public static string _064351 {
             get {
@@ -12397,7 +13567,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_PRINT_A.
         /// </summary>
         public static string _064352 {
             get {
@@ -12406,7 +13576,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_PRINT_B.
         /// </summary>
         public static string _064353 {
             get {
@@ -12415,7 +13585,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_PRINT_C.
         /// </summary>
         public static string _064354 {
             get {
@@ -12424,7 +13594,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_PRINT_D.
         /// </summary>
         public static string _064355 {
             get {
@@ -12433,7 +13603,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_PRINT_E.
         /// </summary>
         public static string _064356 {
             get {
@@ -12442,7 +13612,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_PRINT_F.
         /// </summary>
         public static string _064357 {
             get {
@@ -12451,7 +13621,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_PRINT_G.
         /// </summary>
         public static string _064358 {
             get {
@@ -12460,7 +13630,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_PRINT_H.
         /// </summary>
         public static string _064359 {
             get {
@@ -12469,7 +13639,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_PRINT_I.
         /// </summary>
         public static string _064360 {
             get {
@@ -12478,7 +13648,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_PRINT_J.
         /// </summary>
         public static string _064361 {
             get {
@@ -12487,7 +13657,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_PRINT_K.
         /// </summary>
         public static string _064362 {
             get {
@@ -12496,7 +13666,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_PRINT_L.
         /// </summary>
         public static string _064363 {
             get {
@@ -12505,7 +13675,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_PRINT_M.
         /// </summary>
         public static string _064364 {
             get {
@@ -12514,7 +13684,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_PRINT_N.
         /// </summary>
         public static string _064365 {
             get {
@@ -12523,7 +13693,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_PRINT_O.
         /// </summary>
         public static string _064366 {
             get {
@@ -12532,7 +13702,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_PRINT_P.
         /// </summary>
         public static string _064367 {
             get {
@@ -12541,7 +13711,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_PRINT_Q.
         /// </summary>
         public static string _064368 {
             get {
@@ -12550,7 +13720,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_PRINT_R.
         /// </summary>
         public static string _064369 {
             get {
@@ -12559,7 +13729,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_PRINT_S.
         /// </summary>
         public static string _064370 {
             get {
@@ -12568,7 +13738,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_PRINT_T.
         /// </summary>
         public static string _064371 {
             get {
@@ -12577,7 +13747,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_PRINT_U.
         /// </summary>
         public static string _064372 {
             get {
@@ -12586,7 +13756,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_PRINT_V.
         /// </summary>
         public static string _064373 {
             get {
@@ -12595,7 +13765,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_PRINT_W.
         /// </summary>
         public static string _064374 {
             get {
@@ -12604,7 +13774,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_PRINT_X.
         /// </summary>
         public static string _064375 {
             get {
@@ -12613,7 +13783,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_PRINT_Y.
         /// </summary>
         public static string _064376 {
             get {
@@ -12622,7 +13792,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_PRINT_Z.
         /// </summary>
         public static string _064377 {
             get {
@@ -12631,7 +13801,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_PRINT_0.
         /// </summary>
         public static string _064378 {
             get {
@@ -12640,7 +13810,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_PRINT_1.
         /// </summary>
         public static string _064379 {
             get {
@@ -12649,7 +13819,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_PRINT_2.
         /// </summary>
         public static string _064380 {
             get {
@@ -12658,7 +13828,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_PRINT_3.
         /// </summary>
         public static string _064381 {
             get {
@@ -12667,7 +13837,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_PRINT_4.
         /// </summary>
         public static string _064382 {
             get {
@@ -12676,7 +13846,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_PRINT_5.
         /// </summary>
         public static string _064383 {
             get {
@@ -12685,7 +13855,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_PRINT_6.
         /// </summary>
         public static string _064384 {
             get {
@@ -12694,7 +13864,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_PRINT_7.
         /// </summary>
         public static string _064385 {
             get {
@@ -12703,7 +13873,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_PRINT_8.
         /// </summary>
         public static string _064386 {
             get {
@@ -12712,7 +13882,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM_PRINT_9.
         /// </summary>
         public static string _064387 {
             get {
@@ -12721,7 +13891,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM250.
         /// </summary>
         public static string _064640 {
             get {
@@ -12730,7 +13900,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM251.
         /// </summary>
         public static string _064641 {
             get {
@@ -12739,7 +13909,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM252.
         /// </summary>
         public static string _064642 {
             get {
@@ -12748,7 +13918,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM253.
         /// </summary>
         public static string _064643 {
             get {
@@ -12757,7 +13927,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM254.
         /// </summary>
         public static string _064644 {
             get {
@@ -12766,7 +13936,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM255.
         /// </summary>
         public static string _064645 {
             get {
@@ -12775,7 +13945,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM256.
         /// </summary>
         public static string _064646 {
             get {
@@ -12784,7 +13954,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM257.
         /// </summary>
         public static string _064647 {
             get {
@@ -12793,7 +13963,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM258.
         /// </summary>
         public static string _064648 {
             get {
@@ -12802,7 +13972,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM259.
         /// </summary>
         public static string _064649 {
             get {
@@ -12811,7 +13981,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM260.
         /// </summary>
         public static string _064650 {
             get {
@@ -12820,7 +13990,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM261.
         /// </summary>
         public static string _064651 {
             get {
@@ -12829,7 +13999,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM262.
         /// </summary>
         public static string _064652 {
             get {
@@ -12838,7 +14008,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM263.
         /// </summary>
         public static string _064653 {
             get {
@@ -12847,7 +14017,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM264.
         /// </summary>
         public static string _064654 {
             get {
@@ -12856,7 +14026,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM265.
         /// </summary>
         public static string _064655 {
             get {
@@ -12865,7 +14035,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM266.
         /// </summary>
         public static string _064656 {
             get {
@@ -12874,7 +14044,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM267.
         /// </summary>
         public static string _064657 {
             get {
@@ -12883,7 +14053,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM268.
         /// </summary>
         public static string _064658 {
             get {
@@ -12892,7 +14062,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM269.
         /// </summary>
         public static string _064659 {
             get {
@@ -12901,7 +14071,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM270.
         /// </summary>
         public static string _064660 {
             get {
@@ -12910,7 +14080,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM271.
         /// </summary>
         public static string _064661 {
             get {
@@ -12919,7 +14089,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM272.
         /// </summary>
         public static string _064662 {
             get {
@@ -12928,7 +14098,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM273.
         /// </summary>
         public static string _064663 {
             get {
@@ -12937,7 +14107,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM274.
         /// </summary>
         public static string _064664 {
             get {
@@ -12946,7 +14116,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM275.
         /// </summary>
         public static string _064665 {
             get {
@@ -12955,7 +14125,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM276.
         /// </summary>
         public static string _064666 {
             get {
@@ -12964,7 +14134,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM277.
         /// </summary>
         public static string _064667 {
             get {
@@ -12973,7 +14143,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM278.
         /// </summary>
         public static string _064668 {
             get {
@@ -12982,7 +14152,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM279.
         /// </summary>
         public static string _064669 {
             get {
@@ -12991,7 +14161,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM280.
         /// </summary>
         public static string _064670 {
             get {
@@ -13000,7 +14170,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM281.
         /// </summary>
         public static string _064671 {
             get {
@@ -13009,7 +14179,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM282.
         /// </summary>
         public static string _064672 {
             get {
@@ -13018,7 +14188,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM283.
         /// </summary>
         public static string _064673 {
             get {
@@ -13027,7 +14197,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM284.
         /// </summary>
         public static string _064674 {
             get {
@@ -13036,7 +14206,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM285.
         /// </summary>
         public static string _064675 {
             get {
@@ -13045,7 +14215,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM286.
         /// </summary>
         public static string _064676 {
             get {
@@ -13054,7 +14224,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM287.
         /// </summary>
         public static string _064677 {
             get {
@@ -13063,7 +14233,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM288.
         /// </summary>
         public static string _064678 {
             get {
@@ -13072,7 +14242,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM289.
         /// </summary>
         public static string _064679 {
             get {
@@ -13081,7 +14251,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM290.
         /// </summary>
         public static string _064680 {
             get {
@@ -13090,7 +14260,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM291.
         /// </summary>
         public static string _064681 {
             get {
@@ -13099,7 +14269,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM292.
         /// </summary>
         public static string _064682 {
             get {
@@ -13108,7 +14278,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM500.
         /// </summary>
         public static string _064740 {
             get {
@@ -13117,7 +14287,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM501.
         /// </summary>
         public static string _064741 {
             get {
@@ -13126,7 +14296,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM502.
         /// </summary>
         public static string _064742 {
             get {
@@ -13135,7 +14305,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM503.
         /// </summary>
         public static string _064743 {
             get {
@@ -13144,7 +14314,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM504.
         /// </summary>
         public static string _064744 {
             get {
@@ -13153,7 +14323,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM505.
         /// </summary>
         public static string _064745 {
             get {
@@ -13162,7 +14332,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM750.
         /// </summary>
         public static string _064750 {
             get {
@@ -13171,7 +14341,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM751.
         /// </summary>
         public static string _064751 {
             get {
@@ -13180,7 +14350,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM752.
         /// </summary>
         public static string _064752 {
             get {
@@ -13189,7 +14359,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM756.
         /// </summary>
         public static string _064756 {
             get {
@@ -13198,7 +14368,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM757.
         /// </summary>
         public static string _064757 {
             get {
@@ -13207,7 +14377,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM758.
         /// </summary>
         public static string _064758 {
             get {
@@ -13216,7 +14386,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM762.
         /// </summary>
         public static string _064762 {
             get {
@@ -13225,7 +14395,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM763.
         /// </summary>
         public static string _064763 {
             get {
@@ -13234,7 +14404,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM764.
         /// </summary>
         public static string _064764 {
             get {
@@ -13243,7 +14413,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM765.
         /// </summary>
         public static string _064765 {
             get {
@@ -13252,7 +14422,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM766.
         /// </summary>
         public static string _064766 {
             get {
@@ -13261,7 +14431,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM767.
         /// </summary>
         public static string _064767 {
             get {
@@ -13270,7 +14440,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM771.
         /// </summary>
         public static string _064771 {
             get {
@@ -13279,7 +14449,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM772.
         /// </summary>
         public static string _064772 {
             get {
@@ -13288,7 +14458,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM773.
         /// </summary>
         public static string _064773 {
             get {
@@ -13297,7 +14467,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM777.
         /// </summary>
         public static string _064777 {
             get {
@@ -13306,7 +14476,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM778.
         /// </summary>
         public static string _064778 {
             get {
@@ -13315,7 +14485,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM779.
         /// </summary>
         public static string _064779 {
             get {
@@ -13324,7 +14494,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM780.
         /// </summary>
         public static string _064780 {
             get {
@@ -13333,7 +14503,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM781.
         /// </summary>
         public static string _064781 {
             get {
@@ -13342,7 +14512,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM782.
         /// </summary>
         public static string _064782 {
             get {
@@ -13351,7 +14521,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM786.
         /// </summary>
         public static string _064786 {
             get {
@@ -13360,7 +14530,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM787.
         /// </summary>
         public static string _064787 {
             get {
@@ -13369,7 +14539,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM788.
         /// </summary>
         public static string _064788 {
             get {
@@ -13378,7 +14548,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM792.
         /// </summary>
         public static string _064792 {
             get {
@@ -13387,7 +14557,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM793.
         /// </summary>
         public static string _064793 {
             get {
@@ -13396,7 +14566,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM794.
         /// </summary>
         public static string _064794 {
             get {
@@ -13405,7 +14575,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM795.
         /// </summary>
         public static string _064795 {
             get {
@@ -13414,7 +14584,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM796.
         /// </summary>
         public static string _064796 {
             get {
@@ -13423,7 +14593,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM797.
         /// </summary>
         public static string _064797 {
             get {
@@ -13432,7 +14602,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM801.
         /// </summary>
         public static string _064801 {
             get {
@@ -13441,7 +14611,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM802.
         /// </summary>
         public static string _064802 {
             get {
@@ -13450,7 +14620,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM803.
         /// </summary>
         public static string _064803 {
             get {
@@ -13459,7 +14629,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM807.
         /// </summary>
         public static string _064807 {
             get {
@@ -13468,7 +14638,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM808.
         /// </summary>
         public static string _064808 {
             get {
@@ -13477,7 +14647,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to EMBLEM809.
         /// </summary>
         public static string _064809 {
             get {
@@ -13855,7 +15025,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to MK1 Assault AI.
         /// </summary>
         public static string _200013 {
             get {
@@ -13864,7 +15034,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Standard Issue.
         /// </summary>
         public static string _630100 {
             get {
@@ -13873,7 +15043,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Dust Digital.
         /// </summary>
         public static string _630101 {
             get {
@@ -13882,7 +15052,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Rockwall.
         /// </summary>
         public static string _630102 {
             get {
@@ -13891,7 +15061,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Sandstorm.
         /// </summary>
         public static string _630103 {
             get {
@@ -13900,7 +15070,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Digital Red.
         /// </summary>
         public static string _630104 {
             get {
@@ -13909,7 +15079,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Urban Digital.
         /// </summary>
         public static string _630105 {
             get {
@@ -13918,7 +15088,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Dust Gray.
         /// </summary>
         public static string _630106 {
             get {
@@ -13927,7 +15097,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Hillside Brown.
         /// </summary>
         public static string _630107 {
             get {
@@ -13936,7 +15106,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Brown Tiger.
         /// </summary>
         public static string _630108 {
             get {
@@ -13945,7 +15115,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Ragnarok.
         /// </summary>
         public static string _630109 {
             get {
@@ -13954,7 +15124,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Mud Flare.
         /// </summary>
         public static string _630110 {
             get {
@@ -13963,7 +15133,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Urban Dust.
         /// </summary>
         public static string _630111 {
             get {
@@ -13972,7 +15142,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Red Leopard.
         /// </summary>
         public static string _630112 {
             get {
@@ -13981,7 +15151,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Winter Rock.
         /// </summary>
         public static string _630113 {
             get {
@@ -13990,7 +15160,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Digi Tundra.
         /// </summary>
         public static string _630114 {
             get {
@@ -13999,7 +15169,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Spotted Ground.
         /// </summary>
         public static string _630115 {
             get {
@@ -14008,7 +15178,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Dark Brown.
         /// </summary>
         public static string _630116 {
             get {
@@ -14017,7 +15187,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Gray Operation.
         /// </summary>
         public static string _630117 {
             get {
@@ -14026,7 +15196,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Orange Tiger.
         /// </summary>
         public static string _630118 {
             get {
@@ -14035,7 +15205,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Hillside Operation.
         /// </summary>
         public static string _630119 {
             get {
@@ -14044,7 +15214,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Broken Rock.
         /// </summary>
         public static string _630120 {
             get {
@@ -14053,7 +15223,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Shadow.
         /// </summary>
         public static string _630121 {
             get {
@@ -14062,7 +15232,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Bloodsport.
         /// </summary>
         public static string _630122 {
             get {
@@ -14071,7 +15241,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Sahara.
         /// </summary>
         public static string _630123 {
             get {
@@ -14080,7 +15250,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Forest.
         /// </summary>
         public static string _630124 {
             get {
@@ -14089,7 +15259,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Mountain Lion.
         /// </summary>
         public static string _630125 {
             get {
@@ -14098,7 +15268,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Ice Hex.
         /// </summary>
         public static string _630126 {
             get {
@@ -14107,7 +15277,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Urban Winter.
         /// </summary>
         public static string _630127 {
             get {
@@ -14116,7 +15286,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Urban Nest.
         /// </summary>
         public static string _630128 {
             get {
@@ -14125,7 +15295,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Tactical Infil.
         /// </summary>
         public static string _630129 {
             get {
@@ -14134,7 +15304,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Avalanche.
         /// </summary>
         public static string _630130 {
             get {
@@ -14143,7 +15313,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Olive.
         /// </summary>
         public static string _630131 {
             get {
@@ -14152,7 +15322,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Tactical Winter.
         /// </summary>
         public static string _630132 {
             get {
@@ -14161,7 +15331,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Wrath.
         /// </summary>
         public static string _630133 {
             get {
@@ -14170,7 +15340,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Drifter.
         /// </summary>
         public static string _630134 {
             get {
@@ -14179,7 +15349,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Ocean Fury.
         /// </summary>
         public static string _630135 {
             get {
@@ -14188,7 +15358,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Gray.
         /// </summary>
         public static string _630136 {
             get {
@@ -14197,7 +15367,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Marked Hunter.
         /// </summary>
         public static string _630137 {
             get {
@@ -14206,7 +15376,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Snow Leopard.
         /// </summary>
         public static string _630138 {
             get {
@@ -14215,7 +15385,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Forest Combat.
         /// </summary>
         public static string _630139 {
             get {
@@ -14224,7 +15394,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Seized.
         /// </summary>
         public static string _630140 {
             get {
@@ -14233,7 +15403,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Concrete Gray.
         /// </summary>
         public static string _630141 {
             get {
@@ -14242,7 +15412,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Green Plankton.
         /// </summary>
         public static string _630142 {
             get {
@@ -14251,7 +15421,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Mountain Peak.
         /// </summary>
         public static string _630143 {
             get {
@@ -14260,7 +15430,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Gray Leaf.
         /// </summary>
         public static string _630144 {
             get {
@@ -14269,7 +15439,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Snowstorm.
         /// </summary>
         public static string _630145 {
             get {
@@ -14278,7 +15448,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Dark Gray.
         /// </summary>
         public static string _630146 {
             get {
@@ -14287,7 +15457,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Snowdrift.
         /// </summary>
         public static string _630147 {
             get {
@@ -14296,7 +15466,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Grassland Hex.
         /// </summary>
         public static string _630148 {
             get {
@@ -14305,7 +15475,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Urban Hex.
         /// </summary>
         public static string _630149 {
             get {
@@ -14314,7 +15484,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Shattered Poles.
         /// </summary>
         public static string _630150 {
             get {
@@ -14323,7 +15493,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Metallic Bronze.
         /// </summary>
         public static string _630151 {
             get {
@@ -14332,7 +15502,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Metallic Silver.
         /// </summary>
         public static string _630152 {
             get {
@@ -14341,7 +15511,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Metallic Gold.
         /// </summary>
         public static string _630153 {
             get {
@@ -14350,7 +15520,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Metallic Pink.
         /// </summary>
         public static string _630154 {
             get {
@@ -14359,7 +15529,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Metallic Orange.
         /// </summary>
         public static string _630155 {
             get {
@@ -14368,7 +15538,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Metallic Cobalt Blue.
         /// </summary>
         public static string _630156 {
             get {
@@ -14377,7 +15547,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Metallic Toxic Green.
         /// </summary>
         public static string _630157 {
             get {
@@ -14386,7 +15556,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Matte Pink.
         /// </summary>
         public static string _630158 {
             get {
@@ -14395,7 +15565,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Matte Orange.
         /// </summary>
         public static string _630159 {
             get {
@@ -14404,7 +15574,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Matte Red.
         /// </summary>
         public static string _630160 {
             get {
@@ -14413,7 +15583,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Matte Dark Red.
         /// </summary>
         public static string _630161 {
             get {
@@ -14422,7 +15592,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Matte Baby Blue.
         /// </summary>
         public static string _630162 {
             get {
@@ -14431,7 +15601,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Matte Dark Blue.
         /// </summary>
         public static string _630163 {
             get {
@@ -14440,7 +15610,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Matte Black.
         /// </summary>
         public static string _630164 {
             get {
@@ -14449,7 +15619,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to White.
         /// </summary>
         public static string _630165 {
             get {
@@ -14458,7 +15628,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Matte Dark Purple.
         /// </summary>
         public static string _630166 {
             get {
@@ -14467,7 +15637,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Matte Green.
         /// </summary>
         public static string _630167 {
             get {
@@ -14476,7 +15646,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Matte Yellow.
         /// </summary>
         public static string _630168 {
             get {
@@ -14485,7 +15655,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Zombie Studio Dev Camo.
+        ///   Looks up a localized string similar to Super Secret.
         /// </summary>
         public static string _630169 {
             get {
@@ -14494,7 +15664,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to FPSGuru.com Partner Camo.
         /// </summary>
         public static string _630170 {
             get {
@@ -14503,7 +15673,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to IGN.com Partner Camo.
         /// </summary>
         public static string _630171 {
             get {
@@ -14512,7 +15682,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to MMOBomb.com Partner Camo.
         /// </summary>
         public static string _630172 {
             get {
@@ -14521,7 +15691,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Secret Silver.
         /// </summary>
         public static string _630173 {
             get {
@@ -14530,7 +15700,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Cash.
         /// </summary>
         public static string _630174 {
             get {
@@ -14539,7 +15709,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to The Benjamins.
         /// </summary>
         public static string _630175 {
             get {
@@ -14548,7 +15718,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Extra Life Charity is a weapon and armor camo that was available on October 25th, 2014 and obtained by donating $50 for charity to help sick kids. Free 7 day versions of them were given away prior that date..
+        ///   Looks up a localized string similar to Extra Life Charity.
         /// </summary>
         public static string _630176 {
             get {
@@ -14557,7 +15727,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to KBMOD.com Vintage.
         /// </summary>
         public static string _630177 {
             get {
@@ -14566,7 +15736,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Astro Graffiti Camos were given away on PAX EAST 2013 as redeemable codes. So far there have not been any more redeemable codes..
+        ///   Looks up a localized string similar to Astro Graffiti Autumn.
         /// </summary>
         public static string _630178 {
             get {
@@ -14575,7 +15745,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Astro Graffiti Camos were given away on PAX EAST 2013 as redeemable codes. So far there have not been any more redeemable codes..
+        ///   Looks up a localized string similar to Astro Graffiti.
         /// </summary>
         public static string _630179 {
             get {
@@ -14584,7 +15754,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Astro Graffiti Camos were given away on PAX EAST 2013 as redeemable codes. So far there have not been any more redeemable codes..
+        ///   Looks up a localized string similar to Astro Graffiti Black.
         /// </summary>
         public static string _630180 {
             get {
@@ -14593,7 +15763,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Science.
         /// </summary>
         public static string _630181 {
             get {
@@ -14602,7 +15772,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to .
+        ///   Looks up a localized string similar to Hardsuit Pilot Red.
         /// </summary>
         public static string _630182 {
             get {
@@ -14611,7 +15781,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Hardsuit Pilot Orange.
         /// </summary>
         public static string _630183 {
             get {
@@ -14620,7 +15790,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to ?.
+        ///   Looks up a localized string similar to Hardsuit Pilot Yellow.
         /// </summary>
         public static string _630184 {
             get {
@@ -14629,7 +15799,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Hardsuit Pilot Green.
         /// </summary>
         public static string _630185 {
             get {
@@ -14638,7 +15808,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Hardsuit Pilot Blue.
         /// </summary>
         public static string _630186 {
             get {
@@ -14647,7 +15817,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Hardsuit Pilot Purple.
         /// </summary>
         public static string _630187 {
             get {
@@ -14656,7 +15826,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Hardsuit Pilot Pink.
         /// </summary>
         public static string _630188 {
             get {
@@ -14665,7 +15835,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Hardsuit Pilot White.
         /// </summary>
         public static string _630189 {
             get {
@@ -14674,7 +15844,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Digital Blue.
         /// </summary>
         public static string _630190 {
             get {
@@ -14683,7 +15853,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Digital Yellow.
         /// </summary>
         public static string _630191 {
             get {
@@ -14692,7 +15862,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Emergency Relief.
         /// </summary>
         public static string _630192 {
             get {
@@ -14701,7 +15871,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Medic 2.
         /// </summary>
         public static string _630193 {
             get {
@@ -14710,7 +15880,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to ?.
+        ///   Looks up a localized string similar to Vector.
         /// </summary>
         public static string _630194 {
             get {
@@ -14719,7 +15889,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Veteran.
         /// </summary>
         public static string _630195 {
             get {
@@ -14728,7 +15898,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Originally, this camo could only be obtained as an extra reward for buying the Blacklight T-Shirt..
+        ///   Looks up a localized string similar to Retribution Elite.
         /// </summary>
         public static string _630196 {
             get {
@@ -14737,7 +15907,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Tiger Elite.
         /// </summary>
         public static string _630197 {
             get {
@@ -14746,7 +15916,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Daylight is a promotional Camo Zombie Studios Released In 2014 For The Release Of The Game Daylight. Daylight was given to all players during this previous time..
+        ///   Looks up a localized string similar to Daylight.
         /// </summary>
         public static string _630198 {
             get {
@@ -14755,7 +15925,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Winter Operations.
         /// </summary>
         public static string _630199 {
             get {
@@ -14764,7 +15934,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Bearded Operations.
         /// </summary>
         public static string _630200 {
             get {
@@ -14773,7 +15943,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to BCL TourNament.
         /// </summary>
         public static string _630201 {
             get {
@@ -14782,7 +15952,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to This camo can be won from the Valentines Day Lotto Box, available during the month of February..
+        ///   Looks up a localized string similar to XXOO.
         /// </summary>
         public static string _630202 {
             get {
@@ -14791,7 +15961,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Beta.
         /// </summary>
         public static string _630203 {
             get {
@@ -14800,7 +15970,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Class of 2012.
         /// </summary>
         public static string _630204 {
             get {
@@ -14809,7 +15979,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Class of 2013.
         /// </summary>
         public static string _630205 {
             get {
@@ -14818,7 +15988,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Class of 2014.
         /// </summary>
         public static string _630206 {
             get {
@@ -14827,7 +15997,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Class of 2015.
         /// </summary>
         public static string _630207 {
             get {
@@ -14836,7 +16006,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Class of 2016.
         /// </summary>
         public static string _630208 {
             get {
@@ -14845,7 +16015,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Class of 2017.
         /// </summary>
         public static string _630209 {
             get {
@@ -14854,7 +16024,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Candy Cane.
         /// </summary>
         public static string _630210 {
             get {
@@ -14863,7 +16033,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Gingerbread.
         /// </summary>
         public static string _630211 {
             get {
@@ -14872,7 +16042,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Green Wrapping Paper.
         /// </summary>
         public static string _630212 {
             get {
@@ -14881,7 +16051,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Red Wrapping Paper.
         /// </summary>
         public static string _630213 {
             get {
@@ -14890,7 +16060,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Snowflake.
         /// </summary>
         public static string _630214 {
             get {
@@ -14899,7 +16069,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Love Fool.
         /// </summary>
         public static string _630215 {
             get {
@@ -14908,7 +16078,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Easter Blue.
         /// </summary>
         public static string _630216 {
             get {
@@ -14917,7 +16087,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Easter Green.
         /// </summary>
         public static string _630217 {
             get {
@@ -14926,7 +16096,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Easter Pink.
         /// </summary>
         public static string _630218 {
             get {
@@ -14935,7 +16105,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Easter Purple.
         /// </summary>
         public static string _630219 {
             get {
@@ -14944,7 +16114,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Easter Yellow.
         /// </summary>
         public static string _630220 {
             get {
@@ -14953,7 +16123,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to KBMOD.com New.
         /// </summary>
         public static string _630221 {
             get {
@@ -14962,7 +16132,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to EBL Tourney.
         /// </summary>
         public static string _630222 {
             get {
@@ -14971,7 +16141,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Bloodmoney.
         /// </summary>
         public static string _630223 {
             get {
@@ -14980,7 +16150,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Bloodmoney 2.
         /// </summary>
         public static string _630224 {
             get {
@@ -14989,7 +16159,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Cracked Apple.
         /// </summary>
         public static string _630225 {
             get {
@@ -14998,7 +16168,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Cracked Apple Pink.
         /// </summary>
         public static string _630226 {
             get {
@@ -15007,7 +16177,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Cracked Apple Red.
         /// </summary>
         public static string _630227 {
             get {
@@ -15016,7 +16186,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Digiplex.
         /// </summary>
         public static string _630228 {
             get {
@@ -15025,7 +16195,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Digiplex 2.
         /// </summary>
         public static string _630229 {
             get {
@@ -15034,7 +16204,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Digital Scatter.
         /// </summary>
         public static string _630230 {
             get {
@@ -15043,7 +16213,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Digital Scatter Green.
         /// </summary>
         public static string _630231 {
             get {
@@ -15052,7 +16222,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Digital Scatter Orange.
         /// </summary>
         public static string _630232 {
             get {
@@ -15061,7 +16231,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Fluffy Punk.
         /// </summary>
         public static string _630233 {
             get {
@@ -15070,7 +16240,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to GoFast.
         /// </summary>
         public static string _630234 {
             get {
@@ -15079,7 +16249,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Jagged Metallic.
         /// </summary>
         public static string _630235 {
             get {
@@ -15088,7 +16258,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Jagged Metallic Green.
         /// </summary>
         public static string _630236 {
             get {
@@ -15097,7 +16267,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Jagged Metallic Red.
         /// </summary>
         public static string _630237 {
             get {
@@ -15106,7 +16276,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Molten Shards.
         /// </summary>
         public static string _630238 {
             get {
@@ -15115,7 +16285,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Mud Rough.
         /// </summary>
         public static string _630239 {
             get {
@@ -15124,7 +16294,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Mud Rough Pink.
         /// </summary>
         public static string _630240 {
             get {
@@ -15133,7 +16303,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Mud Rough Red.
         /// </summary>
         public static string _630241 {
             get {
@@ -15142,7 +16312,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Quiet Sand.
         /// </summary>
         public static string _630242 {
             get {
@@ -15151,7 +16321,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Quiet Sand Blue.
         /// </summary>
         public static string _630243 {
             get {
@@ -15160,7 +16330,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Quiet Sand Green.
         /// </summary>
         public static string _630244 {
             get {
@@ -15169,7 +16339,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Rock Matal.
         /// </summary>
         public static string _630245 {
             get {
@@ -15178,7 +16348,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Rock Metal Blue.
         /// </summary>
         public static string _630246 {
             get {
@@ -15187,7 +16357,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Rock Metal Orange.
         /// </summary>
         public static string _630247 {
             get {
@@ -15196,7 +16366,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Rocked Scuff.
         /// </summary>
         public static string _630248 {
             get {
@@ -15205,7 +16375,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Rocked Scuff Blue.
         /// </summary>
         public static string _630249 {
             get {
@@ -15214,7 +16384,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Rocked Scuff Yellow.
         /// </summary>
         public static string _630250 {
             get {
@@ -15223,7 +16393,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Scarred Stone.
         /// </summary>
         public static string _630251 {
             get {
@@ -15232,7 +16402,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Scarred Stone Orange.
         /// </summary>
         public static string _630252 {
             get {
@@ -15241,7 +16411,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Scarred Stone Pink.
         /// </summary>
         public static string _630253 {
             get {
@@ -15250,7 +16420,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Scarred Stone Teal.
         /// </summary>
         public static string _630254 {
             get {
@@ -15259,7 +16429,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Splatter Smudge.
         /// </summary>
         public static string _630255 {
             get {
@@ -15268,7 +16438,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Splatter Smudge Blue.
         /// </summary>
         public static string _630256 {
             get {
@@ -15277,7 +16447,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Splatter Smudge Red.
         /// </summary>
         public static string _630257 {
             get {
@@ -15286,7 +16456,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Splinter Bark.
         /// </summary>
         public static string _630258 {
             get {
@@ -15295,7 +16465,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Splinter Bark Blue.
         /// </summary>
         public static string _630259 {
             get {
@@ -15304,7 +16474,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Splinter Bark Green.
         /// </summary>
         public static string _630260 {
             get {
@@ -15313,7 +16483,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Splinter Bark Red.
         /// </summary>
         public static string _630261 {
             get {
@@ -15322,7 +16492,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Surfer Panic.
         /// </summary>
         public static string _630262 {
             get {
@@ -15331,7 +16501,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Arc.
         /// </summary>
         public static string _630263 {
             get {
@@ -15340,7 +16510,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Standard Issue.
         /// </summary>
         public static string _630300 {
             get {
@@ -15349,7 +16519,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Dust Digital.
         /// </summary>
         public static string _630301 {
             get {
@@ -15358,7 +16528,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Rockwall.
         /// </summary>
         public static string _630302 {
             get {
@@ -15367,7 +16537,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Sandstorm.
         /// </summary>
         public static string _630303 {
             get {
@@ -15376,7 +16546,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Digital Red.
         /// </summary>
         public static string _630304 {
             get {
@@ -15385,7 +16555,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Urban Digital.
         /// </summary>
         public static string _630305 {
             get {
@@ -15394,7 +16564,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Dust Gray.
         /// </summary>
         public static string _630306 {
             get {
@@ -15403,7 +16573,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Hillside Brown.
         /// </summary>
         public static string _630307 {
             get {
@@ -15412,7 +16582,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Brown Tiger.
         /// </summary>
         public static string _630308 {
             get {
@@ -15421,7 +16591,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Ragnarok.
         /// </summary>
         public static string _630309 {
             get {
@@ -15430,7 +16600,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Mud Flare.
         /// </summary>
         public static string _630310 {
             get {
@@ -15439,7 +16609,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Urban Dust.
         /// </summary>
         public static string _630311 {
             get {
@@ -15448,7 +16618,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Red Leopard.
         /// </summary>
         public static string _630312 {
             get {
@@ -15457,7 +16627,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Winter Rock.
         /// </summary>
         public static string _630313 {
             get {
@@ -15466,7 +16636,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Digi Tundra.
         /// </summary>
         public static string _630314 {
             get {
@@ -15475,7 +16645,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Spotted Ground.
         /// </summary>
         public static string _630315 {
             get {
@@ -15484,7 +16654,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Dark Brown.
         /// </summary>
         public static string _630316 {
             get {
@@ -15493,7 +16663,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Gray Operation.
         /// </summary>
         public static string _630317 {
             get {
@@ -15502,7 +16672,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Orange Tiger.
         /// </summary>
         public static string _630318 {
             get {
@@ -15511,7 +16681,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Hillside Operation.
         /// </summary>
         public static string _630319 {
             get {
@@ -15520,7 +16690,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Broken Rock.
         /// </summary>
         public static string _630320 {
             get {
@@ -15529,7 +16699,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Shadow.
         /// </summary>
         public static string _630321 {
             get {
@@ -15538,7 +16708,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Bloodsport.
         /// </summary>
         public static string _630322 {
             get {
@@ -15547,7 +16717,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Sahara.
         /// </summary>
         public static string _630323 {
             get {
@@ -15556,7 +16726,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Forest.
         /// </summary>
         public static string _630324 {
             get {
@@ -15565,7 +16735,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Mountain Lion.
         /// </summary>
         public static string _630325 {
             get {
@@ -15574,7 +16744,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Ice Hex.
         /// </summary>
         public static string _630326 {
             get {
@@ -15583,7 +16753,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Urban Winter.
         /// </summary>
         public static string _630327 {
             get {
@@ -15592,7 +16762,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Urban Nest.
         /// </summary>
         public static string _630328 {
             get {
@@ -15601,7 +16771,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Tactical Infil.
         /// </summary>
         public static string _630329 {
             get {
@@ -15610,7 +16780,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Avalanche.
         /// </summary>
         public static string _630330 {
             get {
@@ -15619,7 +16789,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Olive.
         /// </summary>
         public static string _630331 {
             get {
@@ -15628,7 +16798,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Tactical Winter.
         /// </summary>
         public static string _630332 {
             get {
@@ -15637,7 +16807,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Wrath.
         /// </summary>
         public static string _630333 {
             get {
@@ -15646,7 +16816,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Drifter.
         /// </summary>
         public static string _630334 {
             get {
@@ -15655,7 +16825,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Ocean Fury.
         /// </summary>
         public static string _630335 {
             get {
@@ -15664,7 +16834,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Gray.
         /// </summary>
         public static string _630336 {
             get {
@@ -15673,7 +16843,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Marked Hunter.
         /// </summary>
         public static string _630337 {
             get {
@@ -15682,7 +16852,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Snow Leopard.
         /// </summary>
         public static string _630338 {
             get {
@@ -15691,7 +16861,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Forest Combat.
         /// </summary>
         public static string _630339 {
             get {
@@ -15700,7 +16870,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Seized.
         /// </summary>
         public static string _630340 {
             get {
@@ -15709,7 +16879,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Concrete Gray.
         /// </summary>
         public static string _630341 {
             get {
@@ -15718,7 +16888,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Green Plankton.
         /// </summary>
         public static string _630342 {
             get {
@@ -15727,7 +16897,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Mountain Peak.
         /// </summary>
         public static string _630343 {
             get {
@@ -15736,7 +16906,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Gray Leaf.
         /// </summary>
         public static string _630344 {
             get {
@@ -15745,7 +16915,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Snowstorm.
         /// </summary>
         public static string _630345 {
             get {
@@ -15754,7 +16924,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Dark Gray.
         /// </summary>
         public static string _630346 {
             get {
@@ -15763,7 +16933,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Snowdrift.
         /// </summary>
         public static string _630347 {
             get {
@@ -15772,7 +16942,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Grassland Hex.
         /// </summary>
         public static string _630348 {
             get {
@@ -15781,7 +16951,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Urban Hex.
         /// </summary>
         public static string _630349 {
             get {
@@ -15790,7 +16960,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Shattered Poles.
         /// </summary>
         public static string _630350 {
             get {
@@ -15799,7 +16969,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Metallic Bronze.
         /// </summary>
         public static string _630351 {
             get {
@@ -15808,7 +16978,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Metallic Silver.
         /// </summary>
         public static string _630352 {
             get {
@@ -15817,7 +16987,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Metallic Gold.
         /// </summary>
         public static string _630353 {
             get {
@@ -15826,7 +16996,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Metallic Pink.
         /// </summary>
         public static string _630354 {
             get {
@@ -15835,7 +17005,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Metallic Orange.
         /// </summary>
         public static string _630355 {
             get {
@@ -15844,7 +17014,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Metallic Cobalt Blue.
         /// </summary>
         public static string _630356 {
             get {
@@ -15853,7 +17023,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Metallic Toxic Green.
         /// </summary>
         public static string _630357 {
             get {
@@ -15862,7 +17032,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Matte Pink.
         /// </summary>
         public static string _630358 {
             get {
@@ -15871,7 +17041,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Matte Orange.
         /// </summary>
         public static string _630359 {
             get {
@@ -15880,7 +17050,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Matte Red.
         /// </summary>
         public static string _630360 {
             get {
@@ -15889,7 +17059,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Matte Dark Red.
         /// </summary>
         public static string _630361 {
             get {
@@ -15898,7 +17068,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Matte Baby Blue.
         /// </summary>
         public static string _630362 {
             get {
@@ -15907,7 +17077,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Matte Dark Blue.
         /// </summary>
         public static string _630363 {
             get {
@@ -15916,7 +17086,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Matte Black.
         /// </summary>
         public static string _630364 {
             get {
@@ -15925,7 +17095,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to White.
         /// </summary>
         public static string _630365 {
             get {
@@ -15934,7 +17104,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Matte Dark Purple.
         /// </summary>
         public static string _630366 {
             get {
@@ -15943,7 +17113,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Matte Green.
         /// </summary>
         public static string _630367 {
             get {
@@ -15952,7 +17122,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Matte Yellow.
         /// </summary>
         public static string _630368 {
             get {
@@ -15961,7 +17131,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to FPSGuru.com Partner Camo.
         /// </summary>
         public static string _630369 {
             get {
@@ -15970,7 +17140,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to IGN.com Partner Camo.
         /// </summary>
         public static string _630370 {
             get {
@@ -15979,7 +17149,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to MMOBomb.com Partner Camo.
         /// </summary>
         public static string _630371 {
             get {
@@ -15988,7 +17158,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Metallic Red.
         /// </summary>
         public static string _630372 {
             get {
@@ -15997,7 +17167,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Metallic Maroon.
         /// </summary>
         public static string _630373 {
             get {
@@ -16006,7 +17176,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Metallic Blue.
         /// </summary>
         public static string _630374 {
             get {
@@ -16015,7 +17185,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Metallic Black.
         /// </summary>
         public static string _630375 {
             get {
@@ -16024,7 +17194,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Metallic White.
         /// </summary>
         public static string _630376 {
             get {
@@ -16033,7 +17203,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Metallic Dark Purple.
         /// </summary>
         public static string _630377 {
             get {
@@ -16042,7 +17212,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Metallic Green.
         /// </summary>
         public static string _630378 {
             get {
@@ -16051,7 +17221,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Metallic Yellow.
         /// </summary>
         public static string _630379 {
             get {
@@ -16060,7 +17230,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Secret Silver.
         /// </summary>
         public static string _630380 {
             get {
@@ -16069,7 +17239,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Cash Flow.
         /// </summary>
         public static string _630381 {
             get {
@@ -16078,7 +17248,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to The Benjamins.
         /// </summary>
         public static string _630382 {
             get {
@@ -16087,7 +17257,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Extra Life Charity is a weapon and armor camo that was available on October 25th, 2014 and obtained by donating $50 for charity to help sick kids. Free 7 day versions of them were given away prior that date..
+        ///   Looks up a localized string similar to Extra Life Charity.
         /// </summary>
         public static string _630383 {
             get {
@@ -16096,7 +17266,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to KBMOD.com Vintage.
         /// </summary>
         public static string _630384 {
             get {
@@ -16105,7 +17275,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Astro Graffiti Camos were given away on PAX EAST 2013 as redeemable codes. So far there have not been any more redeemable codes..
+        ///   Looks up a localized string similar to Astro Graffiti Autumn.
         /// </summary>
         public static string _630385 {
             get {
@@ -16114,7 +17284,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Astro Graffiti Camos were given away on PAX EAST 2013 as redeemable codes. So far there have not been any more redeemable codes..
+        ///   Looks up a localized string similar to Astro Graffiti.
         /// </summary>
         public static string _630386 {
             get {
@@ -16123,7 +17293,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Astro Graffiti Camos were given away on PAX EAST 2013 as redeemable codes. So far there have not been any more redeemable codes..
+        ///   Looks up a localized string similar to Astro Graffiti Black.
         /// </summary>
         public static string _630387 {
             get {
@@ -16132,7 +17302,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Veteran.
         /// </summary>
         public static string _630388 {
             get {
@@ -16141,7 +17311,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Originally, this camo could only be obtained as an extra reward for buying the Blacklight T-Shirt..
+        ///   Looks up a localized string similar to Retribution Elite.
         /// </summary>
         public static string _630389 {
             get {
@@ -16150,7 +17320,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Tiger Elite.
         /// </summary>
         public static string _630390 {
             get {
@@ -16159,7 +17329,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Daylight is a promotional Camo Zombie Studios Released In 2014 For The Release Of The Game Daylight. Daylight was given to all players during this previous time..
+        ///   Looks up a localized string similar to Daylight.
         /// </summary>
         public static string _630391 {
             get {
@@ -16168,7 +17338,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Winter Operations.
         /// </summary>
         public static string _630392 {
             get {
@@ -16177,7 +17347,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Bearded Ops.
         /// </summary>
         public static string _630393 {
             get {
@@ -16186,7 +17356,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to BCL TourNament.
         /// </summary>
         public static string _630394 {
             get {
@@ -16195,7 +17365,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to This camo can be won from the Valentines Day Lotto Box, available during the month of February..
+        ///   Looks up a localized string similar to XXOO.
         /// </summary>
         public static string _630395 {
             get {
@@ -16204,7 +17374,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Malaysia Flag.
         /// </summary>
         public static string _630396 {
             get {
@@ -16213,7 +17383,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Singapore Flag.
         /// </summary>
         public static string _630397 {
             get {
@@ -16222,7 +17392,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Beta.
         /// </summary>
         public static string _630398 {
             get {
@@ -16231,7 +17401,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Class of 2012.
         /// </summary>
         public static string _630399 {
             get {
@@ -16240,7 +17410,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Class of 2013.
         /// </summary>
         public static string _630400 {
             get {
@@ -16249,7 +17419,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Class of 2014.
         /// </summary>
         public static string _630401 {
             get {
@@ -16258,7 +17428,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Class of 2015.
         /// </summary>
         public static string _630402 {
             get {
@@ -16267,7 +17437,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Class of 2016.
         /// </summary>
         public static string _630403 {
             get {
@@ -16276,7 +17446,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Class of 2017.
         /// </summary>
         public static string _630404 {
             get {
@@ -16285,7 +17455,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Love Fool.
         /// </summary>
         public static string _630405 {
             get {
@@ -16294,7 +17464,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Easter Blue.
         /// </summary>
         public static string _630406 {
             get {
@@ -16303,7 +17473,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Easter Green.
         /// </summary>
         public static string _630407 {
             get {
@@ -16312,7 +17482,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Easter Pink.
         /// </summary>
         public static string _630408 {
             get {
@@ -16321,7 +17491,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Easter Purple.
         /// </summary>
         public static string _630409 {
             get {
@@ -16330,7 +17500,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Easter Yellow.
         /// </summary>
         public static string _630410 {
             get {
@@ -16339,7 +17509,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to KBMOD.com New.
         /// </summary>
         public static string _630411 {
             get {
@@ -16348,7 +17518,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to EBL Tourney.
         /// </summary>
         public static string _630412 {
             get {
@@ -16357,7 +17527,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Bloodmoney.
         /// </summary>
         public static string _630413 {
             get {
@@ -16366,7 +17536,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Bloodmoney 2.
         /// </summary>
         public static string _630414 {
             get {
@@ -16375,7 +17545,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Cracked Apple.
         /// </summary>
         public static string _630415 {
             get {
@@ -16384,7 +17554,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Cracked Apple Pink.
         /// </summary>
         public static string _630416 {
             get {
@@ -16393,7 +17563,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Cracked Apple Red.
         /// </summary>
         public static string _630417 {
             get {
@@ -16402,7 +17572,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Digiplex.
         /// </summary>
         public static string _630418 {
             get {
@@ -16411,7 +17581,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Digiplex 2.
         /// </summary>
         public static string _630419 {
             get {
@@ -16420,7 +17590,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Digital Scatter.
         /// </summary>
         public static string _630420 {
             get {
@@ -16429,7 +17599,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Digital Scatter Green.
         /// </summary>
         public static string _630421 {
             get {
@@ -16438,7 +17608,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Digital Scatter Orange.
         /// </summary>
         public static string _630422 {
             get {
@@ -16447,7 +17617,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Fluffy Punk.
         /// </summary>
         public static string _630423 {
             get {
@@ -16456,7 +17626,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to GoFast.
         /// </summary>
         public static string _630424 {
             get {
@@ -16465,7 +17635,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Jagged Metallic.
         /// </summary>
         public static string _630425 {
             get {
@@ -16474,7 +17644,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Jagged Metallic Green.
         /// </summary>
         public static string _630426 {
             get {
@@ -16483,7 +17653,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Jagged Metallic Red.
         /// </summary>
         public static string _630427 {
             get {
@@ -16492,7 +17662,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Molten Shards.
         /// </summary>
         public static string _630428 {
             get {
@@ -16501,7 +17671,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Mud Rough.
         /// </summary>
         public static string _630429 {
             get {
@@ -16510,7 +17680,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Mud Rough Pink.
         /// </summary>
         public static string _630430 {
             get {
@@ -16519,7 +17689,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Mud Rough Red.
         /// </summary>
         public static string _630431 {
             get {
@@ -16528,7 +17698,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Quiet Sand.
         /// </summary>
         public static string _630432 {
             get {
@@ -16537,7 +17707,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Quiet Sand Blue.
         /// </summary>
         public static string _630433 {
             get {
@@ -16546,7 +17716,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Quiet Sand Green.
         /// </summary>
         public static string _630434 {
             get {
@@ -16555,7 +17725,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Rock Matal.
         /// </summary>
         public static string _630435 {
             get {
@@ -16564,7 +17734,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Rock Metal Blue.
         /// </summary>
         public static string _630436 {
             get {
@@ -16573,7 +17743,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Rock Metal Orange.
         /// </summary>
         public static string _630437 {
             get {
@@ -16582,7 +17752,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Rocked Scuff.
         /// </summary>
         public static string _630438 {
             get {
@@ -16591,7 +17761,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Rocked Scuff Blue.
         /// </summary>
         public static string _630439 {
             get {
@@ -16600,7 +17770,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Rocked Scuff Yellow.
         /// </summary>
         public static string _630440 {
             get {
@@ -16609,7 +17779,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Scarred Stone.
         /// </summary>
         public static string _630441 {
             get {
@@ -16618,7 +17788,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Scarred Stone Orange.
         /// </summary>
         public static string _630442 {
             get {
@@ -16627,7 +17797,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Scarred Stone Pink.
         /// </summary>
         public static string _630443 {
             get {
@@ -16636,7 +17806,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Scarred Stone Teal.
         /// </summary>
         public static string _630444 {
             get {
@@ -16645,7 +17815,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Splatter Smudge.
         /// </summary>
         public static string _630445 {
             get {
@@ -16654,7 +17824,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Splatter Smudge Blue.
         /// </summary>
         public static string _630446 {
             get {
@@ -16663,7 +17833,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Splatter Smudge Red.
         /// </summary>
         public static string _630447 {
             get {
@@ -16672,7 +17842,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Splinter Bark.
         /// </summary>
         public static string _630448 {
             get {
@@ -16681,7 +17851,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Splinter Bark Blue.
         /// </summary>
         public static string _630449 {
             get {
@@ -16690,7 +17860,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Splinter Bark Green.
         /// </summary>
         public static string _630450 {
             get {
@@ -16699,7 +17869,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Splinter Bark Red.
         /// </summary>
         public static string _630451 {
             get {
@@ -16708,7 +17878,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Surfer Panic.
         /// </summary>
         public static string _630452 {
             get {
@@ -16717,7 +17887,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to CamoDesc.
+        ///   Looks up a localized string similar to Arc.
         /// </summary>
         public static string _630453 {
             get {

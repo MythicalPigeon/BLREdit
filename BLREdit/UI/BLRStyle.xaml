@@ -43,7 +43,7 @@
     
     <ControlTemplate x:Key="ComboBoxToggleButton"  TargetType="{x:Type ToggleButton}">
         <Grid Background="Transparent">
-            <Image Name="Normal" Visibility="Hidden" Source="Resources/CleanedButton.png" Stretch="Fill" Width="{Binding (ComboBox.Width), RelativeSource={RelativeSource FindAncestor, AncestorType={x:Type ComboBox}}}" Height="{Binding (ComboBox.Height), RelativeSource={RelativeSource FindAncestor, AncestorType={x:Type ComboBox}}}"/>
+            <Image Name="Normal" Opacity="1.0" Visibility="Hidden" Source="Resources/CleanedButtonTest.png" Stretch="Fill" Width="{Binding (ComboBox.Width), RelativeSource={RelativeSource FindAncestor, AncestorType={x:Type ComboBox}}}" Height="{Binding (ComboBox.Height), RelativeSource={RelativeSource FindAncestor, AncestorType={x:Type ComboBox}}}"/>
             <Image Name="Hover" Source="Resources/CleanedButtonHover.png" Stretch="Fill" Width="{Binding (ComboBox.Width), RelativeSource={RelativeSource FindAncestor, AncestorType={x:Type ComboBox}}}" Height="{Binding (ComboBox.Height), RelativeSource={RelativeSource FindAncestor, AncestorType={x:Type ComboBox}}}"/>
         </Grid>
     </ControlTemplate>
@@ -158,7 +158,7 @@
             <Setter.Value>
                 <ControlTemplate TargetType="{x:Type ComboBoxItem}">
                     <Grid Background="Transparent">
-                        <Image Name="Normal" Source="Resources/CleanedButton.png" Stretch="Fill" Width="{Binding (ComboBox.Width), RelativeSource={RelativeSource FindAncestor, AncestorType={x:Type ComboBox}}}" Height="{Binding (ComboBox.Height), RelativeSource={RelativeSource FindAncestor, AncestorType={x:Type ComboBox}}}"/>
+                        <Image Name="Normal" Opacity="1.0" Source="Resources/CleanedButtonTest.png" Stretch="Fill" Width="{Binding (ComboBox.Width), RelativeSource={RelativeSource FindAncestor, AncestorType={x:Type ComboBox}}}" Height="{Binding (ComboBox.Height), RelativeSource={RelativeSource FindAncestor, AncestorType={x:Type ComboBox}}}"/>
                         <Image Name="Hover" Visibility="Hidden" Source="Resources/CleanedButtonHover.png" Stretch="Fill" Width="{Binding (ComboBox.Width), RelativeSource={RelativeSource FindAncestor, AncestorType={x:Type ComboBox}}}" Height="{Binding (ComboBox.Height), RelativeSource={RelativeSource FindAncestor, AncestorType={x:Type ComboBox}}}"/>
                         <Grid>
                             <Grid.ColumnDefinitions>
@@ -189,7 +189,7 @@
             <Setter.Value>
                 <ControlTemplate TargetType="TabItem">
                     <Grid Name="Panel" Background="Transparent" Width="128" Height="22">
-                        <Image Name="Normal" Source="Resources/CleanedButton.png" Stretch="Fill"/>
+                        <Image Name="Normal" Opacity="1.0" Source="Resources/CleanedButtonTest.png" Stretch="Fill"/>
                         <Image Name="Hover" Visibility="Collapsed" Source="Resources/CleanedButtonHover.png" Stretch="Fill"/>
 
                         <Grid>
@@ -225,7 +225,7 @@
             <Setter.Value>
                 <ControlTemplate TargetType="{x:Type Button}">
                     <Grid>
-                        <Image Name="Normal" Source="Resources/CleanedButton.png" Stretch="Fill" Width="{Binding (Button.Width), RelativeSource={RelativeSource FindAncestor, AncestorType={x:Type Button}}}" Height="{Binding (Button.ActualHeight), RelativeSource={RelativeSource FindAncestor, AncestorType={x:Type Button}}}"/>
+                        <Image Name="Normal" Opacity="1.0" Source="Resources/CleanedButtonTest.png" Stretch="Fill" Width="{Binding (Button.Width), RelativeSource={RelativeSource FindAncestor, AncestorType={x:Type Button}}}" Height="{Binding (Button.ActualHeight), RelativeSource={RelativeSource FindAncestor, AncestorType={x:Type Button}}}"/>
                         <Image Name="Hover" Visibility="Hidden" Source="Resources/CleanedButtonHover.png" Stretch="Fill" Width="{Binding (Button.Width), RelativeSource={RelativeSource FindAncestor, AncestorType={x:Type Button}}}" Height="{Binding (Button.ActualHeight), RelativeSource={RelativeSource FindAncestor, AncestorType={x:Type Button}}}"/>
                         <Grid>
                             <Grid.ColumnDefinitions>
@@ -265,7 +265,7 @@
             <Setter.Value>
                 <ControlTemplate TargetType="{x:Type ToggleButton}">
                     <Grid>
-                        <Image Name="off" Source="Resources/CleanedButton.png" Stretch="Fill" Width="{Binding (ToggleButton.Width), RelativeSource={RelativeSource FindAncestor, AncestorType={x:Type ToggleButton}}}" Height="{Binding (ToggleButton.ActualHeight), RelativeSource={RelativeSource FindAncestor, AncestorType={x:Type ToggleButton}}}"/>
+                        <Image Name="off" Opacity="1.0" Source="Resources/CleanedButtonTest.png" Stretch="Fill" Width="{Binding (ToggleButton.Width), RelativeSource={RelativeSource FindAncestor, AncestorType={x:Type ToggleButton}}}" Height="{Binding (ToggleButton.ActualHeight), RelativeSource={RelativeSource FindAncestor, AncestorType={x:Type ToggleButton}}}"/>
                         <Image Name="on" Visibility="Hidden" Source="Resources/CleanedButtonHover.png" Stretch="Fill" Width="{Binding (ToggleButton.Width), RelativeSource={RelativeSource FindAncestor, AncestorType={x:Type ToggleButton}}}" Height="{Binding (ToggleButton.ActualHeight), RelativeSource={RelativeSource FindAncestor, AncestorType={x:Type ToggleButton}}}"/>
                         <Grid>
                             <Grid.ColumnDefinitions>

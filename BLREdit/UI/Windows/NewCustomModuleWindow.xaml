@@ -9,7 +9,7 @@
         d:DataContext="{d:DesignInstance Type=proxy:CustomModule}"
         Title="NewCustomModuleWindow" Height="380" Width="400">
     <Window.Background>
-        <ImageBrush ImageSource="../Resources/Default_2016.png" />
+        <ImageBrush ImageSource="../Resources/Default_2014.png" />
     </Window.Background>
     <Grid>
         <Grid.RowDefinitions>

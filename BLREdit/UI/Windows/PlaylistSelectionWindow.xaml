@@ -10,7 +10,7 @@
         Title="Playlist Selection &amp; Creation" Height="450" Width="800">
 
     <Window.Background>
-        <ImageBrush ImageSource="../Resources/Default_2016.png" />
+        <ImageBrush ImageSource="../Resources/Default_2014.png" />
     </Window.Background>
 
     <controls:PlaylistPreviewListControl/>

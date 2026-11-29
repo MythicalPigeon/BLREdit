@@ -2554,7 +2554,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to AK470 - Tiger Stripes Orange Weapon Skin.
+        ///   Looks up a localized string similar to Heavy Assault Rifle - Green Hex Weapon Skin.
         /// </summary>
         public static string _010008 {
             get {
@@ -2563,7 +2563,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to AK470 - Tiger Stripes Blue Weapon Skin.
+        ///   Looks up a localized string similar to Heavy Assault Rifle - Stars And Stripes Weapon Skin.
         /// </summary>
         public static string _010009 {
             get {
@@ -2572,16 +2572,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to AK470 - Clovers Weapon Skin.
-        /// </summary>
-        public static string _010010 {
-            get {
-                return ResourceManager.GetString("010010", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to AK470 - Tiger Stripes Pink Weapon Skin.
+        ///   Looks up a localized string similar to Cupid&apos;s QT Pi Bow.
         /// </summary>
         public static string _010011 {
             get {
@@ -2590,7 +2581,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to AK470 - Tiger Stripes Red Weapon Skin.
+        ///   Looks up a localized string similar to AK470 - Tiger Stripes Orange Weapon Skin.
         /// </summary>
         public static string _010012 {
             get {
@@ -2599,7 +2590,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to AK470 - Tiger Stripes Green Weapon Skin.
+        ///   Looks up a localized string similar to Assault Rifle - Tiger Stripes Orange Weapon Skin.
         /// </summary>
         public static string _010013 {
             get {
@@ -2608,7 +2599,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to AK470 - Tiger Stripes Yellow Weapon Skin.
+        ///   Looks up a localized string similar to Heavy Assault Rifle - Tiger Stripes Orange Weapon Skin.
         /// </summary>
         public static string _010014 {
             get {
@@ -2617,25 +2608,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Heavy Assault Rifle - Green Hex Weapon Skin.
-        /// </summary>
-        public static string _010015 {
-            get {
-                return ResourceManager.GetString("010015", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Heavy Assault Rifle - Stars And Stripes Weapon Skin.
-        /// </summary>
-        public static string _010016 {
-            get {
-                return ResourceManager.GetString("010016", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Heavy Assault Rifle - Tiger Stripes Orange Weapon Skin.
+        ///   Looks up a localized string similar to Tactical Assault Rifle - Green Hex Weapon Skin.
         /// </summary>
         public static string _010017 {
             get {
@@ -2644,74 +2617,11 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Heavy Assault Rifle - Tiger Stripes Blue Weapon Skin.
+        ///   Looks up a localized string similar to Tactical Assault Rifle - Stars and Stripes Weapon Skin.
         /// </summary>
         public static string _010018 {
             get {
                 return ResourceManager.GetString("010018", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Heavy Assault Rifle - Clovers Weapon Skin.
-        /// </summary>
-        public static string _010019 {
-            get {
-                return ResourceManager.GetString("010019", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Heavy Assault Rifle - Tiger Stripes Pink Weapon Skin.
-        /// </summary>
-        public static string _010020 {
-            get {
-                return ResourceManager.GetString("010020", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Heavy Assault Rifle - Tiger Stripes Red Weapon Skin.
-        /// </summary>
-        public static string _010021 {
-            get {
-                return ResourceManager.GetString("010021", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Heavy Assault Rifle - Tiger Stripes Green Weapon Skin.
-        /// </summary>
-        public static string _010022 {
-            get {
-                return ResourceManager.GetString("010022", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Heavy Assault Rifle - Tiger Stripes Yellow Weapon Skin.
-        /// </summary>
-        public static string _010023 {
-            get {
-                return ResourceManager.GetString("010023", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Tactical Assault Rifle - Green Hex Weapon Skin.
-        /// </summary>
-        public static string _010024 {
-            get {
-                return ResourceManager.GetString("010024", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Tactical Assault Rifle - Stars and Stripes Weapon Skin.
-        /// </summary>
-        public static string _010025 {
-            get {
-                return ResourceManager.GetString("010025", resourceCulture);
             }
         }
         
@@ -2743,7 +2653,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Tactical Assault Rifle - New Zealand Weapon Skin.
+        ///   Looks up a localized string similar to Assault Rifle - The Droughtbreaker Weapon Skin.
         /// </summary>
         public static string _010029 {
             get {
@@ -2752,7 +2662,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Tactical Assault Rifle - Singapore Flag Weapon Skin.
+        ///   Looks up a localized string similar to Assault Rifle - Stars and Stripes Weapon Skin.
         /// </summary>
         public static string _010030 {
             get {
@@ -2761,7 +2671,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Tactical Assault Rifle - Turkish Flag Weapon Skin.
+        ///   Looks up a localized string similar to Assault Rifle - Broken MLG Tournament Weapon Skin.
         /// </summary>
         public static string _010031 {
             get {
@@ -2770,7 +2680,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Tactical Assault Rifle - MLG TourNament Weapon Skin.
+        ///   Looks up a localized string similar to Light Machine Gun - Green Hex Weapon Skin.
         /// </summary>
         public static string _010032 {
             get {
@@ -2779,7 +2689,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Tactical Assault Rifle - Tiger Stripes Orange Weapon Skin.
+        ///   Looks up a localized string similar to Light Machine Gun - Stars and Stripes Weapon Skin.
         /// </summary>
         public static string _010033 {
             get {
@@ -2788,7 +2698,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Tactical Assault Rifle - Tiger Stripes Blue Weapon Skin.
+        ///   Looks up a localized string similar to Bolt-Action - Green Hex Weapon Skin.
         /// </summary>
         public static string _010034 {
             get {
@@ -2797,7 +2707,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Tactical Assault Rifle - Clovers Weapon Skin.
+        ///   Looks up a localized string similar to Bolt-Action - Stars and Stripes Weapon Skin.
         /// </summary>
         public static string _010035 {
             get {
@@ -2806,7 +2716,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Tactical Assault Rifle - Tiger Stripes Pink Weapon Skin.
+        ///   Looks up a localized string similar to Bullpup Full Auto - Green Hex Weapon Skin.
         /// </summary>
         public static string _010036 {
             get {
@@ -2815,7 +2725,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Tactical Assault Rifle - Tiger Stripes Red Weapon Skin.
+        ///   Looks up a localized string similar to Bullpup Full Auto - Stars and Stripes Weapon Skin.
         /// </summary>
         public static string _010037 {
             get {
@@ -2824,7 +2734,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Tactical Assault Rifle - Tiger Stripes Green Weapon Skin.
+        ///   Looks up a localized string similar to Burstfire Rifle - Green Hex Weapon Skin.
         /// </summary>
         public static string _010038 {
             get {
@@ -2833,7 +2743,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Tactical Assault Rifle - Tiger Stripes Yellow Weapon Skin.
+        ///   Looks up a localized string similar to Burstfire Rifle - Stars and Stripes Weapon Skin.
         /// </summary>
         public static string _010039 {
             get {
@@ -2842,7 +2752,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Assault Rifle - The Droughtbreaker Weapon Skin.
+        ///   Looks up a localized string similar to LMG Recon - Green Hex Weapon Skin.
         /// </summary>
         public static string _010040 {
             get {
@@ -2851,7 +2761,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Assault Rifle - Green Hex Weapon Skin.
+        ///   Looks up a localized string similar to LMG Recon - Stars and Stripes Weapon Skin.
         /// </summary>
         public static string _010041 {
             get {
@@ -2860,7 +2770,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Assault Rifle - Stars and Stripes Weapon Skin.
+        ///   Looks up a localized string similar to M4X - Green Hex Weapon Skin.
         /// </summary>
         public static string _010042 {
             get {
@@ -2869,7 +2779,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Assault Rifle - Broken MLG Tournament Weapon Skin.
+        ///   Looks up a localized string similar to M4X - Stars and Stripes Weapon Skin.
         /// </summary>
         public static string _010043 {
             get {
@@ -2878,7 +2788,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Assault Rifle - Tiger Stripes Orange Weapon Skin.
+        ///   Looks up a localized string similar to Submachine Gun - Green Hex Weapon Skin.
         /// </summary>
         public static string _010044 {
             get {
@@ -2887,7 +2797,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Assault Rifle - Tiger Stripes Blue Weapon Skin.
+        ///   Looks up a localized string similar to Submachine Gun - Stars and Stripes Weapon Skin.
         /// </summary>
         public static string _010045 {
             get {
@@ -2896,7 +2806,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Assault Rifle - Clovers Weapon Skin.
+        ///   Looks up a localized string similar to Tactical SMG - Green Hex Weapon Skin.
         /// </summary>
         public static string _010046 {
             get {
@@ -2905,7 +2815,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Assault Rifle - Tiger Stripes Pink Weapon Skin.
+        ///   Looks up a localized string similar to Tactical SMG - Stars and Stripes Weapon Skin.
         /// </summary>
         public static string _010047 {
             get {
@@ -2914,7 +2824,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Assault Rifle - Tiger Stripes Red Weapon Skin.
+        ///   Looks up a localized string similar to Burstfire SMG - Green Hex Weapon Skin.
         /// </summary>
         public static string _010048 {
             get {
@@ -2923,7 +2833,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Assault Rifle - Tiger Stripes Green Weapon Skin.
+        ///   Looks up a localized string similar to Burstfire SMG - Stars and Stripes Weapon Skin.
         /// </summary>
         public static string _010049 {
             get {
@@ -2932,7 +2842,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Assault Rifle - Tiger Stripes Yellow Weapon Skin.
+        ///   Looks up a localized string similar to Combat Rifle - Green Hex Weapon Skin.
         /// </summary>
         public static string _010050 {
             get {
@@ -2941,7 +2851,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Light Machine Gun - Green Hex Weapon Skin.
+        ///   Looks up a localized string similar to Combat Rifle - Stars and Stripes Weapon Skin.
         /// </summary>
         public static string _010051 {
             get {
@@ -2950,7 +2860,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Light Machine Gun - Stars and Stripes Weapon Skin.
+        ///   Looks up a localized string similar to Light Recon - Green Hex Weapon Skin.
         /// </summary>
         public static string _010052 {
             get {
@@ -2959,7 +2869,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Light Machine Gun - Tiger Stripes Orange Weapon Skin.
+        ///   Looks up a localized string similar to Light Recon - Stars and Stripes Weapon Skin.
         /// </summary>
         public static string _010053 {
             get {
@@ -2968,7 +2878,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Light Machine Gun - Tiger Stripes Blue Weapon Skin.
+        ///   Looks up a localized string similar to Anti-Materiel - Green Hex Weapon Skin.
         /// </summary>
         public static string _010054 {
             get {
@@ -2977,7 +2887,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Light Machine Gun - Clovers Weapon Skin.
+        ///   Looks up a localized string similar to Anti-Materiel - Stars and Stripes Weapon Skin.
         /// </summary>
         public static string _010055 {
             get {
@@ -2986,7 +2896,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Light Machine Gun - Tiger Stripes Pink Weapon Skin.
+        ///   Looks up a localized string similar to Assault Rifle - Green Hex Weapon Skin.
         /// </summary>
         public static string _010056 {
             get {
@@ -2995,7 +2905,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Light Machine Gun - Tiger Stripes Red Weapon Skin.
+        ///   Looks up a localized string similar to Tactical Assault Rifle - Tiger Stripes Orange Weapon Skin.
         /// </summary>
         public static string _010057 {
             get {
@@ -3004,7 +2914,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Light Machine Gun - Tiger Stripes Green Weapon Skin.
+        ///   Looks up a localized string similar to Light Machine Gun - Tiger Stripes Orange Weapon Skin.
         /// </summary>
         public static string _010058 {
             get {
@@ -3013,7 +2923,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Light Machine Gun - Tiger Stripes Yellow Weapon Skin.
+        ///   Looks up a localized string similar to Bolt-Action - Tiger Stripes Orange Weapon Skin.
         /// </summary>
         public static string _010059 {
             get {
@@ -3022,7 +2932,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Bolt-Action - Green Hex Weapon Skin.
+        ///   Looks up a localized string similar to Bullpup Full Auto - Tiger Stripes Orange Weapon Skin.
         /// </summary>
         public static string _010060 {
             get {
@@ -3031,7 +2941,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Bolt-Action - Stars and Stripes Weapon Skin.
+        ///   Looks up a localized string similar to Burstfire Rifle - Tiger Stripes Orange Weapon Skin.
         /// </summary>
         public static string _010061 {
             get {
@@ -3040,7 +2950,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Bolt-Action - Tiger Stripes Orange Weapon Skin.
+        ///   Looks up a localized string similar to Anti-Materiel - Tiger Stripes Orange Weapon Skin.
         /// </summary>
         public static string _010062 {
             get {
@@ -3049,7 +2959,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Bolt-Action - Tiger Stripes Blue Weapon Skin.
+        ///   Looks up a localized string similar to LMG Recon - Tiger Stripes Orange Weapon Skin.
         /// </summary>
         public static string _010063 {
             get {
@@ -3058,7 +2968,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Bolt-Action - Clovers Weapon Skin.
+        ///   Looks up a localized string similar to M4X - Tiger Stripes Orange Weapon Skin.
         /// </summary>
         public static string _010064 {
             get {
@@ -3067,7 +2977,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Bolt-Action - Tiger Stripes Pink Weapon Skin.
+        ///   Looks up a localized string similar to Submachine Gun - Tiger Stripes Orange Weapon Skin.
         /// </summary>
         public static string _010065 {
             get {
@@ -3076,7 +2986,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Bolt-Action - Tiger Stripes Red Weapon Skin.
+        ///   Looks up a localized string similar to Tactical SMG - Tiger Stripes Orange Weapon Skin.
         /// </summary>
         public static string _010066 {
             get {
@@ -3085,7 +2995,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Bolt-Action - Tiger Stripes Green Weapon Skin.
+        ///   Looks up a localized string similar to Burstfire SMG - Tiger Stripes Orange Weapon Skin.
         /// </summary>
         public static string _010067 {
             get {
@@ -3094,7 +3004,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Bolt-Action - Tiger Stripes Yellow Weapon Skin.
+        ///   Looks up a localized string similar to Combat Rifle - Tiger Stripes Orange Weapon Skin.
         /// </summary>
         public static string _010068 {
             get {
@@ -3103,7 +3013,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Bullpup Full Auto - Green Hex Weapon Skin.
+        ///   Looks up a localized string similar to Light Recon - Tiger Stripes Orange Weapon Skin.
         /// </summary>
         public static string _010069 {
             get {
@@ -3112,7 +3022,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Bullpup Full Auto - Stars and Stripes Weapon Skin.
+        ///   Looks up a localized string similar to Anti-Materiel - Tiger Stripes Blue Weapon Skin.
         /// </summary>
         public static string _010070 {
             get {
@@ -3121,7 +3031,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Bullpup Full Auto - Tiger Stripes Orange Weapon Skin.
+        ///   Looks up a localized string similar to Anti-Materiel - Clovers Weapon Skin.
         /// </summary>
         public static string _010071 {
             get {
@@ -3130,7 +3040,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Bullpup Full Auto - Tiger Stripes Blue Weapon Skin.
+        ///   Looks up a localized string similar to AK470 - Tiger Stripes Blue Weapon Skin.
         /// </summary>
         public static string _010072 {
             get {
@@ -3139,7 +3049,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Bullpup Full Auto - Clovers Weapon Skin.
+        ///   Looks up a localized string similar to AK470 - Clovers Weapon Skin.
         /// </summary>
         public static string _010073 {
             get {
@@ -3148,7 +3058,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Bullpup Full Auto - Tiger Stripes Pink Weapon Skin.
+        ///   Looks up a localized string similar to Heavy Assault Rifle - Tiger Stripes Blue Weapon Skin.
         /// </summary>
         public static string _010074 {
             get {
@@ -3157,7 +3067,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Bullpup Full Auto - Tiger Stripes Red Weapon Skin.
+        ///   Looks up a localized string similar to Heavy Assault Rifle - Clovers Weapon Skin.
         /// </summary>
         public static string _010075 {
             get {
@@ -3166,7 +3076,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Bullpup Full Auto - Tiger Stripes Green Weapon Skin.
+        ///   Looks up a localized string similar to Tactical Assault Rifle - Tiger Stripes Blue Weapon Skin.
         /// </summary>
         public static string _010076 {
             get {
@@ -3175,7 +3085,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Bullpup Full Auto - Tiger Stripes Yellow Weapon Skin.
+        ///   Looks up a localized string similar to Tactical Assault Rifle - Clovers Weapon Skin.
         /// </summary>
         public static string _010077 {
             get {
@@ -3184,7 +3094,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Burstfire Rifle - Green Hex Weapon Skin.
+        ///   Looks up a localized string similar to Assault Rifle - Tiger Stripes Blue Weapon Skin.
         /// </summary>
         public static string _010078 {
             get {
@@ -3193,7 +3103,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Burstfire Rifle - Stars and Stripes Weapon Skin.
+        ///   Looks up a localized string similar to Assault Rifle - Clovers Weapon Skin.
         /// </summary>
         public static string _010079 {
             get {
@@ -3202,7 +3112,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Burstfire Rifle - Tiger Stripes Orange Weapon Skin.
+        ///   Looks up a localized string similar to Light Machine Gun - Tiger Stripes Blue Weapon Skin.
         /// </summary>
         public static string _010080 {
             get {
@@ -3211,7 +3121,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Burstfire Rifle - Tiger Stripes Blue Weapon Skin.
+        ///   Looks up a localized string similar to Light Machine Gun - Clovers Weapon Skin.
         /// </summary>
         public static string _010081 {
             get {
@@ -3220,7 +3130,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Burstfire Rifle - Clovers Weapon Skin.
+        ///   Looks up a localized string similar to Bolt-Action - Tiger Stripes Blue Weapon Skin.
         /// </summary>
         public static string _010082 {
             get {
@@ -3229,7 +3139,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Burstfire Rifle - Tiger Stripes Pink Weapon Skin.
+        ///   Looks up a localized string similar to Bolt-Action - Clovers Weapon Skin.
         /// </summary>
         public static string _010083 {
             get {
@@ -3238,7 +3148,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Burstfire Rifle - Tiger Stripes Red Weapon Skin.
+        ///   Looks up a localized string similar to Bullpup Full Auto - Tiger Stripes Blue Weapon Skin.
         /// </summary>
         public static string _010084 {
             get {
@@ -3247,7 +3157,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Burstfire Rifle - Tiger Stripes Green Weapon Skin.
+        ///   Looks up a localized string similar to Bullpup Full Auto - Clovers Weapon Skin.
         /// </summary>
         public static string _010085 {
             get {
@@ -3256,7 +3166,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Burstfire Rifle - Tiger Stripes Yellow Weapon Skin.
+        ///   Looks up a localized string similar to Burstfire Rifle - Tiger Stripes Blue Weapon Skin.
         /// </summary>
         public static string _010086 {
             get {
@@ -3265,7 +3175,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to LMG Recon - Green Hex Weapon Skin.
+        ///   Looks up a localized string similar to LMG Recon - Tiger Stripes Blue Weapon Skin.
         /// </summary>
         public static string _010087 {
             get {
@@ -3274,7 +3184,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to LMG Recon - Stars and Stripes Weapon Skin.
+        ///   Looks up a localized string similar to LMG Recon - Clovers Weapon Skin.
         /// </summary>
         public static string _010088 {
             get {
@@ -3283,7 +3193,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to LMG Recon - Tiger Stripes Orange Weapon Skin.
+        ///   Looks up a localized string similar to M4X - Tiger Stripes Blue Weapon Skin.
         /// </summary>
         public static string _010089 {
             get {
@@ -3292,7 +3202,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to LMG Recon - Tiger Stripes Blue Weapon Skin.
+        ///   Looks up a localized string similar to M4X - Clovers Weapon Skin.
         /// </summary>
         public static string _010090 {
             get {
@@ -3301,7 +3211,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to LMG Recon - Clovers Weapon Skin.
+        ///   Looks up a localized string similar to Submachine Gun - Tiger Stripes Blue Weapon Skin.
         /// </summary>
         public static string _010091 {
             get {
@@ -3310,7 +3220,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to LMG Recon - Tiger Stripes Pink Weapon Skin.
+        ///   Looks up a localized string similar to Tactical SMG - Tiger Stripes Blue Weapon Skin.
         /// </summary>
         public static string _010092 {
             get {
@@ -3319,7 +3229,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to LMG Recon - Tiger Stripes Red Weapon Skin.
+        ///   Looks up a localized string similar to Tactical SMG - Clovers Weapon Skin.
         /// </summary>
         public static string _010093 {
             get {
@@ -3328,7 +3238,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to LMG Recon - Tiger Stripes Green Weapon Skin.
+        ///   Looks up a localized string similar to Burstfire SMG - Tiger Stripes Blue Weapon Skin.
         /// </summary>
         public static string _010094 {
             get {
@@ -3337,7 +3247,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to LMG Recon - Tiger Stripes Yellow Weapon Skin.
+        ///   Looks up a localized string similar to Burstfire SMG - Clovers Weapon Skin.
         /// </summary>
         public static string _010095 {
             get {
@@ -3346,7 +3256,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to M4X - Green Hex Weapon Skin.
+        ///   Looks up a localized string similar to Combat Rifle - Tiger Stripes Blue Weapon Skin.
         /// </summary>
         public static string _010096 {
             get {
@@ -3355,7 +3265,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to M4X - Stars and Stripes Weapon Skin.
+        ///   Looks up a localized string similar to Combat Rifle - Clovers Weapon Skin.
         /// </summary>
         public static string _010097 {
             get {
@@ -3364,7 +3274,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to M4X - Tiger Stripes Orange Weapon Skin.
+        ///   Looks up a localized string similar to Light Recon - Tiger Stripes Blue Weapon Skin.
         /// </summary>
         public static string _010098 {
             get {
@@ -3373,7 +3283,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to M4X - Tiger Stripes Blue Weapon Skin.
+        ///   Looks up a localized string similar to Light Recon - Clovers Weapon Skin.
         /// </summary>
         public static string _010099 {
             get {
@@ -3382,542 +3292,596 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to M4X - Clovers Weapon Skin.
+        ///   Looks up a localized string similar to Burstfire Rifle - Clovers Weapon Skin.
         /// </summary>
-        public static string _010100 {
+        public static string _010200 {
             get {
-                return ResourceManager.GetString("010100", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to M4X - Tiger Stripes Pink Weapon Skin.
-        /// </summary>
-        public static string _010101 {
-            get {
-                return ResourceManager.GetString("010101", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to M4X - Tiger Stripes Red Weapon Skin.
-        /// </summary>
-        public static string _010102 {
-            get {
-                return ResourceManager.GetString("010102", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to M4X - Tiger Stripes Green Weapon Skin.
-        /// </summary>
-        public static string _010103 {
-            get {
-                return ResourceManager.GetString("010103", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to M4X - Tiger Stripes Yellow Weapon Skin.
-        /// </summary>
-        public static string _010104 {
-            get {
-                return ResourceManager.GetString("010104", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Submachine Gun - Green Hex Weapon Skin.
-        /// </summary>
-        public static string _010105 {
-            get {
-                return ResourceManager.GetString("010105", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Submachine Gun - Stars and Stripes Weapon Skin.
-        /// </summary>
-        public static string _010106 {
-            get {
-                return ResourceManager.GetString("010106", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Submachine Gun - Tiger Stripes Orange Weapon Skin.
-        /// </summary>
-        public static string _010107 {
-            get {
-                return ResourceManager.GetString("010107", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Submachine Gun - Tiger Stripes Blue Weapon Skin.
-        /// </summary>
-        public static string _010108 {
-            get {
-                return ResourceManager.GetString("010108", resourceCulture);
+                return ResourceManager.GetString("010200", resourceCulture);
             }
         }
         
         /// <summary>
         ///   Looks up a localized string similar to Submachine Gun - Clovers Weapon Skin.
         /// </summary>
-        public static string _010109 {
+        public static string _010201 {
             get {
-                return ResourceManager.GetString("010109", resourceCulture);
+                return ResourceManager.GetString("010201", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to AK470 - Tiger Stripes Pink Weapon Skin.
+        /// </summary>
+        public static string _010210 {
+            get {
+                return ResourceManager.GetString("010210", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Heavy Assault Rifle - Tiger Stripes Pink Weapon Skin.
+        /// </summary>
+        public static string _010211 {
+            get {
+                return ResourceManager.GetString("010211", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Tactical Assault Rifle - Tiger Stripes Pink Weapon Skin.
+        /// </summary>
+        public static string _010212 {
+            get {
+                return ResourceManager.GetString("010212", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Assault Rifle - Tiger Stripes Pink Weapon Skin.
+        /// </summary>
+        public static string _010213 {
+            get {
+                return ResourceManager.GetString("010213", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Light Machine Gun - Tiger Stripes Pink Weapon Skin.
+        /// </summary>
+        public static string _010214 {
+            get {
+                return ResourceManager.GetString("010214", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Bolt-Action - Tiger Stripes Pink Weapon Skin.
+        /// </summary>
+        public static string _010215 {
+            get {
+                return ResourceManager.GetString("010215", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Bullpup Full Auto - Tiger Stripes Pink Weapon Skin.
+        /// </summary>
+        public static string _010216 {
+            get {
+                return ResourceManager.GetString("010216", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Burstfire Rifle - Tiger Stripes Pink Weapon Skin.
+        /// </summary>
+        public static string _010217 {
+            get {
+                return ResourceManager.GetString("010217", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to LMG Recon - Tiger Stripes Pink Weapon Skin.
+        /// </summary>
+        public static string _010218 {
+            get {
+                return ResourceManager.GetString("010218", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to M4X - Tiger Stripes Pink Weapon Skin.
+        /// </summary>
+        public static string _010219 {
+            get {
+                return ResourceManager.GetString("010219", resourceCulture);
             }
         }
         
         /// <summary>
         ///   Looks up a localized string similar to Submachine Gun - Tiger Stripes Pink Weapon Skin.
         /// </summary>
-        public static string _010110 {
+        public static string _010220 {
             get {
-                return ResourceManager.GetString("010110", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Submachine Gun - Tiger Stripes Red Weapon Skin.
-        /// </summary>
-        public static string _010111 {
-            get {
-                return ResourceManager.GetString("010111", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Submachine Gun - Tiger Stripes Green Weapon Skin.
-        /// </summary>
-        public static string _010112 {
-            get {
-                return ResourceManager.GetString("010112", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Submachine Gun - Tiger Stripes Yellow Weapon Skin.
-        /// </summary>
-        public static string _010113 {
-            get {
-                return ResourceManager.GetString("010113", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Tactical SMG - Green Hex Weapon Skin.
-        /// </summary>
-        public static string _010114 {
-            get {
-                return ResourceManager.GetString("010114", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Tactical SMG - Stars and Stripes Weapon Skin.
-        /// </summary>
-        public static string _010115 {
-            get {
-                return ResourceManager.GetString("010115", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Tactical SMG - Tiger Stripes Orange Weapon Skin.
-        /// </summary>
-        public static string _010116 {
-            get {
-                return ResourceManager.GetString("010116", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Tactical SMG - Tiger Stripes Blue Weapon Skin.
-        /// </summary>
-        public static string _010117 {
-            get {
-                return ResourceManager.GetString("010117", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Tactical SMG - Clovers Weapon Skin.
-        /// </summary>
-        public static string _010118 {
-            get {
-                return ResourceManager.GetString("010118", resourceCulture);
+                return ResourceManager.GetString("010220", resourceCulture);
             }
         }
         
         /// <summary>
         ///   Looks up a localized string similar to Tactical SMG - Tiger Stripes Pink Weapon Skin.
         /// </summary>
-        public static string _010119 {
+        public static string _010221 {
             get {
-                return ResourceManager.GetString("010119", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Tactical SMG - Tiger Stripes Red Weapon Skin.
-        /// </summary>
-        public static string _010120 {
-            get {
-                return ResourceManager.GetString("010120", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Tactical SMG - Tiger Stripes Green Weapon Skin.
-        /// </summary>
-        public static string _010121 {
-            get {
-                return ResourceManager.GetString("010121", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Tactical SMG - Tiger Stripes Yellow Weapon Skin.
-        /// </summary>
-        public static string _010122 {
-            get {
-                return ResourceManager.GetString("010122", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Burstfire SMG - Green Hex Weapon Skin.
-        /// </summary>
-        public static string _010123 {
-            get {
-                return ResourceManager.GetString("010123", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Burstfire SMG - Stars and Stripes Weapon Skin.
-        /// </summary>
-        public static string _010124 {
-            get {
-                return ResourceManager.GetString("010124", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Burstfire SMG - Tiger Stripes Orange Weapon Skin.
-        /// </summary>
-        public static string _010125 {
-            get {
-                return ResourceManager.GetString("010125", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Burstfire SMG - Tiger Stripes Blue Weapon Skin.
-        /// </summary>
-        public static string _010126 {
-            get {
-                return ResourceManager.GetString("010126", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Burstfire SMG - Clovers Weapon Skin.
-        /// </summary>
-        public static string _010127 {
-            get {
-                return ResourceManager.GetString("010127", resourceCulture);
+                return ResourceManager.GetString("010221", resourceCulture);
             }
         }
         
         /// <summary>
         ///   Looks up a localized string similar to Burstfire SMG - Tiger Stripes Pink Weapon Skin.
         /// </summary>
-        public static string _010128 {
+        public static string _010222 {
             get {
-                return ResourceManager.GetString("010128", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Burstfire SMG - Tiger Stripes Red Weapon Skin.
-        /// </summary>
-        public static string _010129 {
-            get {
-                return ResourceManager.GetString("010129", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Burstfire SMG - Tiger Stripes Green Weapon Skin.
-        /// </summary>
-        public static string _010130 {
-            get {
-                return ResourceManager.GetString("010130", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Burstfire SMG - Tiger Stripes Yellow Weapon Skin.
-        /// </summary>
-        public static string _010131 {
-            get {
-                return ResourceManager.GetString("010131", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Combat Rifle - Green Hex Weapon Skin.
-        /// </summary>
-        public static string _010132 {
-            get {
-                return ResourceManager.GetString("010132", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Combat Rifle - Stars and Stripes Weapon Skin.
-        /// </summary>
-        public static string _010133 {
-            get {
-                return ResourceManager.GetString("010133", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Combat Rifle - Tiger Stripes Orange Weapon Skin.
-        /// </summary>
-        public static string _010134 {
-            get {
-                return ResourceManager.GetString("010134", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Combat Rifle - Tiger Stripes Blue Weapon Skin.
-        /// </summary>
-        public static string _010135 {
-            get {
-                return ResourceManager.GetString("010135", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Combat Rifle - Clovers Weapon Skin.
-        /// </summary>
-        public static string _010136 {
-            get {
-                return ResourceManager.GetString("010136", resourceCulture);
+                return ResourceManager.GetString("010222", resourceCulture);
             }
         }
         
         /// <summary>
         ///   Looks up a localized string similar to Combat Rifle - Tiger Stripes Pink Weapon Skin.
         /// </summary>
-        public static string _010137 {
+        public static string _010223 {
             get {
-                return ResourceManager.GetString("010137", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Combat Rifle - Tiger Stripes Red Weapon Skin.
-        /// </summary>
-        public static string _010138 {
-            get {
-                return ResourceManager.GetString("010138", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Combat Rifle - Tiger Stripes Green Weapon Skin.
-        /// </summary>
-        public static string _010139 {
-            get {
-                return ResourceManager.GetString("010139", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Combat Rifle - Tiger Stripes Yellow Weapon Skin.
-        /// </summary>
-        public static string _010140 {
-            get {
-                return ResourceManager.GetString("010140", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Light Recon - Green Hex Weapon Skin.
-        /// </summary>
-        public static string _010141 {
-            get {
-                return ResourceManager.GetString("010141", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Light Recon - Stars and Stripes Weapon Skin.
-        /// </summary>
-        public static string _010142 {
-            get {
-                return ResourceManager.GetString("010142", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Light Recon - Tiger Stripes Orange Weapon Skin.
-        /// </summary>
-        public static string _010143 {
-            get {
-                return ResourceManager.GetString("010143", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Light Recon - Tiger Stripes Blue Weapon Skin.
-        /// </summary>
-        public static string _010144 {
-            get {
-                return ResourceManager.GetString("010144", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Light Recon - Clovers Weapon Skin.
-        /// </summary>
-        public static string _010145 {
-            get {
-                return ResourceManager.GetString("010145", resourceCulture);
+                return ResourceManager.GetString("010223", resourceCulture);
             }
         }
         
         /// <summary>
         ///   Looks up a localized string similar to Light Recon - Tiger Stripes Pink Weapon Skin.
         /// </summary>
-        public static string _010146 {
+        public static string _010224 {
             get {
-                return ResourceManager.GetString("010146", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Light Recon - Tiger Stripes Red Weapon Skin.
-        /// </summary>
-        public static string _010147 {
-            get {
-                return ResourceManager.GetString("010147", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Light Recon - Tiger Stripes Green Weapon Skin.
-        /// </summary>
-        public static string _010148 {
-            get {
-                return ResourceManager.GetString("010148", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Light Recon - Tiger Stripes Yellow Weapon Skin.
-        /// </summary>
-        public static string _010149 {
-            get {
-                return ResourceManager.GetString("010149", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Anti-Materiel - Green Hex Weapon Skin.
-        /// </summary>
-        public static string _010150 {
-            get {
-                return ResourceManager.GetString("010150", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Anti-Materiel - Stars and Stripes Weapon Skin.
-        /// </summary>
-        public static string _010151 {
-            get {
-                return ResourceManager.GetString("010151", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Anti-Materiel - Tiger Stripes Orange Weapon Skin.
-        /// </summary>
-        public static string _010152 {
-            get {
-                return ResourceManager.GetString("010152", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Anti-Materiel - Tiger Stripes Blue Weapon Skin.
-        /// </summary>
-        public static string _010153 {
-            get {
-                return ResourceManager.GetString("010153", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Anti-Materiel - Clovers Weapon Skin.
-        /// </summary>
-        public static string _010154 {
-            get {
-                return ResourceManager.GetString("010154", resourceCulture);
+                return ResourceManager.GetString("010224", resourceCulture);
             }
         }
         
         /// <summary>
         ///   Looks up a localized string similar to Anti-Materiel - Tiger Stripes Pink Weapon Skin.
         /// </summary>
-        public static string _010155 {
+        public static string _010225 {
             get {
-                return ResourceManager.GetString("010155", resourceCulture);
+                return ResourceManager.GetString("010225", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to AK470 - Tiger Stripes Red Weapon Skin.
+        /// </summary>
+        public static string _010230 {
+            get {
+                return ResourceManager.GetString("010230", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Heavy Assault Rifle - Tiger Stripes Red Weapon Skin.
+        /// </summary>
+        public static string _010231 {
+            get {
+                return ResourceManager.GetString("010231", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Tactical Assault Rifle - Tiger Stripes Red Weapon Skin.
+        /// </summary>
+        public static string _010232 {
+            get {
+                return ResourceManager.GetString("010232", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Assault Rifle - Tiger Stripes Red Weapon Skin.
+        /// </summary>
+        public static string _010233 {
+            get {
+                return ResourceManager.GetString("010233", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Light Machine Gun - Tiger Stripes Red Weapon Skin.
+        /// </summary>
+        public static string _010234 {
+            get {
+                return ResourceManager.GetString("010234", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Bolt-Action - Tiger Stripes Red Weapon Skin.
+        /// </summary>
+        public static string _010235 {
+            get {
+                return ResourceManager.GetString("010235", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Bullpup Full Auto - Tiger Stripes Red Weapon Skin.
+        /// </summary>
+        public static string _010236 {
+            get {
+                return ResourceManager.GetString("010236", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Burstfire Rifle - Tiger Stripes Red Weapon Skin.
+        /// </summary>
+        public static string _010237 {
+            get {
+                return ResourceManager.GetString("010237", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to LMG Recon - Tiger Stripes Red Weapon Skin.
+        /// </summary>
+        public static string _010238 {
+            get {
+                return ResourceManager.GetString("010238", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to M4X - Tiger Stripes Red Weapon Skin.
+        /// </summary>
+        public static string _010239 {
+            get {
+                return ResourceManager.GetString("010239", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Submachine Gun - Tiger Stripes Red Weapon Skin.
+        /// </summary>
+        public static string _010240 {
+            get {
+                return ResourceManager.GetString("010240", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Tactical SMG - Tiger Stripes Red Weapon Skin.
+        /// </summary>
+        public static string _010241 {
+            get {
+                return ResourceManager.GetString("010241", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Burstfire SMG - Tiger Stripes Red Weapon Skin.
+        /// </summary>
+        public static string _010242 {
+            get {
+                return ResourceManager.GetString("010242", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Combat Rifle - Tiger Stripes Red Weapon Skin.
+        /// </summary>
+        public static string _010243 {
+            get {
+                return ResourceManager.GetString("010243", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Light Recon - Tiger Stripes Red Weapon Skin.
+        /// </summary>
+        public static string _010244 {
+            get {
+                return ResourceManager.GetString("010244", resourceCulture);
             }
         }
         
         /// <summary>
         ///   Looks up a localized string similar to Anti-Materiel - Tiger Stripes Red Weapon Skin.
         /// </summary>
-        public static string _010156 {
+        public static string _010245 {
             get {
-                return ResourceManager.GetString("010156", resourceCulture);
+                return ResourceManager.GetString("010245", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to AK470 - Tiger Stripes Green Weapon Skin.
+        /// </summary>
+        public static string _010250 {
+            get {
+                return ResourceManager.GetString("010250", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Heavy Assault Rifle - Tiger Stripes Green Weapon Skin.
+        /// </summary>
+        public static string _010251 {
+            get {
+                return ResourceManager.GetString("010251", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Tactical Assault Rifle - Tiger Stripes Green Weapon Skin.
+        /// </summary>
+        public static string _010252 {
+            get {
+                return ResourceManager.GetString("010252", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Assault Rifle - Tiger Stripes Green Weapon Skin.
+        /// </summary>
+        public static string _010253 {
+            get {
+                return ResourceManager.GetString("010253", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Light Machine Gun - Tiger Stripes Green Weapon Skin.
+        /// </summary>
+        public static string _010254 {
+            get {
+                return ResourceManager.GetString("010254", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Bolt-Action - Tiger Stripes Green Weapon Skin.
+        /// </summary>
+        public static string _010255 {
+            get {
+                return ResourceManager.GetString("010255", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Bullpup Full Auto - Tiger Stripes Green Weapon Skin.
+        /// </summary>
+        public static string _010256 {
+            get {
+                return ResourceManager.GetString("010256", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Burstfire Rifle - Tiger Stripes Green Weapon Skin.
+        /// </summary>
+        public static string _010257 {
+            get {
+                return ResourceManager.GetString("010257", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to LMG Recon - Tiger Stripes Green Weapon Skin.
+        /// </summary>
+        public static string _010258 {
+            get {
+                return ResourceManager.GetString("010258", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to M4X - Tiger Stripes Green Weapon Skin.
+        /// </summary>
+        public static string _010259 {
+            get {
+                return ResourceManager.GetString("010259", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Submachine Gun - Tiger Stripes Green Weapon Skin.
+        /// </summary>
+        public static string _010260 {
+            get {
+                return ResourceManager.GetString("010260", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Tactical SMG - Tiger Stripes Green Weapon Skin.
+        /// </summary>
+        public static string _010261 {
+            get {
+                return ResourceManager.GetString("010261", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Burstfire SMG - Tiger Stripes Green Weapon Skin.
+        /// </summary>
+        public static string _010262 {
+            get {
+                return ResourceManager.GetString("010262", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Combat Rifle - Tiger Stripes Green Weapon Skin.
+        /// </summary>
+        public static string _010263 {
+            get {
+                return ResourceManager.GetString("010263", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Light Recon - Tiger Stripes Green Weapon Skin.
+        /// </summary>
+        public static string _010264 {
+            get {
+                return ResourceManager.GetString("010264", resourceCulture);
             }
         }
         
         /// <summary>
         ///   Looks up a localized string similar to Anti-Materiel - Tiger Stripes Green Weapon Skin.
         /// </summary>
-        public static string _010157 {
+        public static string _010265 {
             get {
-                return ResourceManager.GetString("010157", resourceCulture);
+                return ResourceManager.GetString("010265", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to AK470 - Tiger Stripes Yellow Weapon Skin.
+        /// </summary>
+        public static string _010270 {
+            get {
+                return ResourceManager.GetString("010270", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Heavy Assault Rifle - Tiger Stripes Yellow Weapon Skin.
+        /// </summary>
+        public static string _010271 {
+            get {
+                return ResourceManager.GetString("010271", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Tactical Assault Rifle - Tiger Stripes Yellow Weapon Skin.
+        /// </summary>
+        public static string _010272 {
+            get {
+                return ResourceManager.GetString("010272", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Assault Rifle - Tiger Stripes Yellow Weapon Skin.
+        /// </summary>
+        public static string _010273 {
+            get {
+                return ResourceManager.GetString("010273", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Light Machine Gun - Tiger Stripes Yellow Weapon Skin.
+        /// </summary>
+        public static string _010274 {
+            get {
+                return ResourceManager.GetString("010274", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Bolt-Action - Tiger Stripes Yellow Weapon Skin.
+        /// </summary>
+        public static string _010275 {
+            get {
+                return ResourceManager.GetString("010275", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Bullpup Full Auto - Tiger Stripes Yellow Weapon Skin.
+        /// </summary>
+        public static string _010276 {
+            get {
+                return ResourceManager.GetString("010276", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Burstfire Rifle - Tiger Stripes Yellow Weapon Skin.
+        /// </summary>
+        public static string _010277 {
+            get {
+                return ResourceManager.GetString("010277", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to LMG Recon - Tiger Stripes Yellow Weapon Skin.
+        /// </summary>
+        public static string _010278 {
+            get {
+                return ResourceManager.GetString("010278", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to M4X - Tiger Stripes Yellow Weapon Skin.
+        /// </summary>
+        public static string _010279 {
+            get {
+                return ResourceManager.GetString("010279", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Submachine Gun - Tiger Stripes Yellow Weapon Skin.
+        /// </summary>
+        public static string _010280 {
+            get {
+                return ResourceManager.GetString("010280", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Tactical SMG - Tiger Stripes Yellow Weapon Skin.
+        /// </summary>
+        public static string _010281 {
+            get {
+                return ResourceManager.GetString("010281", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Burstfire SMG - Tiger Stripes Yellow Weapon Skin.
+        /// </summary>
+        public static string _010282 {
+            get {
+                return ResourceManager.GetString("010282", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Combat Rifle - Tiger Stripes Yellow Weapon Skin.
+        /// </summary>
+        public static string _010283 {
+            get {
+                return ResourceManager.GetString("010283", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Light Recon - Tiger Stripes Yellow Weapon Skin.
+        /// </summary>
+        public static string _010284 {
+            get {
+                return ResourceManager.GetString("010284", resourceCulture);
             }
         }
         
         /// <summary>
         ///   Looks up a localized string similar to Anti-Materiel - Tiger Stripes Yellow Weapon Skin.
         /// </summary>
-        public static string _010158 {
+        public static string _010285 {
             get {
-                return ResourceManager.GetString("010158", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Cupid&apos;s QT Pi Bow.
-        /// </summary>
-        public static string _010159 {
-            get {
-                return ResourceManager.GetString("010159", resourceCulture);
+                return ResourceManager.GetString("010285", resourceCulture);
             }
         }
         

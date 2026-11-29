@@ -13,7 +13,7 @@
         Title="{x:Static p:Resources.winT_ServerConfigWindow}" Height="450" Width="800">
 
     <Window.Background>
-        <ImageBrush ImageSource="../Resources/Default_2016.png" />
+        <ImageBrush ImageSource="../Resources/Default_2014.png" />
     </Window.Background>
 
     <StackPanel>

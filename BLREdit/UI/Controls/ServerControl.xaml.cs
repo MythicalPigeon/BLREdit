@@ -39,10 +39,18 @@ namespace BLREdit.UI.Controls
                 AutoReverse = true,
             };
 
-            animation.KeyFrames.Add(new SplineDoubleKeyFrame(-256, KeyTime.FromTimeSpan(new(0, 0, 0, 0, 0))));
-            animation.KeyFrames.Add(new SplineDoubleKeyFrame(-256, KeyTime.FromTimeSpan(new(0, 0, 0, 0, 500))));
-            animation.KeyFrames.Add(new SplineDoubleKeyFrame(0, KeyTime.FromTimeSpan(new(0, 0, 0, 0, 5500))));
-            animation.KeyFrames.Add(new SplineDoubleKeyFrame(0, KeyTime.FromTimeSpan(new(0, 0, 0, 0, 6000))));
+            var ease = new CubicEase
+            {
+                EasingMode = EasingMode.EaseInOut
+            };
+
+            //animation.KeyFrames.Add(new SplineDoubleKeyFrame(-256, KeyTime.FromTimeSpan(new(0, 0, 0, 0, 0))));
+            //animation.KeyFrames.Add(new SplineDoubleKeyFrame(-256, KeyTime.FromTimeSpan(new(0, 0, 0, 0, 500))));
+            //animation.KeyFrames.Add(new SplineDoubleKeyFrame(0, KeyTime.FromTimeSpan(new(0, 0, 0, 0, 5500))));
+            //animation.KeyFrames.Add(new SplineDoubleKeyFrame(0, KeyTime.FromTimeSpan(new(0, 0, 0, 0, 6000))));
+
+            animation.KeyFrames.Add(new EasingDoubleKeyFrame(0, KeyTime.FromTimeSpan(new(0, 0, 0, 0, 0)), ease));
+            animation.KeyFrames.Add(new EasingDoubleKeyFrame(-256, KeyTime.FromTimeSpan(new(0, 0, 0, 0, 9000)), ease));
 
             storyboard = new Storyboard();
             storyboard.Children.Add(animation);
