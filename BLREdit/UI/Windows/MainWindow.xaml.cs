@@ -214,6 +214,7 @@ public sealed partial class MainWindow : Window
 
     private void Window_Closing(object sender, CancelEventArgs e)
     {
+        MainView.Profile.BLR.WriteToBackingStructure(); // another likely hack, to try and fix certain item types not saving in the loadout on close
         ClientWindow.ForceClose();
         DataStorage.Save();
     }

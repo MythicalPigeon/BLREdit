@@ -754,18 +754,22 @@ public sealed class BLREditLoadout : INotifyPropertyChanged
 
     #endregion DisplayProperties
 
-    #region GerSlots
+    #region GearSlots
     public UIBool GearSlot1Bool { get; private set; } = new UIBool();
     public UIBool GearSlot2Bool { get; private set; } = new UIBool();
     public UIBool GearSlot3Bool { get; private set; } = new UIBool();
     public UIBool GearSlot4Bool { get; private set; } = new UIBool();
     #endregion GearSlots
 
-    public void CalculateStats()
+    public void UpdateArmorGearStats()
     {
         UpdateGearSlots();
-
         CreateDisplay();
+    }
+
+    public void CalculateStats()
+    {
+        UpdateArmorGearStats();
 
         Primary.CalculateStats();
         Secondary.CalculateStats();
@@ -847,7 +851,14 @@ public sealed class BLREditLoadout : INotifyPropertyChanged
         var helmet = ImportSystem.GetItemByIDAndType(ImportSystem.HELMETS_CATEGORY, rng.Next(0, ImportSystem.GetItemArrayOfType(ImportSystem.HELMETS_CATEGORY)?.Length ?? 0));
         var upperBody = ImportSystem.GetItemByIDAndType(ImportSystem.UPPER_BODIES_CATEGORY, rng.Next(0, ImportSystem.GetItemArrayOfType(ImportSystem.UPPER_BODIES_CATEGORY)?.Length ?? 0));
         var lowerBody = ImportSystem.GetItemByIDAndType(ImportSystem.LOWER_BODIES_CATEGORY, rng.Next(0, ImportSystem.GetItemArrayOfType(ImportSystem.LOWER_BODIES_CATEGORY)?.Length ?? 0));
+
+        // a chance of no hero skin
         var avatar = ImportSystem.GetItemByIDAndType(ImportSystem.AVATARS_CATEGORY, rng.Next(0, ImportSystem.GetItemArrayOfType(ImportSystem.AVATARS_CATEGORY)?.Length ?? 0));
+        if (rng.Next(0,2) > 0)
+        {
+            avatar = null;
+        }
+
         var camo = ImportSystem.GetItemByIDAndType(ImportSystem.CAMOS_BODIES_CATEGORY, rng.Next(0, ImportSystem.GetItemArrayOfType(ImportSystem.CAMOS_BODIES_CATEGORY)?.Length ?? 0));
         var tactical = ImportSystem.GetItemByIDAndType(ImportSystem.TACTICAL_CATEGORY, rng.Next(0, ImportSystem.GetItemArrayOfType(ImportSystem.TACTICAL_CATEGORY)?.Length ?? 0));
 
@@ -863,11 +874,19 @@ public sealed class BLREditLoadout : INotifyPropertyChanged
         UndoRedoSystem.DoValueChange(camo, this.GetType().GetProperty(nameof(BodyCamo)), this, BlockEvents.AllExceptUpdate);
         UndoRedoSystem.DoValueChange(tactical, this.GetType().GetProperty(nameof(Tactical)), this, BlockEvents.AllExceptUpdate);
 
+        // adjusted to try removing old gear slots when they don't exist after a new randomize, then refresh the stat display
+        // undo redo system doesn't yet refresh the stat displays with armor and gear
+        // sometimes a rogue gear still sneaks into a disabled slot and i dont know why
+        // randomizer loves warning about duplicate gears despite not picking them, seems to be related to it comparing the previous randomize with the items from the new
         if (GearSlots > 0)
         {
             var gearIndex = rng.Next(0, gears.Count);
             UndoRedoSystem.DoValueChange(gears[gearIndex], this.GetType().GetProperty(nameof(Gear1)), this, BlockEvents.AllExceptUpdate);
             if (IsAdvanced.IsNot) gears.RemoveAt(gearIndex);
+        }
+        else
+        {
+            UndoRedoSystem.DoValueChange(gears[0], this.GetType().GetProperty(nameof(Gear1)), this, BlockEvents.AllExceptUpdate);
         }
         if (GearSlots > 1)
         {
@@ -875,11 +894,19 @@ public sealed class BLREditLoadout : INotifyPropertyChanged
             UndoRedoSystem.DoValueChange(gears[gearIndex], this.GetType().GetProperty(nameof(Gear2)), this, BlockEvents.AllExceptUpdate);
             if (IsAdvanced.IsNot) gears.RemoveAt(gearIndex);
         }
+        else
+        {
+            UndoRedoSystem.DoValueChange(gears[0], this.GetType().GetProperty(nameof(Gear2)), this, BlockEvents.AllExceptUpdate);
+        }
         if (GearSlots > 2)
         {
             var gearIndex = rng.Next(0, gears.Count);
             UndoRedoSystem.DoValueChange(gears[gearIndex], this.GetType().GetProperty(nameof(Gear3)), this, BlockEvents.AllExceptUpdate);
             if (IsAdvanced.IsNot) gears.RemoveAt(gearIndex);
+        }
+        else
+        {
+            UndoRedoSystem.DoValueChange(gears[0], this.GetType().GetProperty(nameof(Gear3)), this, BlockEvents.AllExceptUpdate);
         }
         if (GearSlots > 3)
         {
@@ -887,8 +914,15 @@ public sealed class BLREditLoadout : INotifyPropertyChanged
             UndoRedoSystem.DoValueChange(gears[gearIndex], this.GetType().GetProperty(nameof(Gear4)), this, BlockEvents.AllExceptUpdate);
             if (IsAdvanced.IsNot) gears.RemoveAt(gearIndex);
         }
+        else
+        {
+            UndoRedoSystem.DoValueChange(gears[0], this.GetType().GetProperty(nameof(Gear4)), this, BlockEvents.AllExceptUpdate);
+        }
+
         UndoRedoSystem.DoValueChange(NextBoolean(), this.GetType().GetProperty(nameof(IsFemaleSetter)), this);
         UndoRedoSystem.EndUndoRecord();
+
+        UpdateArmorGearStats();
     }
 
     public void RandomizeExtra()

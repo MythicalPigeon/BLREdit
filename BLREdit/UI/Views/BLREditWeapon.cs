@@ -1130,7 +1130,7 @@ public sealed class BLREditWeapon : INotifyPropertyChanged
         double allRecoil = Percentage(RecoilPercentage);
         double WeaponReloadRate = 1.0;
         double modAlpha;
-        if (receiver.WeaponStats.ModificationRangeReloadRate.Z > 0)
+        if (receiver.WeaponStats.ModificationRangeReloadRate.Z > 0.0f)
         {
             modAlpha = Math.Abs(allReloadSpeed);
             if (allReloadSpeed > 0)
@@ -1143,7 +1143,7 @@ public sealed class BLREditWeapon : INotifyPropertyChanged
             }
         }
 
-        if (receiver.WeaponStats.ModificationRangeRecoilReloadRate.Z == 1)
+        if (receiver.WeaponStats.ModificationRangeRecoilReloadRate.Z == 1.0f)
         {
             modAlpha = Math.Abs(allRecoil);
             if (allRecoil > 0)
@@ -1245,10 +1245,10 @@ public sealed class BLREditWeapon : INotifyPropertyChanged
             weaponModifier = Lerp(receiver.WeaponStats.ModificationRangeMoveSpeed.Z, receiver.WeaponStats.ModificationRangeMoveSpeed.X, modAlpha);
         }
 
-        double combined = Math.Floor((Loadout.RawMoveSpeed * 0.9) + (weaponModifier * 0.667)); // Apparently percent of movement from gear is applied to weapons, and not percent of movement from weapons
-        double pawnAlpha = Math.Min(Math.Abs(combined), 100.0) / 100.0;
+        double combinedSpeed = Math.Floor((Loadout.RawMoveSpeed * 0.9) + (weaponModifier * 0.667)); // Apparently percent of movement from gear is applied to weapons, and not percent of movement from weapons
+        double pawnAlpha = Math.Min(Math.Abs(combinedSpeed), 100.0) / 100.0;
         double pawnSpeed;
-        if (combined > 0)
+        if (combinedSpeed > 0)
         {
             pawnSpeed = Lerp(765.0, 900.0, pawnAlpha);
         }
@@ -1270,7 +1270,7 @@ public sealed class BLREditWeapon : INotifyPropertyChanged
     public static (double ZoomSpread, double HipSpread, double MovmentSpread) CalculateSpread(BLREditItem receiver, double AccuracyPercentage, double BarrelStockMovementSpeed, BLREditItem? Magazine, BLREditItem? Ammo, double DamagePercentage)
     {
         if (receiver is null || receiver.WeaponStats is null) return (0, 0, 0);
-        //double allMoveSpeed = Percentage(BarrelStockMovementSpeed); // Unused?
+
         double allAccuracy = Percentage(AccuracyPercentage);
         double modAlpha = Math.Abs(allAccuracy);
         double Rad2Deg = 180.0 / Math.PI; // The amount of these was annoying me, so it's converted only at the very end now
@@ -1331,8 +1331,8 @@ public sealed class BLREditWeapon : INotifyPropertyChanged
         double moveSpread = (moveMultiplier + moveConstant);
 
         // Add FragmentSpread to result for guns that use it
-        // The normal spread values only affect the fragment scatter placement, the whole scatter is treated as a single shot that the spread moves
-        // FragmentSpread affects spread of the individual pellets inside the scatter
+        // The normal spread values only control the fragment scatter placement, the whole scatter is treated as a single shot that the spread moves
+        // FragmentSpread controls spread of the individual pellets inside the scatter
         if (receiver.UID == 40015) // BLP, only the scattershot uses FragmentSpread
         {
             if ((Magazine?.UID == 44177) || (Ammo?.UID == 90010)) {
@@ -1356,40 +1356,6 @@ public sealed class BLREditWeapon : INotifyPropertyChanged
         hipSpread *= Rad2Deg;
         moveSpread *= Rad2Deg;
 
-        // Average spread over multiple shots to account for random center weight multiplier
-        // (Currently unused)
-        // Can probably be heavily simplified
-        double[] averageSpread = [0, 0, 0];
-        double magSize = Math.Min(receiver.WeaponStats.MagSize, 15.0);
-        if (magSize <= 1)
-        {
-            magSize = receiver.WeaponStats.InitialMagazines + 1.0;
-        }
-        if (magSize > 0)
-        {
-            double averageShotCount = Math.Max(magSize, 5.0);
-            for (int shot = 1; shot <= averageShotCount; shot++)
-            {
-                if (shot > averageShotCount - averageShotCount * receiver.WeaponStats.SpreadCenterWeight)
-                {
-                    averageSpread[0] += aimSpread * receiver.WeaponStats.SpreadCenter;
-                    averageSpread[1] += hipSpread * receiver.WeaponStats.SpreadCenter;
-                    averageSpread[2] += moveSpread * receiver.WeaponStats.SpreadCenter;
-                }
-                else
-                {
-                    averageSpread[0] += aimSpread;
-                    averageSpread[1] += hipSpread;
-                    averageSpread[2] += moveSpread;
-                }
-            }
-            averageSpread[0] /= averageShotCount;
-            averageSpread[1] /= averageShotCount;
-            averageSpread[2] /= averageShotCount;
-        }
-
-        // Going back to using original spread values for now, until I change my mind again
-        // (realized averaging it would have made the advanced info spread center stuff hard to understand, being baked into the results, for those not knowing the original values)
         return (ZoomSpread: aimSpread,
                 HipSpread: hipSpread,
                 MovmentSpread: moveSpread);
@@ -1483,8 +1449,8 @@ public sealed class BLREditWeapon : INotifyPropertyChanged
     /// <returns>Sorted range</returns>
     public static double CalculateSortedRange(BLREditItem receiver)
     {
-        double idealRange = receiver?.WeaponStats?.ModificationRangeIdealDistance.Z ?? 0;
-        double maxRange = receiver?.WeaponStats?.ModificationRangeMaxDistance.Z ?? 0;
+        double idealRange = receiver?.WeaponStats?.ModificationRangeIdealDistance.Z ?? 0.0;
+        double maxRange = receiver?.WeaponStats?.ModificationRangeMaxDistance.Z ?? 0.0;
 
         double baseDamage = receiver?.WeaponStats?.ModificationRangeDamage.Z ?? 0;
         double minDamage = baseDamage * (receiver?.WeaponStats?.MaxRangeDamageMultiplier ?? 0.1);
@@ -1505,7 +1471,7 @@ public sealed class BLREditWeapon : INotifyPropertyChanged
             sortedRange = 99999.0;
         }
 
-            return sortedRange;
+        return sortedRange;
     }
 
     /// <summary>
@@ -1557,6 +1523,20 @@ public sealed class BLREditWeapon : INotifyPropertyChanged
     }
 
     /// <summary>
+    /// Calculates the fire interval
+    /// </summary>
+    /// <param name="firerate">Input firerate in Rounds Per Minute</param>
+    /// <returns>Fire interval in seconds</returns>
+    public static double GetFireInterval(double firerate)
+    {
+        if (firerate > 0.0)
+        {
+            return 60.0 / firerate;
+        }
+        return 0.0;
+    }
+
+    /// <summary>
     /// Calculates the Hip and AimDownSight Recoil
     /// </summary>
     /// <param name="receiver">Receiver</param>
@@ -1583,49 +1563,60 @@ public sealed class BLREditWeapon : INotifyPropertyChanged
 
         if ((receiver?.WeaponStats?.MagSize ?? 0) > 0)
         {
-            double randX = 0.25;                                            // 0.25 in place of X's Rand(0,1)-0.5
-            double randY = Math.Abs(Math.Sqrt(0.5 - (randX*randX)) * 0.25); // 0.25 in place of Y's Rand(0,1)-0.5
 
-            double multiplier = 1.0;
+            double recoilSize = receiver?.WeaponStats?.RecoilSize ?? 0.0;
+            double burstCount = receiver?.WeaponStats?.Burst ?? 0.0;
+            double rateOfFire = receiver?.WeaponStats?.ROF ?? 600.0;
+            double applyTime = Math.Min(GetFireInterval(rateOfFire), 0.3);
+            if ((receiver?.WeaponStats?.ApplyTime ?? 0.0) > 0.0)
+            {
+                applyTime = receiver?.WeaponStats?.ApplyTime ?? 0.0;
+            }
+            double minRecoilMultiplier = receiver?.WeaponStats?.MinRecoilMultiplier ?? 0.1;
+
+            double zoomMultiplier = 1.0;
             if (isTightAim)
             {
-                multiplier = (receiver?.WeaponStats?.RecoilZoomMultiplier ?? 0.5) * 0.8; // NOTE: the 0.8 zoom multiply did not exist in preparity
+                zoomMultiplier = (receiver?.WeaponStats?.RecoilZoomMultiplier ?? 0.5) * 0.8; // NOTE: the 0.8 zoom multiply did not exist in preparity
             }
 
-            double accumExponent = receiver?.WeaponStats?.RecoilAccumulation ?? 0;
+            double accumExponent = receiver?.WeaponStats?.RecoilAccumulation ?? 1.0;
             if (accumExponent > 1.0)
             {
-                accumExponent = ((accumExponent - 1.0) * (receiver?.WeaponStats?.RecoilAccumulationMultiplier ?? 0)) + 1.0;
+                accumExponent = ((accumExponent - 1.0) * (receiver?.WeaponStats?.RecoilAccumulationMultiplier ?? 1.0)) + 1.0;
             }
 
-            double averageShotCount = Math.Min(receiver?.WeaponStats?.MagSize ?? 0, 15.0);
+            double randX = 0.25;                                            // 0.25 in place of X's Rand(0,1)-0.5
+            double randY = Math.Abs(Math.Sqrt(0.5 - (randX * randX)) * 0.25); // 0.25 in place of Y's Rand(0,1)-0.5
+
+            double averageShotCount = Math.Min(receiver?.WeaponStats?.MagSize ?? 0.0, 15.0);
             Vector3 averageRecoil = new(0, 0, 0);
 
             for (int shot = 1; shot <= averageShotCount; shot++)
             {
-                Vector3 newRecoil = new(0, 0, 0)
+                Vector3 newRecoil = new(0.0f, 0.0f, 0.0f)
                 {
                     // in the recoil, recoil vector is actually a multiplier on a random X and Y value in the -0.5/0.5 and roughly 0.0/0.3535 range respectively
-                    // NOTE: in preparity, the order of operations for the raw offset go (RandXY + RecoilVectorOffset[]) * RecoilSizeVector
-                    // NOTE: in parity, the order of operations for the raw offset go (RandXY * RecoilSizeVector) + RecoilVectorOffset[]
-                    X = (receiver?.WeaponStats?.RecoilVector.X ?? 0) * (receiver?.WeaponStats?.RecoilVectorMultiplier.X ?? 0) * (float)randX,
-                    Y = (receiver?.WeaponStats?.RecoilVector.Y ?? 0) * (receiver?.WeaponStats?.RecoilVectorMultiplier.Y ?? 0) * (float)randY
+                    // NOTE: in preparity, the order of operations for the raw offset go: (RandXY + RecoilVectorOffset[]) * RecoilSizeVector
+                    // NOTE: in parity, the order of operations for the raw offset go: (RandXY * RecoilSizeVector) + RecoilVectorOffset[]
+                    X = (receiver?.WeaponStats?.RecoilVector.X ?? 0.0f) * (receiver?.WeaponStats?.RecoilVectorMultiplier.X ?? 0.0f) * (float)randX,
+                    Y = (receiver?.WeaponStats?.RecoilVector.Y ?? 0.0f) * (receiver?.WeaponStats?.RecoilVectorMultiplier.Y ?? 0.0f) * (float)randY
                 };
 
                 // TODO: RecoilVectorOffset[]
 
                 double adjustedShot = shot;
-                if (receiver?.WeaponStats?.Burst > 0)
+                if (burstCount > 0)
                 {
-                    adjustedShot = 1.0 + (Math.Floor(adjustedShot) / Math.Max(receiver?.WeaponStats?.Burst ?? 0,1.0));
+                    adjustedShot = 1.0 + (Math.Floor(adjustedShot) / burstCount);
                 }
-                double previousMultiplier = (receiver?.WeaponStats?.RecoilSize ?? 0) * Math.Pow(adjustedShot - 1.0, accumExponent);
-                double currentMultiplier = (receiver?.WeaponStats?.RecoilSize ?? 0) * Math.Pow(adjustedShot + 0.0, accumExponent);
+                double previousMultiplier = (recoilSize) * Math.Pow(adjustedShot - 1.0, accumExponent);
+                double currentMultiplier = (recoilSize) * Math.Pow(adjustedShot + 0.0, accumExponent);
                 double deltaRecoil = currentMultiplier - previousMultiplier;
-                double totalRecoil = multiplier * deltaRecoil;
+                double totalRecoil = zoomMultiplier * deltaRecoil;
                 newRecoil *= (float)totalRecoil * (float)recoilModifier;
 
-                double minRecoilMult = 0.9 + (receiver?.WeaponStats?.MinRecoilMultiplier ?? 0.1); // adding 0.9 to disable it for now
+                double minRecoilMult = 0.9 + minRecoilMultiplier; // adding 0.9 to disable it for now
                 averageRecoil.Y += (float)ClampRecoilURot(averageRecoil.Y, newRecoil.Y * Rad2URot, (receiver?.WeaponStats?.MaxRecoilVector.Y ?? 0.04f) * Rad2URot, (receiver?.WeaponStats?.MinRecoilVector.Y ?? 0.16f) * Rad2URot, minRecoilMult, 1.0);
                 averageRecoil.X += (float)ClampRecoilURot(averageRecoil.X, newRecoil.X * Rad2URot, (receiver?.WeaponStats?.MaxRecoilVector.X ?? 0.025f) * Rad2URot, (receiver?.WeaponStats?.MinRecoilVector.X ?? 0.1f) * Rad2URot, minRecoilMult, 1.0);
             }
@@ -1635,9 +1626,9 @@ public sealed class BLREditWeapon : INotifyPropertyChanged
             {
                 averageRecoil /= (float)averageShotCount;
             }
-            if ((receiver?.WeaponStats?.ROF ?? 0) > 0 && (receiver?.WeaponStats?.ApplyTime ?? 0) > 60 / (receiver?.WeaponStats?.ROF ?? 600))
+            if (rateOfFire > 0 && applyTime > 60.0 / rateOfFire)
             {
-                averageRecoil *= (float)(60 / ((receiver?.WeaponStats?.ROF ?? 600) * (receiver?.WeaponStats?.ApplyTime ?? 0)));
+                averageRecoil *= (float)(60.0 / (rateOfFire * applyTime));
             }
             double recoil = averageRecoil.Length();
             recoil *= Rad2Deg;
@@ -1646,7 +1637,7 @@ public sealed class BLREditWeapon : INotifyPropertyChanged
         }
         else
         {
-            double recoil = (receiver?.WeaponStats?.RecoilSize ?? 0);
+            double recoil = (receiver?.WeaponStats?.RecoilSize ?? 0.0);
             recoil *= Rad2Deg;
             return recoil;
         }
@@ -1688,7 +1679,7 @@ public sealed class BLREditWeapon : INotifyPropertyChanged
     public static double CalculateSortedDamage(BLREditItem receiver)
     {
         double baseDamage = receiver?.WeaponStats?.ModificationRangeDamage.Z ?? 0.0;
-        double minDamage = baseDamage * (receiver?.WeaponStats?.MaxRangeDamageMultiplier ?? 0.1d);
+        double minDamage = baseDamage * (receiver?.WeaponStats?.MaxRangeDamageMultiplier ?? 0.1);
 
         // Adding a small amount of the min damage at range to account for possible future cases of identical damages between receivers but differing range damage multipliers
         double sortedDamage = baseDamage + (Math.Round(minDamage + 0.00001, MidpointRounding.AwayFromZero) / 100.0);

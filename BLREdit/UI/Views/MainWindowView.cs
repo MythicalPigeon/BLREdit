@@ -184,7 +184,8 @@ public sealed class MainWindowView : INotifyPropertyChanged {
 		}
 
 		var loadout = DataStorage.Loadouts[DataStorage.Loadouts.Count > DataStorage.Settings.CurrentlyAppliedLoadout ? DataStorage.Settings.CurrentlyAppliedLoadout : 0];
-		return loadout;
+        //loadout.BLR.PropertyChanged += LoadoutChangedRelay;
+        return loadout;
 	}
 
 	void UpdateProfileBorders() {
