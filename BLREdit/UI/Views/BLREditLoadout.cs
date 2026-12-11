@@ -9,10 +9,8 @@ using System.Linq;
 using System.Reflection;
 using System.Runtime.CompilerServices;
 using System.Text.Json.Serialization;
-using System.Windows.Media;
 
 using static BLREdit.API.Utils.HelperFunctions;
-using static System.Windows.Forms.VisualStyles.VisualStyleElement.TrayNotify;
 
 namespace BLREdit.UI.Views;
 
@@ -32,12 +30,13 @@ public sealed class BLREditLoadout : INotifyPropertyChanged
     private bool isChanged;
     
     private string name = "";
-    public string Name { get { return name; } set { name = value; WriteToBackingStructure(); } }
+    //public string Name { get { return name; } set { name = value; WriteToBackingStructure(); } }
+    public string Name { get { return name; } set { name = value; } } // WriteToBackinStructure();
     [JsonIgnore] public bool IsChanged { get { return isChanged; } set { isChanged = value; OnPropertyChanged(); } }
 
     private void ItemChanged([CallerMemberName] string? propertyName = null)
     {
-        if (!UndoRedoSystem.CurrentlyBlockedEvents.Value.HasFlag(BlockEvents.WriteLoadout)) WriteToBackingStructure();
+        //if (!UndoRedoSystem.CurrentlyBlockedEvents.Value.HasFlag(BlockEvents.WriteLoadout)) WriteToBackingStructure();
         if (!UndoRedoSystem.CurrentlyBlockedEvents.Value.HasFlag(BlockEvents.Calculate)) CalculateStats();
         if (!UndoRedoSystem.CurrentlyBlockedEvents.Value.HasFlag(BlockEvents.Update)) OnPropertyChanged(propertyName);
         if (!UndoRedoSystem.CurrentlyBlockedEvents.Value.HasFlag(BlockEvents.Update)) IsChanged = true;
@@ -445,6 +444,12 @@ public sealed class BLREditLoadout : INotifyPropertyChanged
         Profile = profile;
         Primary = new(true, this);
         Secondary = new(false, this);
+        IsFemale.PropertyChanged += GenderHasChanged;
+    }
+
+    private void GenderHasChanged(object sender, PropertyChangedEventArgs args)
+    {
+        ItemChanged();
     }
 
     #region Properties
@@ -690,11 +695,60 @@ public sealed class BLREditLoadout : INotifyPropertyChanged
             return total;
         }
     }
-    public double ToxicProtection
+    //public double ToxicProtection
+    //{
+        //get
+        //{
+            //return Math.Min(RawToxicProtection, 100.0);
+        //}
+    //}
+    public static double GetDamageProtection(double rawCoalescedMods)
+    {
+        double modAlpha = Math.Abs(rawCoalescedMods / 100);
+        double damageProt;
+        if (rawCoalescedMods > 0)
+        {
+            damageProt = BLREditWeapon.Lerp(1.0, 0.2, modAlpha);
+        }
+        else
+        {
+            damageProt = BLREditWeapon.Lerp(1.0, 1.8, modAlpha);
+        }
+        return (1.0 - damageProt) * 100.0;
+    }
+    public double ToxicDamageProtection
     {
         get
         {
-            return Math.Min(RawToxicProtection, 100.0);
+            return GetDamageProtection(RawToxicProtection);
+        }
+    }
+    public double IncendDamageProtection
+    {
+        get
+        {
+            return GetDamageProtection(RawIncendiaryProtection);
+        }
+    }
+    public double ExploDamageProtection
+    {
+        get
+        {
+            return GetDamageProtection(RawExplosiveProtection);
+        }
+    }
+    public double ElectroDamageProtection
+    {
+        get
+        {
+            return GetDamageProtection(RawElectroProtection);
+        }
+    }
+    public double MeleeDamageProtection
+    {
+        get
+        {
+            return GetDamageProtection(RawMeleeProtection);
         }
     }
     #endregion Properties
@@ -746,12 +800,21 @@ public sealed class BLREditLoadout : INotifyPropertyChanged
     public string RunPercentageDisplay { get { return runPercentageDisplay ?? string.Empty; } private set { runPercentageDisplay = value; OnPropertyChanged(); } }
     private string? hrvDurationPercentageDisplay;
     public string HRVDurationPercentageDisplay { get { return hrvDurationPercentageDisplay ?? string.Empty; } private set { hrvDurationPercentageDisplay = value; OnPropertyChanged(); } }
-
     private string? hrvRechargePercentageDisplay;
     public string HRVRechargePercentageDisplay { get { return hrvRechargePercentageDisplay ?? string.Empty; } private set { hrvRechargePercentageDisplay = value; OnPropertyChanged(); } }
     private string? gearSlotsPercentageDisplay;
     public string GearSlotsPercentageDisplay { get { return gearSlotsPercentageDisplay ?? string.Empty; } private set { gearSlotsPercentageDisplay = value; OnPropertyChanged(); } }
 
+    private string? toxicProtCalcDisplay;
+    public string ToxicProtCalcDisplay { get { return toxicProtCalcDisplay ?? string.Empty; } private set { toxicProtCalcDisplay = value; OnPropertyChanged(); } }
+    private string? incendProtCalcDisplay;
+    public string IncendProtCalcDisplay { get { return incendProtCalcDisplay ?? string.Empty; } private set { incendProtCalcDisplay = value; OnPropertyChanged(); } }
+    private string? exploProtCalcDisplay;
+    public string ExploProtCalcDisplay { get { return exploProtCalcDisplay ?? string.Empty; } private set { exploProtCalcDisplay = value; OnPropertyChanged(); } }
+    private string? electroProtCalcDisplay;
+    public string ElectroProtCalcDisplay { get { return electroProtCalcDisplay ?? string.Empty; } private set { electroProtCalcDisplay = value; OnPropertyChanged(); } }
+    private string? meleeProtCalcDisplay;
+    public string MeleeProtCalcDisplay { get { return meleeProtCalcDisplay ?? string.Empty; } private set { meleeProtCalcDisplay = value; OnPropertyChanged(); } }
     #endregion DisplayProperties
 
     #region GearSlots
@@ -805,6 +868,12 @@ public sealed class BLREditLoadout : INotifyPropertyChanged
         HRVDurationPercentageDisplay = (HRVDuration - 70).ToString("0.0", CultureInfo.InvariantCulture) + "u";
         HRVRechargePercentageDisplay = (HRVRechargeRate - 6.6).ToString("0.0", CultureInfo.InvariantCulture) + "u/s";
         GearSlotsPercentageDisplay = (GearSlots - 2).ToString("0", CultureInfo.InvariantCulture);
+
+        ToxicProtCalcDisplay = ToxicDamageProtection.ToString("0.0", CultureInfo.InvariantCulture) + '%';
+        IncendProtCalcDisplay = IncendDamageProtection.ToString("0.0", CultureInfo.InvariantCulture) + '%';
+        ExploProtCalcDisplay = ExploDamageProtection.ToString("0.0", CultureInfo.InvariantCulture) + '%';
+        ElectroProtCalcDisplay = ElectroDamageProtection.ToString("0.0", CultureInfo.InvariantCulture) + '%';
+        MeleeProtCalcDisplay = MeleeDamageProtection.ToString("0.0", CultureInfo.InvariantCulture) + '%';
     }
 
     public void SetLoadout(IBLRLoadout? loadout, bool registerReadBackEvent = false)
@@ -828,19 +897,19 @@ public sealed class BLREditLoadout : INotifyPropertyChanged
     {
         if (sender != this)
         {
-            Read();
+            ReadFromBackingStructure();
         }
     }
 
-    public void Read()
+    public void ReadFromBackingStructure()
     {
-        if (UndoRedoSystem.CurrentlyBlockedEvents.Value.HasFlag(BlockEvents.ReadLoadout)) return;
+        //if (UndoRedoSystem.CurrentlyBlockedEvents.Value.HasFlag(BlockEvents.ReadLoadout)) return;
         _loadout?.Read(this);
     }
 
     public void WriteToBackingStructure() 
     {
-        if (UndoRedoSystem.CurrentlyBlockedEvents.Value.HasFlag(BlockEvents.WriteLoadout)) return;
+        //if (UndoRedoSystem.CurrentlyBlockedEvents.Value.HasFlag(BlockEvents.WriteLoadout)) return;
         _loadout?.Write(this);
     }
 

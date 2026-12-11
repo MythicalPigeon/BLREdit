@@ -322,6 +322,21 @@
   <data name="lbl_HRVRecharge" xml:space="preserve">
     <value>Recharge:</value>
   </data>
+  <data name="lbl_ToxicProtCalc" xml:space="preserve">
+    <value>Toxic Prot:</value>
+  </data>
+  <data name="lbl_IncendProtCalc" xml:space="preserve">
+    <value>Incend Prot:</value>
+  </data>
+  <data name="lbl_ExploProtCalc" xml:space="preserve">
+    <value>Explo Prot:</value>
+  </data>
+  <data name="lbl_ElectroProtCalc" xml:space="preserve">
+    <value>Electro Prot:</value>
+  </data>
+  <data name="lbl_MeleeProtCalc" xml:space="preserve">
+    <value>Melee Prot:</value>
+  </data>
   <data name="lbl_IncendiaryProtection" xml:space="preserve">
     <value>Incendiary Protection:</value>
   </data>

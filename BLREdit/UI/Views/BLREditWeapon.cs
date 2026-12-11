@@ -1018,7 +1018,7 @@ public sealed class BLREditWeapon : INotifyPropertyChanged
     {
         if (Receiver is null) return;
         CockRateMultiplier = CalculateCockRate(Receiver, RecoilPercentage);
-        (DamageClose, DamageFar) = CalculateDamage(Receiver, DamagePercentage);
+        (DamageClose, DamageFar) = CalculateDamage(Receiver, DamagePercentage, Ammo);
         ModifiedRunSpeed = CalculateMovementSpeed(Receiver, MovementSpeedPercentage);
         ModifiedPawnRunSpeed = CalculatePawnMovementSpeed(Receiver, Loadout, MovementSpeedPercentage);
         (RangeClose, RangeFar, RangeTrace) = CalculateRange(Receiver, RangePercentage);
@@ -1043,6 +1043,12 @@ public sealed class BLREditWeapon : INotifyPropertyChanged
     private void CreateDisplayProperties()
     {
         DamageDisplay = DamageClose.ToString("0", IFormatStat) + " / " + DamageFar.ToString("0", IFormatStat);
+        //DamageDisplay = CalculateDisplayedDamage(DamageClose, DamageFar, Ammo);
+        //if (Ammo?.UID == 90001)
+        //{
+            //DamageDisplay = Math.Round((DamageClose*0.9)+0.00001, MidpointRounding.AwayFromZero).ToString("0", IFormatStat) + "(+" + thing + ") " + " / " + DamageFar.ToString("0", IFormatStat);
+        //}
+
         RateOfFireDisplay = ModifiedRateOfFire.ToString("0", IFormatStat);
         AmmoDisplay = FinalAmmoMagazine.ToString("0", IFormatStat) + " / " + ModifiedAmmoReserve.ToString("0", IFormatStat);
         ReloadTimeDisplay = ModifiedShortReloadSpeed.ToString("0.00", IFormatStat) + 's'; // short reload
@@ -1335,10 +1341,13 @@ public sealed class BLREditWeapon : INotifyPropertyChanged
         // FragmentSpread controls spread of the individual pellets inside the scatter
         if (receiver.UID == 40015) // BLP, only the scattershot uses FragmentSpread
         {
-            if ((Magazine?.UID == 44177) || (Ammo?.UID == 90010)) {
-                aimSpread += 0.2;
-                hipSpread += 0.2;
-                moveSpread += 0.2;
+            if (Magazine != null && Ammo != null) 
+            {
+                if ((Magazine.UID == 44177) || (Ammo.UID == 90010)) {
+                    aimSpread += 0.2;
+                    hipSpread += 0.2;
+                    moveSpread += 0.2;
+                }
             }
         } else if (receiver.UID == 40005) // Shotgun
         {
@@ -1546,7 +1555,7 @@ public sealed class BLREditWeapon : INotifyPropertyChanged
     public static double CalculateRecoil(BLREditItem receiver, double RecoilPercentage, bool isTightAim)
     {
         double Rad2Deg = 180.0 / Math.PI;
-        double Rad2URot = 10430.3783505;
+        //double Rad2URot = 10430.3783505;
 
         double allRecoil = Percentage(RecoilPercentage);
         double modAlpha = Math.Abs(allRecoil);
@@ -1572,7 +1581,7 @@ public sealed class BLREditWeapon : INotifyPropertyChanged
             {
                 applyTime = receiver?.WeaponStats?.ApplyTime ?? 0.0;
             }
-            double minRecoilMultiplier = receiver?.WeaponStats?.MinRecoilMultiplier ?? 0.1;
+            //double minRecoilMultiplier = receiver?.WeaponStats?.MinRecoilMultiplier ?? 0.1;
 
             double zoomMultiplier = 1.0;
             if (isTightAim)
@@ -1616,11 +1625,13 @@ public sealed class BLREditWeapon : INotifyPropertyChanged
                 double totalRecoil = zoomMultiplier * deltaRecoil;
                 newRecoil *= (float)totalRecoil * (float)recoilModifier;
 
-                double minRecoilMult = 0.9 + minRecoilMultiplier; // adding 0.9 to disable it for now
-                averageRecoil.Y += (float)ClampRecoilURot(averageRecoil.Y, newRecoil.Y * Rad2URot, (receiver?.WeaponStats?.MaxRecoilVector.Y ?? 0.04f) * Rad2URot, (receiver?.WeaponStats?.MinRecoilVector.Y ?? 0.16f) * Rad2URot, minRecoilMult, 1.0);
-                averageRecoil.X += (float)ClampRecoilURot(averageRecoil.X, newRecoil.X * Rad2URot, (receiver?.WeaponStats?.MaxRecoilVector.X ?? 0.025f) * Rad2URot, (receiver?.WeaponStats?.MinRecoilVector.X ?? 0.1f) * Rad2URot, minRecoilMult, 1.0);
+                //double minRecoilMult = 0.9 + minRecoilMultiplier; // adding 0.9 to disable it for now
+                //averageRecoil.Y += (float)ClampRecoilURot(averageRecoil.Y, newRecoil.Y * Rad2URot, (receiver?.WeaponStats?.MaxRecoilVector.Y ?? 0.04f) * Rad2URot, (receiver?.WeaponStats?.MinRecoilVector.Y ?? 0.16f) * Rad2URot, minRecoilMult, 1.0);
+                //averageRecoil.X += (float)ClampRecoilURot(averageRecoil.X, newRecoil.X * Rad2URot, (receiver?.WeaponStats?.MaxRecoilVector.X ?? 0.025f) * Rad2URot, (receiver?.WeaponStats?.MinRecoilVector.X ?? 0.1f) * Rad2URot, minRecoilMult, 1.0);
+                averageRecoil.X += newRecoil.X;
+                averageRecoil.Y += newRecoil.Y;
             }
-            averageRecoil /= (float)Rad2URot; // convert back to radians from URotation
+            //averageRecoil /= (float)Rad2URot; // convert back to radians from URotation
 
             if (averageShotCount > 0)
             {
@@ -1649,7 +1660,7 @@ public sealed class BLREditWeapon : INotifyPropertyChanged
     /// <param name="receiver">Receiver</param>
     /// <param name="DamagePercentage">all raw Damage modifiers</param>
     /// <returns>1:Damage 2:Damage at max range</returns>
-    public static (double DamageIdeal, double DamageMax) CalculateDamage(BLREditItem receiver, double DamagePercentage)
+    public static (double DamageIdeal, double DamageMax) CalculateDamage(BLREditItem receiver, double DamagePercentage, BLREditItem? Ammo)
     {
         double allDamage = Percentage(DamagePercentage);
         double modAlpha = Math.Abs(allDamage);
@@ -1663,12 +1674,57 @@ public sealed class BLREditWeapon : INotifyPropertyChanged
         {
             inDamage = Lerp(receiver?.WeaponStats?.ModificationRangeDamage.Z ?? 0.0, receiver?.WeaponStats?.ModificationRangeDamage.X ?? 0.0, modAlpha);
         }
-
+        // armor piercing and hollow point
+        if (Ammo?.UID == 90006 || Ammo?.UID == 90007)
+        {
+            inDamage = Math.Floor(inDamage);
+        }
         double outDamage = Math.Round(inDamage + 0.00001, MidpointRounding.AwayFromZero);
         double outDamageFar = Math.Round((inDamage * (receiver?.WeaponStats?.MaxRangeDamageMultiplier ?? 0.1d)) + 0.00001, MidpointRounding.AwayFromZero);
 
         return (DamageIdeal: outDamage,
                 DamageMax: outDamageFar);
+    }
+
+    public static string CalculateDisplayedDamage(double dmgclose, double dmgfar, BLREditItem? ammo)
+    {
+        string displayedDamage = "";
+
+        double directDamage = dmgclose;
+        double dotDamage = 0;
+        if (ammo?.UID == 90001) // electro ammo
+        {
+            //displayedDamage = Math.Round((modifiedDamage*0.9)+0.00001, MidpointRounding.AwayFromZero).ToString("0", IFormatStat) + "(+" + (modifiedDamage*1.206).ToString("0", IFormatStat) + ")";
+            directDamage = Math.Round((dmgclose * 0.9) + 0.00001, MidpointRounding.AwayFromZero);
+            dotDamage = Math.Round(((dmgclose * 1.206) - dmgclose) + 0.00001, MidpointRounding.AwayFromZero);
+        } 
+        else if (ammo?.UID == 90002) // explosive ammo
+        {
+            directDamage = Math.Round((dmgclose * 0.8) + 0.00001, MidpointRounding.AwayFromZero);
+            dotDamage = 0;
+        }
+        else if (ammo?.UID == 90003) // incendiary ammo
+        {
+            //directDamage = Math.Round((dmgclose) + 0.00001, MidpointRounding.AwayFromZero);
+            dotDamage = Math.Round((dmgclose * 0.1) + 0.00001, MidpointRounding.AwayFromZero);
+        }
+        else if (ammo?.UID == 90004) // toxic ammo
+        {
+            directDamage = Math.Round((dmgclose * 0.3) + 0.00001, MidpointRounding.AwayFromZero);
+            dotDamage = Math.Round((dmgclose * 0.7) + 0.00001, MidpointRounding.AwayFromZero);
+        }
+
+        if (dotDamage != 0)
+        {
+            displayedDamage = directDamage.ToString("0", IFormatStat) + " (+" + dotDamage.ToString("0", IFormatStat) + ")";
+        }
+        else
+        {
+            displayedDamage = directDamage.ToString("0", IFormatStat);
+        }
+
+        return displayedDamage + " / " + dmgfar.ToString("0", IFormatStat);
+        //return dmgclose.ToString("0", IFormatStat) + " / " + dmgfar.ToString("0", IFormatStat);
     }
 
     /// <summary>
@@ -1834,7 +1890,7 @@ public sealed class BLREditWeapon : INotifyPropertyChanged
         BLREditItem? skin = null;
         if (FilteredSkins.Length > 0 && IsPrimary)
         {
-            // Temporarily disabling weapon skin randomization, skins are currently broken and inconvenient to manually remove on each randomization (especially with people not knowing how to begin with)
+            // Temporarily disabling weapon skin randomization, some skins are currently broken and inconvenient to manually remove on each randomization (especially with people not knowing how to begin with)
             // Skins kinda defeat the fun of randomization anyway and have limited choices on most guns so I'm open to it staying like this for now
 
             //skin = FilteredSkins[rng.Next(0, FilteredSkins.Length)];

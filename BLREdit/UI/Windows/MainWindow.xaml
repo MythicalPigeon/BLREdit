@@ -19,6 +19,17 @@
     </Window.Background>
     <Grid Name="BLREditMainGrid" AllowDrop="True">
 
+        <Border
+                Height="Auto" 
+                Width="420"
+                Margin="0,0,0,0" 
+                HorizontalAlignment="Left" 
+                VerticalAlignment="Stretch" 
+                AllowDrop="True"
+                Background="#0CFFFFFF"
+                BorderBrush="#0078AEBC"
+                BorderThickness="0,0,1,0"/>
+
         <Border Name="ApplyLoadoutBorder" Width="130" Height="32" Margin="5,5,0,0" BorderThickness="0" HorizontalAlignment="Left" VerticalAlignment="Top" CornerRadius="5">
             <Button Width="120" Height="22" Name="CopyToClipboardButton" Content="{x:Static p:Resources.btn_ExportProfile}" HorizontalAlignment="Center" VerticalAlignment="Center" Click="CopyToClipboardButton_Click"/>
         </Border>
@@ -71,7 +82,7 @@
                 <ui:ServerListControl x:Name="ServerListView"/>
             </TabItem>
 
-            <TabItem Name="ClientListTab" Header="Installations" DataContext="{Binding Path=GameClients}">
+            <TabItem Name="ClientListTab" Header="Game Clients" DataContext="{Binding Path=GameClients}">
                 <ui:ClientListControl x:Name="ClientListView"/>
             </TabItem>
 

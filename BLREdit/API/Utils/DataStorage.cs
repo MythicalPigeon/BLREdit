@@ -70,6 +70,11 @@ public static class DataStorage
 
     public static void Save()
     {
+        foreach (var loadout in Loadouts)
+        {
+            loadout.BLR.WriteToBackingStructure();
+        }
+
         while (!IOResources.SerializeFile($"PlayerSettings.json", _profileSettings)                         && LoggingSystem.MessageLog("Failed to save Player Settings!\nMake sure no other instance of BLREdit is still running! or Antivirus that is scanning PlayerSettings.json\nPress Yes to retry or No to skip", "Info", System.Windows.MessageBoxButton.YesNo)) { };
 		while (!IOResources.SerializeFile($"{IOResources.PROFILE_DIR}loadoutList.json", _shareableLoadouts) && LoggingSystem.MessageLog("Failed to save Loadout List!\nMake sure no other instance of BLREdit is still running! or Antivirus that is scanning Profiles\\loadoutList.json\nPress Yes to retry or No to skip", "Info", System.Windows.MessageBoxButton.YesNo)) { };
         while (!IOResources.SerializeFile($"CustomModules.json", _customModules)                            && LoggingSystem.MessageLog("Failed to save Custom Module List!\nMake sure no other instance of BLREdit is still running! or Antivirus that is scanning CustomModules.json\nPress Yes to retry or No to skip", "Info", System.Windows.MessageBoxButton.YesNo)) { };

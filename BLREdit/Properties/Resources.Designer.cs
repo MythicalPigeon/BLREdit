@@ -684,6 +684,15 @@ namespace BLREdit.Properties {
         /// <summary>
         ///   Looks up a localized string similar to Electro Prot:.
         /// </summary>
+        public static string lbl_ElectroProtCalc {
+            get {
+                return ResourceManager.GetString("lbl_ElectroProtCalc", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Electro:.
+        /// </summary>
         public static string lbl_ElectroProtection {
             get {
                 return ResourceManager.GetString("lbl_ElectroProtection", resourceCulture);
@@ -691,7 +700,16 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Explosive Prot:.
+        ///   Looks up a localized string similar to Explo Prot:.
+        /// </summary>
+        public static string lbl_ExploProtCalc {
+            get {
+                return ResourceManager.GetString("lbl_ExploProtCalc", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Explosive:.
         /// </summary>
         public static string lbl_ExplosiveProtection {
             get {
@@ -772,11 +790,20 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Incendiary Prot:.
+        ///   Looks up a localized string similar to Incendiary:.
         /// </summary>
         public static string lbl_IncendiaryProtection {
             get {
                 return ResourceManager.GetString("lbl_IncendiaryProtection", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Incend Prot:.
+        /// </summary>
+        public static string lbl_IncendProtCalc {
+            get {
+                return ResourceManager.GetString("lbl_IncendProtCalc", resourceCulture);
             }
         }
         
@@ -790,7 +817,7 @@ namespace BLREdit.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Infrared Prot:.
+        ///   Looks up a localized string similar to Infrared:.
         /// </summary>
         public static string lbl_InfraredProtection {
             get {
@@ -836,6 +863,15 @@ namespace BLREdit.Properties {
         
         /// <summary>
         ///   Looks up a localized string similar to Melee Prot:.
+        /// </summary>
+        public static string lbl_MeleeProtCalc {
+            get {
+                return ResourceManager.GetString("lbl_MeleeProtCalc", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Melee:.
         /// </summary>
         public static string lbl_MeleeProtection {
             get {
@@ -1313,6 +1349,15 @@ namespace BLREdit.Properties {
         
         /// <summary>
         ///   Looks up a localized string similar to Toxic Prot:.
+        /// </summary>
+        public static string lbl_ToxicProtCalc {
+            get {
+                return ResourceManager.GetString("lbl_ToxicProtCalc", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Toxic:.
         /// </summary>
         public static string lbl_ToxicProtection {
             get {

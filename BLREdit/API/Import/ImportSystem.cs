@@ -97,7 +97,7 @@ public static class ImportSystem
                     {
                         if (item is null) continue;
                         item.Category = itemCategory.Key;
-                        var (DamageIdeal, DamageMax) = BLREditWeapon.CalculateDamage(item, 0);
+                        var (DamageIdeal, DamageMax) = BLREditWeapon.CalculateDamage(item, 0, item);
                         var (ZoomSpread, HipSpread, MovmentSpread) = BLREditWeapon.CalculateSpread(item, 0, 0, item, item, 0);
                         var RecoilHip = BLREditWeapon.CalculateRecoil(item, 0, false);
                         var _RecoilZoom = BLREditWeapon.CalculateRecoil(item, 0, true);
@@ -255,6 +255,11 @@ public static class ImportSystem
                                 prop = nameof(item.IncendiaryProtection);
                                 desc = Resources.lbl_IncendiaryProtection;
                                 value = item.PawnModifiers?.IncendiaryProtection ?? 0;
+                                break;
+                            case 30355:
+                                prop = nameof(item.ToxicProtection);
+                                desc = Resources.lbl_ToxicProtection;
+                                value = item.PawnModifiers?.ToxicProtection ?? 0;
                                 break;
                         }
 
